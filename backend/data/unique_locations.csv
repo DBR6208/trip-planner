@@ -4705,6 +4705,2192 @@ DE;4a Timmermannsstrat ;Rostock;18055;54.083283;12.19232;Ionity
 DE;25 Nellinger StraÃe ;Merklingen;89188;48.516511;9.756944;Ionity
 DE;tbd Etzelstr.  ;Bietigheim Bissingen;74321;48.9439;9.13764;Porsche Sales & Marketplace
 DE;KaÃbergstraÃe 20;Chemnitz;9112;50.83426;12.910836;Charge Cloud
+DE;Kiesgräble 2;Langenau;89129;48.49339;10.10783;Shell
+DE;Rudolf-Diesel-Str. 1;Laichingen;89150;48.4945;9.71073;Shell
+DE;Daimlerstraße 5;Erbach;89155;48.328784;9.901123;Shell
+DE;Zur alten Chaussee 2;Dornstadt;89160;48.463713;9.947807;Allego
+DE;Leipzigstr. 32;Biberach an der Riß;88400;48.083975;9.800668;Shell
+DE;Ulmer Str. 82;Biberach an der Riß;88400;48.107942;9.801391;Shell
+DE;Riedlinger Str. 201;Biberach an der Riß;88400;48.09882;9.768442;BP
+DE;Neue Unlinger Str. 4;Riedlingen;88499;48.148362;9.485394;BP
+DE;Raststätte Sindelfinger Wald Süd 0;Sindelfingen;71069;48.741374;9.033108;EnBW Mobility
+DE;Hewlett-Packard-Str. 2;Herrenberg;71083;48.581709;8.892639;Ionity
+DE;Ohmstraße 5;Herrenberg;71083;48.580966;8.894356;Shell
+DE;Olgastr. 2;Holzgerlingen;71088;48.645775;9.007069;E.ON Drive
+DE;Böblinger Str. 6;Gärtringen;71116;48.638673;8.910368;Circle K
+DE;Am Römerfeld 8;Bondorf;71149;48.50753;8.83244;Shell
+DE;Benzstraße 7;Renningen;71272;48.777329;8.932757;EnBW Mobility
+DE;Dornierstr. 9;Renningen;71272;48.78104;8.93029;Shell
+DE;Margarete-Steiff-Straße 2;Rutesheim;71277;48.81096;8.927311;Shell
+DE;Am Flugplatz 64;Friedrichshafen;88046;47.67253;9.523016;Ionity
+DE;Oskar-von-Miller-Platz 2;Meckenbeuren;88074;47.7009;9.5579;EnBW Mobility
+DE;Linderhof 8;Kressbronn am Bodensee;88079;47.607814;9.586966;BP
+DE;Abigstr. 3;Überlingen;88662;47.775138;9.186088;Ionity
+DE;Brugesstr. 47;Umkirch;79224;48.027874;7.777021;Shell
+DE;Basler Str. 12;Schallstadt;79227;47.9622;7.7683;EnBW Mobility
+DE;Schloßmattenstr. 5;Bötzingen;79268;48.06455;7.72233;BP
+DE;Höllsteig 76;Breitnau;79874;47.91453;8.07521;EnBW Mobility
+DE;Am Friedenweiler 0;Friedenweiler;79877;47.8976;8.2744;Circle K
+DE;Stuttgarter Str. 120;Calw;75365;48.70818;8.7652;Shell
+DE;Breisgauallee 2;Herbolzheim;79336;48.22677;7.754557;Shell
+DE;Breisgauallee 4;Herbolzheim;79336;48.22685;7.75509;Fastned
+DE;Weisweiler Str. 2;Kenzingen;79341;48.188447;7.76558;Shell
+DE;Forchheimer Straße 15;Riegel am Kaiserstuhl;79359;48.15667;7.74495;BP
+DE;Wiernsheimer Str. 43;Wurmberg;75449;48.872;8.8251;EnBW Mobility
+DE;Echterdinger Str. 100;Filderstadt;70794;48.67834;9.19284;Shell
+DE;Oberboihinger Strasse 51;Nürtingen;72622;48.63693;9.347065;Shell
+DE;Bertha-Benz-Straße 1;Aichtal;72631;48.629602;9.23562;BP
+DE;Kruichling 15;Kirchheim unter Teck;73230;48.644175;9.429898;EnBW Mobility
+DE;Dettinger Strasse 76;Kirchheim unter Teck;73230;48.642383;9.45215;Shell
+DE;Kirchheimer Str. 86;Weilheim an der Teck;73235;48.621564;9.529482;EnBW Mobility
+DE;Felix Wankelstr. 3;Ostfildern;73760;48.713486;9.308548;Shell
+DE;Plieninger Straße 35;Neuhausen;73765;48.691227;9.266305;BP
+DE;Scharnhäuser Str. 3-5;Neuhausen auf den Fildern;73765;48.685148;9.272972;EnBW Mobility
+DE;Denkendorf Nord 0;Denkendorf;73770;48.693667;9.303297;Ionity
+DE;Rechbergstraße 5;Denkendorf;73770;48.70292;9.31328;EnBW Mobility
+DE;Seewiesenweg 5;Deizisau;73779;48.715078;9.3777;Shell
+DE;Plochinger Str. 40;Deizisau;73779;48.7138;9.39436;EnBW Mobility
+DE;Bildechinger Steige 64;Horb am Neckar;72160;48.455575;8.699015;BP
+DE;Im Auchtert 10;Empfingen;72186;48.3861;8.72049;EnBW Mobility
+DE;Robert-Bosch-Str. 25;Empfingen;72186;48.386695;8.72248;Shell
+DE;Heininger Strasse 23;Göppingen;73037;48.695946;9.664917;Shell
+DE;Jahnstr. 88;Göppingen;73037;48.6969;9.65979;BP
+DE;Riedstr. 1;Heiningen;73092;48.654926;9.649683;EnBW Mobility
+DE;Raststätte Gruibingen Süd 0;Gruibingen;73344;48.605276;9.632882;Ionity
+DE;Filsaue 3;Mühlhausen im Täle;73347;48.5789;9.6629;EnBW Mobility
+DE;Lonetal Ost 0;Giengen an der Brenz;89537;48.584359;10.179082;Ionity
+DE;Lonetal West 0;Giengen an der Brenz;89537;48.583937;10.175605;Ionity
+DE;Am Bühlfeld 3;Giengen an der Brenz;89537;48.61561;10.20539;Fastned
+DE;Memminger Hau 1;Nattheim;89564;48.689612;10.21341;Circle K
+DE;Neuenstädter Strasse 96;Neckarsulm;74172;49.199271;9.23295;BP
+DE;Eppinger Str. 20;Leingarten;74211;49.1461;9.12049;EnBW Mobility
+DE;Am Autobahnkreuz 2;Ellhofen;74248;49.143;9.3101;EnBW Mobility
+DE;Bahnhofstr. 60;Lauffen Am Neckar;74348;49.075312;9.143397;BP
+DE;Wunnenstein Ost 0;Ilsfeld;74360;49.045334;9.266223;Ionity
+DE;Wunnenstein West 0;Ilsfeld;74360;49.044276;9.261639;Ionity
+DE;Porschestraße 2;Ilsfeld;74360;49.05815;9.266914;EnBW Mobility
+DE;Wilhelm-Hauff-Str. 43;Bad Rappenau;74906;49.21083;9.06975;BP
+DE;Buchäckerring 44;Bad Rappenau;74906;49.21194;9.077253;Allego
+DE;Im Flürle 3;Öhringen;74613;49.1991;9.4744;EnBW Mobility
+DE;Hohenlohe Süd 0;Neuenstein;74632;49.205379;9.639696;Ionity
+DE;Günther-Ziehl-Straße 0;Kupferzell;74636;49.20528;9.68069;EnBW Mobility
+DE;Hambrücker Landstr. 4;Waghäusel;68753;49.2116;8.5287;EnBW Mobility
+DE;Hoeber-und-Mandelbaum-Str. 1;Oberhausen-Rheinhausen;68794;49.25073;8.50104;BP
+DE;Alexanderplatz 0;Bretten;75015;49.037727;8.687321;BP
+DE;Pforzheimer Straße 46;Bretten;75015;49.0323;8.7044;EnBW Mobility
+DE;Am Hardtwald 10;Ettlingen;76275;48.95774;8.37841;Allego
+DE;Karlsruher Str. 50a;Ettlingen;76275;48.95801;8.4066;BP
+DE;An der B36 36;Rheinstetten;76287;48.954675;8.293246;Shell
+DE;Molzaustr. 4;Bruchsal;76646;49.140179;8.558666;Ionity
+DE;Kammerforststraße 19;Bruchsal;76646;49.13776;8.56103;EnBW Mobility
+DE;Bruchsal Ost 0;Forst;76694;49.162694;8.570788;Ionity
+DE;Bruchsal West 0;Forst;76694;49.16125;8.567226;Ionity
+DE;Am Autobahnzubringer 1;Kronau;76709;49.22434;8.61197;Shell
+DE;Fittingstr. 99;Singen (Hohentwiel);78224;47.754134;8.852683;BP
+DE;Hegaustr. 13;Engen;78234;47.852206;8.768236;Shell
+DE;Eisenbahnstr. 8;Radolfzell am Bodensee;78315;47.741594;8.95478;BP
+DE;Dillstraße 2;Stockach;78333;47.85036;9.01375;EnBW Mobility
+DE;Messkirchner Str. 37;Stockach;78333;47.85866;9.00453;Shell
+DE;Opelstraße 1;Konstanz;78467;47.67609;9.15313;BP
+DE;Reichenaustr. 202;Konstanz;78467;47.674181;9.157251;Allego
+DE;Reichenaustr. 242;Konstanz;78467;47.674898;9.153943;Ionity
+DE;Line-Eid-Straße 6-8;Konstanz;78467;47.673004;9.15519;EnBW Mobility
+DE;Wallbrunnstraße 88;Lörrach;79539;47.60928;7.67034;EnBW Mobility
+DE;Industriestraße 1;Lörrach;79541;47.63458;7.67886;EnBW Mobility
+DE;Alte Str. 56;Weil am Rhein;79576;47.599616;7.598581;Allego
+DE;An Der B3 0;Binzen;79589;47.62533;7.60767;Shell
+DE;Heinrich-Lanz-Str. 1;Korntal-Münchingen;70825;48.850598;9.105473;BP
+DE;Zuffenhauser Straße 70;Korntal-Münchingen;70825;48.83014;9.131874;EnBW Mobility
+DE;Freiherr-von-Varnbüler Str. 1;Hemmingen;71282;48.864814;9.039343;BP
+DE;Heinkelstraße 1;Ludwigsburg;71634;48.92144;9.15109;EnBW Mobility
+DE;Ruitstraße 68;Freiberg am Neckar;71691;48.935284;9.177785;EnBW Mobility
+DE;Ludwigsburger Str. 93;Freiberg am Neckar;71691;48.929299;9.20245;Shell
+DE;Stuttgarter Str. 42;Schwieberdingen;71701;48.875763;9.077959;EnBW Mobility
+DE;Im langen Feld 17;Murr;71711;48.957041;9.244121;BP
+DE;Sonnenbergstr. 31;Großbottwar;71723;49.00796;9.301556;EnBW Mobility
+DE;Willy-Brandt-Str. 19-21;Wertheim;97877;49.758564;9.496492;EnBW Mobility
+DE;Pestalozziallee 3;Tauberbischofsheim;97941;49.625207;9.662597;EnBW Mobility
+DE;Max-Eyth-Str. 10;Bad Mergentheim;97980;49.49715;9.76168;BP
+DE;Otto-Hahn-Str. 10A;Walldürn;74731;49.574818;9.368547;EnBW Mobility
+DE;Freiburger Str. 1;Offenburg;77652;48.47557;7.9413;Shell
+DE;Eugen-Ensslin-Str. 2;Kehl;77694;48.57975;7.80944;Shell
+DE;Straßburger Strasse 34a;Kehl;77694;48.575791;7.817939;BP
+DE;Schaflacher Weg 2/1;Neuried;77743;48.4608;7.816642;EnBW Mobility
+DE;Schutterstr. 3;Schutterwald;77746;48.465977;7.879862;Circle K
+DE;Hauptstr. 82;Hausach;77756;48.283789;8.16471;Fastned
+DE;Baron-Kückh-Strasse 2;Rheinau-Freistetten;77866;48.661258;7.94126;Shell
+DE;Rainer-Haungs-Straße 2;Lahr;77933;48.3482;7.82399;EnBW Mobility
+DE;Im Götzmann 8;Lahr;77933;48.333988;7.845011;E.ON Drive
+DE;Freiburger Straße 11;Lahr;77933;48.340268;7.842407;BP
+DE;Gutenbergstr. 1;Ettenheim;77955;48.2653;7.8058;EnBW Mobility
+DE;Hauptstr. 201;Kappel-Grafenhausen;77966;48.280973;7.77097;Shell
+DE;Mahlberg Ost 0;Mahlberg;77972;48.308819;7.791519;Ionity
+DE;Mahlberg West 0;Mahlberg;77972;48.309517;7.788855;Ionity
+DE;Alte Landstr. 23-29;Mahlberg;77972;48.276738;7.786502;Circle K
+DE;Heinrich-Rieger-Str. 22;Aalen;73430;48.8498;10.0941;EnBW Mobility
+DE;Baiershofener Str. 1;Westhausen;73463;48.88331;10.17738;BP
+DE;Max-Eyth-Str. 6;Ellwangen (Jagst);73479;48.956618;10.183668;Ionity
+DE;Max-Eyth-Straße 7;Ellwangen (Jagst);73479;48.9571;10.1827;EnBW Mobility
+DE;Graf-von-Soden-Str. 9;Schwäbisch Gmünd;73527;48.804809;9.805608;Allego
+DE;Im Baisert 2;Rastatt;76437;48.85973;8.240877;EnBW Mobility
+DE;Karlsruher Str. 16;Rastatt;76437;48.863565;8.217351;Circle K
+DE;Malscher Straße 16C;Durmersheim;76448;48.92376;8.27183;EnBW Mobility
+DE;Industriestr. 16;Sinzheim;76547;48.7739;8.1745;EnBW Mobility
+DE;Vimbucher Str. 75;Bühl;77815;48.724077;8.110292;Fastned
+DE;Meersburger Str. 156;Ravensburg;88213;47.77622;9.57323;Shell
+DE;Friedrich-Ebert-Str. 29;Wangen im Allgäu;88239;47.68657;9.8371;EnBW Mobility
+DE;Ravensburger Str. 72;Wangen im Allgäu;88239;47.694871;9.828054;EnBW Mobility
+DE;Am Waltersbühl 6-8;Wangen im Allgäu;88239;47.697761;9.826014;Shell
+DE;Waldseer Straße 64;Weingarten;88250;47.817573;9.641971;BP
+DE;Bauhofstr. 2;Fronreute;88273;47.86063;9.591;BP
+DE;Heidschachenstr. 1;Leutkirch im Allgäu;88299;47.833229;10.000728;E.ON Drive
+DE;Auf der Heid 3;Leutkirch im Allgäu;88299;47.831509;10.004352;Fastned
+DE;Leutkircher Str. 50a;Isny im Allgäu;88316;47.702133;10.047803;Fastned
+DE;Am Waizenhof 12;Aichstetten;88317;47.880681;10.04109;Ionity
+DE;Dürren 1;Kißlegg;88353;47.73025;9.880631;EnBW Mobility
+DE;Steinbeisstr. 4;Fellbach;70736;48.814613;9.265515;EnBW Mobility
+DE;Erich-Herion-Str. 33;Fellbach;70736;48.81489;9.25963;Shell
+DE;Bühlstraße 138;Fellbach;70736;48.8167;9.284201;EnBW Mobility
+DE;Marbacher Str. 2;Winnenden;71364;48.882941;9.388038;Circle K
+DE;Daimlerstraße 9;Weinstadt;71384;48.8113;9.38399;EnBW Mobility
+DE;Manfred-von-Ardenne-Allee 2;Backnang;71522;48.959215;9.422839;BP
+DE;Neue Str. 100;Burgstetten;71576;48.924004;9.374573;EnBW Mobility
+DE;Gmünder Straße 24;Alfdorf;73553;48.838689;9.689748;EnBW Mobility
+DE;Ritterstr. 5;Winterbach;73650;48.80515;9.478369;EnBW Mobility
+DE;Gewerbestr. 16+18;Münsingen;72525;48.411288;9.505509;E.ON Drive
+DE;Auchtertstr. 19;Metzingen;72555;48.53221;9.28973;EnBW Mobility
+DE;Im Trieb 1;Grafenberg;72661;48.567479;9.313975;BP
+DE;Föhrstraße 4-8;Reutlingen;72760;48.501964;9.207188;EnBW Mobility
+DE;Justus-von-Liebig-Straße 1;Reutlingen;72770;48.49526;9.15751;EnBW Mobility
+DE;Ferdinand-Lassalle-Str. 25;Reutlingen;72770;48.49104;9.15795;EnBW Mobility
+DE;Karl-von-Drais-Str. 3;Pfullingen;72793;48.4811;9.2313;EnBW Mobility
+DE;Jahnstr. 28;Plankstadt;68723;49.399514;8.576958;Allego
+DE;Hockenheimer Landstr. 4;Schwetzingen;68723;49.377107;8.560663;BP
+DE;Mannheimer Landstr. 62-64;Schwetzingen;68723;49.4156;8.5428;EnBW Mobility
+DE;Speyerer Str. 1;Hockenheim;68766;49.3366;8.53355;EnBW Mobility
+DE;Roter Str. 2;Walldorf;69190;49.297167;8.630237;EnBW Mobility
+DE;Altrottstr. 44;Walldorf;69190;49.292861;8.650538;Shell
+DE;Berliner Platz 1;Weinheim;69469;49.549167;8.652056;EnBW Mobility
+DE;Freiburger Str. 29;Weinheim;69469;49.548567;8.634312;Shell
+DE;Neulandstr. 33a;Sinsheim;74889;49.242925;8.916057;Allego
+DE;Stuttgarter Straße 30;Sulz am Necker;72172;48.367;8.636628;BP
+DE;Eythstr. 16;Vöhringen;72189;48.3436;8.66357;Allego
+DE;Neckarburg Ost 0;Dietingen;78661;48.206218;8.627155;Ionity
+DE;Neckarburg West 0;Dietingen;78661;48.20593;8.621045;Ionity
+DE;Salinenstr. 33-35;Schwäbisch Hall;74523;49.1207;9.73388;EnBW Mobility
+DE;Daimlerstraße 66;Michelfeld;74545;49.10197;9.6943;EnBW Mobility
+DE;Birkichstraße 0;Wolpertshausen;74549;49.17057;9.86035;Fastned
+DE;Wieselsbergstr. 27;Villingen;78048;48.068644;8.467987;Shell
+DE;Vöhrenbacherstr. 38;Villingen-Schwenningen;78050;48.05824;8.44418;BP
+DE;Adlerstr. 0;Bad Dürrheim;78073;47.965453;8.622036;E.ON Drive
+DE;Carl-Friedrich-Benz-Str. 26;Bad Dürrheim;78073;48.03248;8.52713;EnBW Mobility
+DE;Bregstraße 30;Donaueschingen;78166;47.9347;8.498669;EnBW Mobility
+DE;Nordwerk 10;Blumberg;78176;47.846209;8.554895;BP
+DE;Lindenpark 6;Hüfingen;78183;47.934584;8.497364;EnBW Mobility
+DE;Friedrich-List-Str. 3;Sigmaringen;72488;48.0814;9.23387;EnBW Mobility
+DE;In der Au 2/3;Sigmaringen;72488;48.08813;9.22041;EnBW Mobility
+DE;Platzstr. 40;Bad Saulgau;88348;48.00651;9.51345;Shell
+DE;Reutlinger Straße 72;Tübingen;72072;48.512935;9.074056;BP
+DE;Mercedesstraße 51;Rottenburg;72108;48.505615;8.82708;BP
+DE;Hirschauer Straße 34;Rottenburg am Neckar;72108;48.5009;8.9689;EnBW Mobility
+DE;Zeppelinstr. 52;Ammerbuch;72119;48.55745;8.96129;EnBW Mobility
+DE;Blumenstraße 25;Dußlingen;72144;48.44736;9.05894;EnBW Mobility
+DE;Rottenburger Str. 3;Bodelshausen;72411;48.3966;8.97138;EnBW Mobility
+DE;Engener Straße 5;Geisingen;78187;47.92022;8.65162;EnBW Mobility
+DE;Am Freizeitzentrum 5;Immendingen;78194;47.93419;8.71684;EnBW Mobility
+DE;Trossinger Str. 6;Tuttlingen;78532;47.98898;8.792293;Shell
+DE;Weimarstraße 72;Tuttlingen;78532;47.982156;8.803369;EnBW Mobility
+DE;Europastraße 2;Spaichingen;78549;48.075696;8.734513;EnBW Mobility
+DE;In Steppach 15;Trossingen;78647;48.076094;8.623957;Shell
+DE;Laufenpark 2;Laufenburg (Baden);79725;47.56536;8.07562;EnBW Mobility
+DE;Schnötstr. 2;Dogern;79804;47.61397;8.18317;Shell
+DE;Kientenstraße 57;Albstadt;72458;48.21106;9.00023;EnBW Mobility
+DE;Basler Str. 57;Freiburg im Breisgau;79100;47.987354;7.839019;Circle K
+DE;Habsburgerstr. 17;Freiburg im Breisgau;79104;48.010387;7.854849;Shell
+DE;Engesser Strasse 13;Freiburg;79108;48.018796;7.842141;BP
+DE;Hans-Bunte-Str. 16;Freiburg im Breisgau;79108;48.029106;7.857085;E.ON Drive
+DE;Bötzinger Str. 19;Freiburg im Breisgau;79111;47.99171;7.788987;BP
+DE;Eppelheimer Straße 48;Heidelberg;69115;49.40739;8.65676;EnBW Mobility
+DE;Henkel-Tereson-Str. 24;Heidelberg;69123;49.408024;8.651525;Allego
+DE;Charlottenstraße 9;Heilbronn;74074;49.131225;9.21833;EnBW Mobility
+DE;Wilhelm-Leuschner-Str. 14;Heilbronn;74080;49.14151;9.19637;BP
+DE;Hinterm Hauptbahnhof 5;Karlsruhe;76137;48.992237;8.403035;EnBW Mobility
+DE;Durlacher Allee 102;Karlsruhe;76137;49.004538;8.438374;Circle K
+DE;Grünhutstrasse 1;Karlsruhe;76187;49.03748;8.35219;EnBW Mobility
+DE;Eichelbergstr. 34;Karlsruhe;76189;48.9984;8.34898;EnBW Mobility
+DE;Fettweisstraße 42;Karlsruhe;76189;49.044359;8.310814;EnBW Mobility
+DE;Gutenbergstraße 21;Mannheim;68167;49.497297;8.498735;EnBW Mobility
+DE;Hafenbahnstr. 74;Mannheim;68305;49.513365;8.483379;Circle K
+DE;Frankenthaler Straße 86;Mannheim;68307;49.550115;8.449075;BP
+DE;Frankenthaler Straße 123;Mannheim;68307;49.55975;8.44296;EnBW Mobility
+DE;Alter Postweg 4-6;Mannheim;68309;49.516002;8.521063;BP
+DE;Lochäckerstraße B294;Pforzheim;75177;48.91066;8.71844;BP
+DE;Karlsruher Str. 26A;Pforzheim;75179;48.90205;8.66104;BP
+DE;Neckartalstraße 300;Stuttgart;70376;48.824935;9.219017;Shell
+DE;Pragstraße 138A;Stuttgart;70376;48.807538;9.194154;BP
+DE;Industriestraße 58;Stuttgart;70565;48.72298;9.12587;Shell
+DE;Schelmenwasenstr. 15;Stuttgart;70567;48.713266;9.166818;EnBW Mobility
+DE;Obere Weinsteige 47;Stuttgart;70597;48.75763;9.171823;Shell
+DE;Blaubeurer Straße 59;Ulm;89077;48.39986;9.96953;EnBW Mobility
+DE;Blaubeurer Straße 101;Ulm;89077;48.401091;9.955629;Shell
+DE;Am Bergsteig 1;Amberg;92224;49.43203;11.88691;EnBW Mobility
+DE;Vetterstr. 1;Ansbach;91522;49.26214;10.58476;EnBW Mobility
+DE;Schöneckerstr. 7;Ansbach;91522;49.3059;10.56955;Allego
+DE;Horchstr. 120;Aschaffenburg;63741;49.9807;9.11831;EnBW Mobility
+DE;Kulmbacher Str. 1;Aschaffenburg;63743;49.961997;9.17309;EnBW Mobility
+DE;Schönbachstr. 192;Augsburg;86154;48.404441;10.879932;E.ON Drive
+DE;Donauwörther Str. 293;Augsburg;86154;48.40562;10.87778;EnBW Mobility
+DE;Südtiroler Straße 1;Augsburg;86165;48.38284;10.93847;EnBW Mobility
+DE;Aindlinger Strasse 11;Augsburg;86167;48.39271;10.933441;BP
+DE;Augsburg Ost 0;Augsburg;86169;48.412051;10.912778;Ionity
+DE;Inninger Straße 99;Augsburg;86179;48.31019;10.890434;BP
+DE;Im Tal 7-9;Augsburg;86179;48.315692;10.891981;EnBW Mobility
+DE;Christian-Ritter-von-Langheinrich-Straße 2;Bayreuth;95448;49.962923;11.6108;Shell
+DE;Max-Böhme-Ring 2;Coburg;96450;50.27984;10.97423;EnBW Mobility
+DE;Ernst-Faber-Straße 19;Coburg;96450;50.248118;10.965752;BP
+DE;Niorter Str. 3 a-e;Coburg;96450;50.2878;10.9837;EnBW Mobility
+DE;Werner-von-Siemens-Straße 45;Erlangen;91052;49.592806;11.014445;EnBW Mobility
+DE;Tucherstr. 1;Fürth;90763;49.442463;10.993427;EnBW Mobility
+DE;Hans-Vogel-Str. 55;Fürth;90765;49.48027;11.00975;Shell
+DE;Ossecker Str. 179;Hof;95030;50.312384;11.881078;EnBW Mobility
+DE;Fauststraße 3;Ingolstadt;85051;48.740054;11.435144;BP
+DE;Manchinger Str. 84;Ingolstadt;85053;48.752923;11.451697;Circle K
+DE;Manfred-Hochstatter-Str. 2;Ingolstadt;85055;48.8077;11.3998;EnBW Mobility
+DE;Schollstraße 2;Ingolstadt;85055;48.77484;11.45952;BP
+DE;Isaak-Newton-Str. 6;Ingolstadt;85055;48.782635;11.478626;EnBW Mobility
+DE;Goethestr. 145;Ingolstadt;85055;48.772318;11.451888;EnBW Mobility
+DE;Am Westpark 5;Ingolstadt;85057;48.775212;11.387262;EnBW Mobility
+DE;Furtwänglerstraße 6;Ingolstadt;85057;48.77997;11.40103;EnBW Mobility
+DE;Pascalstr. 8;Ingolstadt;85057;48.786644;11.397441;Shell
+DE;Rennweg 19;Landshut;84034;48.540637;12.140751;EnBW Mobility
+DE;Fraunhoferstr. 21;Memmingen;87700;47.999598;10.155419;Ionity
+DE;Hansastr. 19;München;80686;48.133312;11.528086;BP
+DE;Garmischer Straße 138;München;80686;48.12677;11.521763;BP
+DE;Maria-Probst-Str. 50;München;80939;48.19863;11.606481;EnBW Mobility
+DE;Ingolstädter Str. 164-166;München;80939;48.201738;11.586099;BP
+DE;Verdistrasse 96;München;81247;48.165148;11.46703;Shell
+DE;Ludwig-Koch-Straße 3;München;81249;48.135322;11.413742;EnBW Mobility
+DE;Erlenstegenstr. 39;Nürnberg;49491;49.468927;11.129254;Shell
+DE;Lichtenfelser Straße 2A;Nürnberg;90427;49.51744;11.0327;EnBW Mobility
+DE;Sigmundstr. 104;Nürnberg;90431;49.452957;11.014262;Shell
+DE;Leyher Str. 123;Nürnberg;90431;49.4523;11.0171;EnBW Mobility
+DE;Geisseestr. 89;Nürnberg;90439;49.43324;11.04017;EnBW Mobility
+DE;Ulmenstraße 31;Nürnberg;90443;49.429732;11.069949;BP
+DE;Wodanstraße 27;Nürnberg;90461;49.437475;11.095368;BP
+DE;Frankenstr. 224;Nürnberg;90461;49.43096;11.10083;Shell
+DE;Münchener Straße 401;Nürnberg;90471;49.40136;11.11606;BP
+DE;Regensburger Str. 250;Nürnberg;90480;49.4364;11.1203;EnBW Mobility
+DE;Donautal Ost 0;Passau;94036;48.588;13.366;Ionity
+DE;Donautal West 0;Passau;94036;48.59;13.366;Ionity
+DE;Regensburger Str. 68;Passau;94036;48.57444;13.41722;Shell
+DE;Äußere Spitalhofstr. 15-17;Passau;94036;48.57174;13.41241;EnBW Mobility
+DE;Kirchmeierstraße 20;Regensburg;93051;49.01114;12.07085;BP
+DE;Langobardenstraße 1;Regensburg;93053;48.9944;12.11635;EnBW Mobility
+DE;Junkersstr. 3;Regensburg;93055;48.995237;12.151084;Shell
+DE;Weichser Weg 5;Regensburg;93059;49.02604;12.11441;Allego
+DE;Kufsteiner Str. 57;Rosenheim;83022;47.84866;12.12813;BP
+DE;Isarstr. 2;Rosenheim;83026;47.841536;12.125382;EnBW Mobility
+DE;Heckenweg 4;Schweinfurt;97422;50.055905;10.228332;EnBW Mobility
+DE;Straßburgstraße 1;Schweinfurt;97424;50.021655;10.216618;BP
+DE;Straßburg Straße 3;Schweinfurt;97424;50.021482;10.215779;BP
+DE;Willi-Kaidel-Straße 7;Schweinfurt;97424;50.02151;10.21581;BP
+DE;Rudolf-Diesel-Str. 33;Schweinfurt;97424;50.034704;10.235633;EnBW Mobility
+DE;Straßburgstr. 63;Schweinfurt;97424;50.021333;10.214668;Ionity
+DE;Aiterhofener Straße 215;Straubing;94315;48.872892;12.631513;BP
+DE;Regensburger Straße 61 61;Weiden;92637;49.657118;12.14547;E.ON Drive
+DE;Albert-Einstein-Str. 1;Würzburg;97080;49.808472;9.886467;BP
+DE;Winterbruckenweg 53;Friedberg;86316;48.40745;10.952012;Fastned
+DE;Ohmstr. 1;Mering;86415;48.274327;10.977602;BP
+DE;Laimeringer Straße 2;Dasing;86453;48.39001;11.06351;BP
+DE;Laimeringer Strasse 10;Dasing;86453;48.389974;11.065797;Shell
+DE;Spielstation, Messerschmittstraße 12;Dasing;86453;48.39132;11.06177;Allego
+DE;Wittelsbacher Weg 5;Aichach;86551;48.4644;11.1399;EnBW Mobility
+DE;Burgkirchener Str. 66;Burghausen;84489;48.170043;12.817641;E.ON Drive
+DE;Erhartinger Str. 27;Töging a. Inn;84513;48.259358;12.584599;EnBW Mobility
+DE;Am Binderfeld 12;Garching a.d.Alz;84518;48.12527;12.57327;EnBW Mobility
+DE;Burghauser Straße 9;Marktl;84533;48.252585;12.843384;EnBW Mobility
+DE;Vilstalstr. 49;Kümmersbruck;92245;49.423053;11.874648;EnBW Mobility
+DE;Ambergerstr. 47;Ursensollen;92289;49.406042;11.762094;Shell
+DE;Bahnhofstr. 15;Rothenburg ob der Tauber;91541;49.378;10.1885;EnBW Mobility
+DE;Laiblestr. 24;Rothenburg ob der Tauber;91541;49.382142;10.18866;E.ON Drive
+DE;Ansbacher Str. 38;Rothenburg ob der Tauber;91541;49.375168;10.190678;BP
+DE;Am Eichelberg 2;Herrieden;91567;49.258717;10.501562;BP
+DE;Münchener Straße 35;Herrieden;91567;49.23498;10.5027;EnBW Mobility
+DE;Am Fuchsgraben 1;Lichtenau;91586;49.28089;10.71261;EnBW Mobility
+DE;Frankenhöhe Nord 0;Aurach;91589;49.242629;10.352944;Ionity
+DE;Frankenhöhe Süd 0;Aurach;91589;49.241155;10.356121;Ionity
+DE;Leutershausener Straße 2;Aurach;91589;49.25009;10.42442;EnBW Mobility
+DE;Leutershausener Str. 2;Aurach;91589;49.250466;10.422754;Ionity
+DE;Ansbacher Str. 42;Aurach;91589;49.252342;10.434122;Circle K
+DE;Steinauer Weg 50;Aurach;91589;49.252683;10.433309;Shell
+DE;Ohrenbach Ost 0;Ohrenbach;91620;49.485178;10.213617;Ionity
+DE;Ohrenbach West 0;Ohrenbach;91620;49.484956;10.211154;Ionity
+DE;Baukreativstraße 7;Steinsfeld;91628;49.444761;10.250985;BP
+DE;Daimlerstr. 1;Alzenau;63755;50.089294;9.047364;E.ON Drive
+DE;Industriegebiet Süd A5 0;Alzenau-Hörstein;63755;50.04758;9.047158;EnBW Mobility
+DE;Industriestr. 1;Hösbach;63768;50.00602;9.221178;Shell
+DE;Aschaffenburger Straße 5;Goldbach;63773;49.993589;9.173334;Fastned
+DE;Aschaffenburger Straße 86;Kleinostheim;63801;49.995253;9.068557;BP
+DE;Saaläckerstraße 2A;Kleinostheim;63801;49.99449;9.07018;Allego
+DE;Aschaffenburger Str. 62;Schöllkrippen;63825;50.080845;9.244747;EnBW Mobility
+DE;Hauptstr. 229;Weibersbrunn;63879;49.934483;9.353995;Allego
+DE;Messerschmittring 8;Königsbrunn;86343;48.25604;10.87503;BP
+DE;Hagenmähderstraße 14;Stadtbergen;86391;48.370364;10.846691;EnBW Mobility
+DE;Zusamleite 12;Altenmünster;86450;48.469547;10.58753;EnBW Mobility
+DE;Von-Stetten-Str. 0;Nordendorf;86695;48.595;10.8389;EnBW Mobility
+DE;Petrolstr. 2;Nordendorf;86695;48.598657;10.840776;Circle K
+DE;Herrnfeld 3;Bad Bocklet;97708;50.2576;10.0685;EnBW Mobility
+DE;Siebenäcker 3;Euerdorf;97717;50.14971;10.01801;BP
+DE;Industriestr. 2;Oberleichtersbach;97789;50.286921;9.789634;E.ON Drive
+DE;Bergkramerhof 1;Wolfratshausen;82515;47.905792;11.401537;EnBW Mobility
+DE;Sachsenkammer Straße 23;Bad Tölz;83646;47.75997;11.57408;BP
+DE;Heganger 26;Hallstadt;96103;49.913878;10.86607;Ionity
+DE;Laubanger 37;Hallstadt;96103;49.914152;10.866446;Shell
+DE;Marktplatz 3;Schlüsselfeld;96132;49.757477;10.616856;E.ON Drive
+DE;Attelsdorf 19;Schlüsselfeld;96132;49.746487;10.633941;BP
+DE;Haßbergstr. 40;Baunach;96148;49.9909;10.8442;EnBW Mobility
+DE;Gewerbepark 3;Breitengüßbach;96149;49.97303;10.87273;EnBW Mobility
+DE;Am Stauch 11;Buttenheim;96155;49.801015;11.023518;EnBW Mobility
+DE;Im Gewerbepark 32;Buttenheim;96155;49.7978;11.0276;EnBW Mobility
+DE;Gewerbepark Schönthal 4;Plech;91287;49.662857;11.471056;EnBW Mobility
+DE;Esbachgraben 10;Bindlach;95463;49.971109;11.616432;E.ON Drive
+DE;Bühlstraße 14;Bindlach;95463;49.96995;11.61119;EnBW Mobility
+DE;Bayreuther Str. 28;Mistelgau;95490;49.91118;11.471594;EnBW Mobility
+DE;Traunsteiner Straße 6;Freilassing;83395;47.825477;12.961234;EnBW Mobility
+DE;Reichenbachstraße 7;Bad Reichenhall;83435;47.72332;12.87125;EnBW Mobility
+DE;Lattenbergstraße 13;Piding;83451;47.768054;12.942177;BP
+DE;Bahnhofsplatz 4;Berchtesgaden;83471;47.62575;12.99821;BP
+DE;Werner-von-Siemens-Str. 14;Cham;93413;49.207486;12.666563;Allego
+DE;Further Straße 4;Roding;93426;49.196766;12.52292;EnBW Mobility
+DE;Frohnlacher Str. 13;Ebersdorf b. Coburg;96237;50.21948;11.07475;EnBW Mobility
+DE;Alte Römerstr. 50;Dachau;85221;48.25985;11.46993;BP
+DE;Hafnerstr. 1;Markt Indersdorf;85229;48.346653;11.381878;EnBW Mobility
+DE;Gadastraße 1;Bergkirchen;85232;48.23724;11.35307;EnBW Mobility
+DE;Dr.-Ernst-Zimmermann-Allee 5;Karlsfeld;85757;48.225324;11.480175;E.ON Drive
+DE;Doktor-Walter-Bruch-Straße 1;Plattling;94447;48.7892;12.8985;EnBW Mobility
+DE;Seewiesen 13;Osterhofen;94486;48.701783;13.016517;E.ON Drive
+DE;Donaustr. 0;Hengersberg;94491;48.766907;13.043489;EnBW Mobility
+DE;Donaustraße 8;Hengersberg;94491;48.765461;13.046491;Allego
+DE;Lagerhausstr. 24;Iggensbach;94547;48.73271;13.14396;Allego
+DE;Rudolf-Diesel-Str. 10;Dillingen a.d.Donau;89407;48.586497;10.514158;EnBW Mobility
+DE;Otto-Brenner-Str. 17;Dillingen a.d.Donau;89407;48.585596;10.477273;E.ON Drive
+DE;Landshuter Str. 23A;Loiching;84180;48.63771;12.423184;EnBW Mobility
+DE;Hietzinger Wiesen 0;Pilsting;94431;48.691977;12.673195;Fastned
+DE;Pilsting 0;Pilsting;94431;48.692305;12.673577;Ionity
+DE;Hietzingerwiesen 2a;Pilsting;94431;48.691573;12.673111;Shell
+DE;Industriegelände 20A;Wallersdorf;94522;48.7412;12.7431;EnBW Mobility
+DE;Artur-Proeller-Str. 11;Donauwörth;86609;48.710604;10.758052;EnBW Mobility
+DE;Bahnhofstr. 47;Wemding;86650;48.8726;10.7108;EnBW Mobility
+DE;Gewerbegebiet an der A2 0;Asbach-Baeumenheim;86663;48.673761;10.825418;Shell
+DE;Von-Myra-Str. 6;Parsdorf;85599;48.145531;11.790948;Ionity
+DE;Glonner Str. 2;Aßling;85617;47.99171;12.00092;EnBW Mobility
+DE;Kastenseestr. 10;Glonn;85625;47.986402;11.860927;EnBW Mobility
+DE;Bahnhofstr. 4;Steinhöring;85643;48.085872;12.029577;EnBW Mobility
+DE;Josef-Neumeier-Str. 1;Hohenlinden;85664;48.156262;11.985859;Circle K
+DE;Am Kreisel 2;Kinding;85125;48.997555;11.375262;Fastned
+DE;Enkeringer Straße 9;Kinding;85125;48.998815;11.378064;BP
+DE;Ziegelberg 2-3;Wettstetten;85139;48.81636;11.41464;EnBW Mobility
+DE;Zieglhaus 1;Dorfen;84405;48.25903;12.15651;EnBW Mobility
+DE;Reithel 4;Dorfen;84405;48.2596;12.15995;Fastned
+DE;Ardeostr. 22;Erding;85435;48.293504;11.910945;EnBW Mobility
+DE;Johann-Auer-Straße 2-4;Erding;85435;48.307098;11.890241;EnBW Mobility
+DE;Einfangstr. 6;Moosinning;85452;48.275063;11.826727;EnBW Mobility
+DE;Strogenstr. 59;Wartenberg;85456;48.4082;11.9847;EnBW Mobility
+DE;Wartenberger Str. 1;Berglern;85459;48.3875;11.9297;EnBW Mobility
+DE;Dr.-Otto-Leich-Str. 8;Eckental;90542;49.58032;11.198352;Circle K
+DE;Ohmstr. 12;Herzogenaurach;91074;49.57896;10.88569;BP
+DE;Am Mühlberg 11;Weisendorf;91085;49.62573;10.836158;EnBW Mobility
+DE;Im Gewerbepark 19;Heßdorf;91093;49.626568;10.923188;EnBW Mobility
+DE;Raststätte Steigerwald Süd BAB3;Wachenroth;96193;49.730708;10.726479;E.ON Drive
+DE;Willy-Brandt-Allee 1;Forchheim;91301;49.7079;11.0683;EnBW Mobility
+DE;Am Halben Weg 2;Forchheim;91301;49.69834;11.06425;BP
+DE;Bamberger Str. 91;Forchheim;91301;49.733474;11.056481;BP
+DE;Forchheimer Str. 38;Hausen;91353;49.70105;11.04343;EnBW Mobility
+DE;Mainburger Str. 28-38;Au i.d.Hallertau;84072;48.564887;11.741245;EnBW Mobility
+DE;Landshuter Straße 42;Moosburg;85368;48.46408;11.94014;BP
+DE;Gewerbepark Spörer Au 1;Wang;85368;48.483013;12.000811;BP
+DE;Fraunhoferstraße 6;Eching;85386;48.306624;11.639985;Fastned
+DE;Dieselstr. 3A;Eching;85386;48.3082;11.6334;EnBW Mobility
+DE;Schroßlacher Straße 2;Allershausen;85391;48.428207;11.585405;BP
+DE;Ludwigstraße 46;Hallbergmoos;85399;48.332302;11.735958;EnBW Mobility
+DE;Am Sägewerk 3;Zolling;85406;48.4489;11.764;EnBW Mobility
+DE;Gertrude-Blanch-Straße 2;Germering;82110;48.141279;11.371625;EnBW Mobility
+DE;Olchinger Str. 152;Gröbenzell;82194;48.19271;11.37321;Shell
+DE;Augsburger Str. 42;Fürstenfeldbruck;82256;48.187046;11.246277;Shell
+DE;Albert-Einstein-Straße 25;Zirndorf;90513;49.444687;10.9516;EnBW Mobility
+DE;Rothenburger Str. 26;Zirndorf;90513;49.4353;10.9584;EnBW Mobility
+DE;Rathausplatz 2;Garmisch-Partenkirchen;82467;47.494284;11.104792;Fastned
+DE;Hauptstr. 97;Garmisch-Partenkirchen;82467;47.49028;11.11247;Shell
+DE;Werdenfelser Straße 28;Oberau;82496;47.554914;11.13669;EnBW Mobility
+DE;Höllgehau 2;Krumbach (Schwaben);86381;48.253618;10.355602;E.ON Drive
+DE;Spielplatzstraße 6;Günzburg;89312;48.433785;10.293633;EnBW Mobility
+DE;Autobahn 0;Burgau;89331;48.41352;10.42931;EnBW Mobility
+DE;Günztalstraße 2;Ichenhausen;89335;48.3698;10.3002;EnBW Mobility
+DE;Robert-Bosch-Str. 10;Jettingen-Scheppach;89343;48.41231;10.440169;Ionity
+DE;Robert-Bosch-Str. 10;Jettingen-Scheppach;89343;48.41184;10.441098;Shell
+DE;Robert-Bosch-Str. 1;Haßfurt;97437;50.03245;10.54182;EnBW Mobility
+DE;Steinbruch 12;Knetzgau;97478;49.981557;10.555571;Shell
+DE;Steinbruch 12;Knetzgau;97478;49.98233;10.55582;Ionity
+DE;Goethestr. 28;Rehau;95111;50.248326;12.028145;E.ON Drive
+DE;Sieggrubenstr. 2;Berg;95180;50.372371;11.787354;Ionity
+DE;Sieggrubenstr. 5;Berg;95180;50.372742;11.789503;Shell
+DE;Theodor-Heuss-Straße 2;Münchberg;95213;50.18908;11.77699;EnBW Mobility
+DE;August-Horch-Str. 6-8;Münchberg;95213;50.2024;11.7796;EnBW Mobility
+DE;Straubinger Str. 44;Abensberg;93326;48.81;11.8608;EnBW Mobility
+DE;Dassfeld 22;Siegenburg;93354;48.758381;11.835676;EnBW Mobility
+DE;Würzburger Str. 55;Biebelried;97318;49.766723;10.076089;Circle K
+DE;Am Dreistock 12;Kitzingen;97318;49.7554;10.1766;EnBW Mobility
+DE;Mainfrankenpark 21;Dettelbach;97337;49.777979;10.068774;Ionity
+DE;Korbacherstr. 5;Wiesentheid;97353;49.78565;10.341771;EnBW Mobility
+DE;Marktstraße 32a;Rüdenhausen;97355;49.768285;10.34219;Fastned
+DE;Kitzinger Str. 38;Schwarzach;97359;48.78975;10.21519;BP
+DE;Industriestr. 29A;Kronach;96317;50.23252;11.35054;EnBW Mobility
+DE;Lichtenfelser Str. 50;Kulmbach;95326;50.1045;11.43314;BP
+DE;Himmelkron 0;Himmelkron;95502;50.055972;11.609148;Ionity
+DE;Hofer Str. 2;Himmelkron;95502;50.05476;11.62273;BP
+DE;Bayreuther Straße 3;Himmelkron;95502;50.05619;11.60948;Allego
+DE;Am Christophsbühl 4;Marktschorgast;95509;50.08263;11.66323;EnBW Mobility
+DE;Am Christophsbühl 1;Marktschorngast;95509;50.08216;11.66394;Circle K
+DE;An der Autobahn 1;Neudrossenfeld;95512;50.037354;11.490633;BP
+DE;An der Autobahn 2;Neudrossenfeld;95512;50.037746;11.490413;Fastned
+DE;Gewerbestr Nord 19;Hurlach;86857;48.127569;10.834308;EnBW Mobility
+DE;Lechwiesen Nord 0;Landsberg am Lech;86899;48.05958;10.846766;Ionity
+DE;Lechwiesen Süd 0;Landsberg am Lech;86899;48.05813;10.847411;Ionity
+DE;Schongauer Str. 7;Landsberg am Lech;86899;48.03842;10.86474;BP
+DE;Breslauer Str. 27;Landsberg am Lech;86899;48.0497;10.8565;EnBW Mobility
+DE;Viktor-Frankl-Str. 1;Kaufering;86916;48.081084;10.85988;Shell
+DE;Lippacher Str. 1;Furth;84095;48.58377;12.06624;Shell
+DE;Siemensstraße 2;Wörth an der Isar;84109;48.625318;12.322641;BP
+DE;Landshuter Str. 54;Vilsbiburg;84137;48.45136;12.34291;Shell
+DE;Bamberger Str. 125;Lichtenfels;96215;50.13432;11.04672;EnBW Mobility
+DE;In der Au 29-31;Burgkunstadt;96224;50.136504;11.24977;Allego
+DE;Lichtenfelser Str. 45;Bad Staffelstein;96231;50.104589;11.006356;EnBW Mobility
+DE;Baumeister-Bufler-Str. 1;Weiler-Simmerberg;88171;47.5859;9.92354;EnBW Mobility
+DE;Hofriedplatz 2;Arnstein;97450;49.979;9.9652;EnBW Mobility
+DE;Wernfelder Strasse 3;Gemünden;97737;50.04907;9.70276;Shell
+DE;Würzburger Str. 3;Karlstadt;97753;49.956;9.77207;EnBW Mobility
+DE;Am Schlossfeld 4;Marktheidenfeld;97828;49.8224;9.54806;EnBW Mobility
+DE;Holzkirchen Nord 0;Holzkirchen;83607;47.891644;11.731666;Ionity
+DE;Holzkirchen Süd 0;Holzkirchen;83607;47.907;11.717;Ionity
+DE;Miesbacher Str. 33;Holzkirchen;83607;47.875748;11.710673;BP
+DE;Am Windfeld 19;Miesbach;83714;47.795205;11.836858;EnBW Mobility
+DE;Miltenberger Str. 13;Obernburg a. Main;63785;49.837205;9.144077;BP
+DE;Landstraße 6;Wörth am Main;63939;49.797804;9.156551;BP
+DE;Flurstraße 2;Schwindegg;84419;48.27435;12.258303;EnBW Mobility
+DE;Siemensstr. 4;Mühldorf a. Inn;84453;48.25014;12.501556;E.ON Drive
+DE;Siemensstr. 18;Mühldorf a. Inn;84453;48.2502;12.4951;EnBW Mobility
+DE;Parkackerstr. 1;Unterhaching;82008;48.05611;11.60124;EnBW Mobility
+DE;Grünwalder Weg 33;Unterhaching;82008;48.055441;11.602737;EnBW Mobility
+DE;Suedliche Muenchner Str. 27;Grünwald;82031;48.04667;11.52961;Shell
+DE;Am Gangsteig 5;Kirchheim b. München;85551;48.162024;11.756167;EnBW Mobility
+DE;Jedovnicestraße 10;Aschheim;85609;48.16584;11.71983;EnBW Mobility
+DE;Theodor-Fontane-Straße 14;Aschheim;85609;48.163421;11.731183;EnBW Mobility
+DE;Zusestraße 1;Brunnthal;85649;48.0414;11.66069;EnBW Mobility
+DE;Münchner Ring 1;Unterschleißheim;85716;48.27223;11.59117;Shell
+DE;Parkring 35-39;Garching;85748;48.249323;11.634365;Ionity
+DE;Am Schmidbach 3;Waidhofen;86579;48.579865;11.347918;EnBW Mobility
+DE;Ingolstädter Str. 3;Königsmoos;86669;48.664329;11.217976;E.ON Drive
+DE;Oberes Moos 1;Neumarkt i.d. Oberpfalz;92318;49.25968;11.45894;BP
+DE;Amberger Str. 18;Neumarkt i.d.OPf.;92318;49.28537;11.46591;BP
+DE;Regensburger Str. 90;Neumarkt i.d.OPf.;92318;49.267038;11.471487;E.ON Drive
+DE;Ludwig-Erhard-Ring 2;Berg b.Neumarkt i.d.OPf.;92348;49.313264;11.475269;Shell
+DE;Pyrbaumer Straße 3;Postbauer-Heng;92353;49.31171;11.35093;EnBW Mobility
+DE;An der Eichelfahrt 1;Burghaslach;96152;49.7399;10.6379;EnBW Mobility
+DE;Waidhauser Str. 33;Vohenstrauß;92648;49.61921;12.3476;BP
+DE;Neue Amberger Str. 111;Grafenwöhr;92655;49.7161;11.9172;EnBW Mobility
+DE;Am Gewerbepark 2A;Windischeschenbach;92670;49.804537;12.184248;Allego
+DE;Obere Tratt 4;Luhe-Wildenau;92706;49.590508;12.147235;Allego
+DE;Otto-Renner-Str. 1;Neu Ulm;89231;48.38645;10.03546;BP
+DE;Wegenerstr. 1;Neu-Ulm;89231;48.377727;10.006161;Shell
+DE;Illertissen 0;Illertissen;89257;48.219137;10.127765;Ionity
+DE;Leitschäcker 2;Illertissen;89257;48.219536;10.127541;Circle K
+DE;Memminger Strasse 49;Illertissen;89257;48.21719;10.102991;Shell
+DE;Nersinger Straße 28;Elchingen;89275;48.4486;10.09748;EnBW Mobility
+DE;An der Leibi 1;Nersingen;89278;48.416585;10.100805;Circle K
+DE;Nürnberger Str. 0;Altdorf b. Nürnberg;90518;49.383303;11.343168;Ionity
+DE;An der Westtangente 0;Altdorf b. Nürnberg;90518;49.383679;11.34078;EnBW Mobility
+DE;Nürnberger Str. 25;Altdorf b. Nürnberg;90518;49.384439;11.348849;BP
+DE;Wendelsteiner Str. 5a;Feucht;90537;49.365658;11.207221;Ionity
+DE;Am Gewerbepark 2;Röthenbach a.d.Pegnitz;90552;49.4798;11.2256;EnBW Mobility
+DE;Diepersdorfer Str. 2-14;Schwaig b. Nürnberg;90571;49.46882;11.20854;EnBW Mobility
+DE;Schwarzleite 2;Schnaittach;91220;49.567291;11.327495;BP
+DE;Juraleite 2;Schnaittach;91220;49.618798;11.408411;Circle K
+DE;Seeäckerstraße 4-6;Neunkirchen am Sand;91233;49.5208;11.33563;EnBW Mobility
+DE;Vogelherd 5a;Alfeld;91236;49.410965;11.544176;EnBW Mobility
+DE;Glaserstr. 1;Dietmannsried;87463;47.811904;10.302936;Ionity
+DE;Doktorweg 1;Fürstenzell;94081;48.52384;13.31848;BP
+DE;Bahnhofstr. 14;Fürstenzell;94081;48.520729;13.317497;E.ON Drive
+DE;Tresdorf 7C;Tittling;94104;48.735435;13.373461;EnBW Mobility
+DE;Logistikring 10;Reichertshofen;85084;48.6434;11.52016;EnBW Mobility
+DE;Joseph-Fraunhofer-Str. 38;Pfaffenhofen a.d.Ilm;85276;48.537752;11.514274;Shell
+DE;Klosterberg 2;Scheyern;85298;48.50017;11.45239;EnBW Mobility
+DE;Robert-Koch-Str. 1;Schweitenkirchen;85301;48.510026;11.581762;Shell
+DE;Robert-Koch-Str. 1;Schweitenkirchen;85301;48.51093;11.582045;Ionity
+DE;Bahnhofstr. 24;Regen;94209;48.96973;13.13423;BP
+DE;Bärnzeller Str. 5;Zwiesel;94227;49.00105;13.2201;BP
+DE;Regener Str. 70;Zwiesel;94227;49.00308;13.219249;EnBW Mobility
+DE;Dieselstraße 16;Schierling;84069;48.838985;12.119022;BP
+DE;Pommernstr. 4;Neutraubling;93073;48.98073;12.19266;EnBW Mobility
+DE;Gleiwitzer Str. 8;Neutraubling;93073;48.98823;12.18936;BP
+DE;Regensburger Str. 20;Pentling;93080;48.960543;12.048639;Circle K
+DE;Edekastr. 4;Obertraubling;93083;48.9705;12.16123;BP
+DE;Gewerbepark B 3;Wörth an der Donau;93086;49.001807;12.365263;BP
+DE;Im Gewerbepark B5/B7;Wörth an der Donau;93086;49.000984;12.36555;EnBW Mobility
+DE;Neutraublinger Str 12;Barbing;93092;49.001247;12.197321;EnBW Mobility
+DE;Regensburger Str. 71;Sünching;93104;48.8858;12.3454;EnBW Mobility
+DE;Deuerlinger Str. 1;Nittendorf;93152;49.03052;11.94314;Shell
+DE;Breiten-Nord 2;Brunn;93164;49.09118;11.88809;Circle K
+DE;Bamberger Str. 11;Bad Königshofen i. Grabfeld;97631;50.297186;10.471236;E.ON Drive
+DE;Rosenheimer Str. 68;Bad Aibling;83043;47.855468;12.015893;Shell
+DE;Aiblinger Au 52;Kolbermoor;83059;47.851146;12.017452;BP
+DE;Rosenheimer Str. 83;Raubling;83064;47.804821;12.119791;BP
+DE;Samerberg Nord 0;Rohrdorf;83101;47.80295;12.177744;Ionity
+DE;Samerberg Süd 0;Rohrdorf;83101;47.801931;12.176123;Ionity
+DE;Riedstraße 24;Flintsbach am Inn;83126;47.730583;12.113146;EnBW Mobility
+DE;Theodor-Sanne-Str. 3;Bernau a. Chiemsee;83233;47.815394;12.366626;Ionity
+DE;Theodor-Sanne-Str. 4;Bernau am Chiemsee;83233;47.8146;12.3678;BP
+DE;An der Autobahn 1;Kammerstein;91126;49.311207;11.002323;BP
+DE;Rother Str. 44;Rednitzhembach;91126;49.294645;11.082583;BP
+DE;Nürnberger Str. 41;Roth;91154;49.25252;11.086464;EnBW Mobility
+DE;An der Autobahn O 2;Hilpoltstein;91161;49.161083;11.26024;Allego
+DE;Zeppelinstr. 2;Röttenbach;91187;49.15769;11.04093;BP
+DE;Pleinfelder Str. 66 b-e;Georgensgmünd;97766;49.177042;11.011883;EnBW Mobility
+DE;Schellenbruckplatz 49;Eggenfelden;84307;48.400845;12.748561;EnBW Mobility
+DE;Am Brunnfeld 6;Schwandorf;92421;49.313871;12.149881;EnBW Mobility
+DE;Am Brunnfeld 8;Schwandorf;92421;49.313553;12.144607;EnBW Mobility
+DE;Am Richtfeld 1;Wackersdorf;92442;49.313406;12.158518;EnBW Mobility
+DE;Am Bahnhof 4;Oberviechtach;92526;49.454632;12.415793;E.ON Drive
+DE;Wernberg-Köblitz 0;Wernberg-Köblitz;92533;49.532262;12.13503;Ionity
+DE;Keplerstr. 1;Wernberg-Köblitz;92533;49.53265;12.13524;Shell
+DE;Gewerbegebiet Trisching 11;Schmidgaden;92546;49.437503;12.053476;EnBW Mobility
+DE;Im Naabtalpark 46;Burglengenfeld;93133;49.1916;12.0443;EnBW Mobility
+DE;Nordgaustraße 10;Maxhütte-Haidhof;93142;49.192083;12.101278;EnBW Mobility
+DE;Am Eschenbach 1;Werneck;97440;50.003327;10.117434;Ionity
+DE;Hauptstr. 1;Gerolzhofen;97447;49.90961;10.355135;EnBW Mobility
+DE;Lehmgrube 1;Stadtlauringen;97488;50.1831;10.3695;BP
+DE;Oberwerrner Weg 0;Euerbach;97502;50.062347;10.145342;Fastned
+DE;Am Zauser 1;Euerbach;97502;50.0609;10.1442;EnBW Mobility
+DE;Oberwerrner Weg 10;Euerbach;97502;50.062846;10.144527;BP
+DE;Starnberger Weg 60;Gilching;82205;48.1067;11.291296;BP
+DE;Bruckerstraße 34a;Inning am Ammersee;82266;48.08885;11.15125;BP
+DE;Weilheimer Str. 21;Pöcking;82343;47.965056;11.298216;EnBW Mobility
+DE;Bayerischer Wald Nord 0;Hunderdorf;94336;48.931488;12.70785;Ionity
+DE;Bayerischer Wald Süd 0;Hunderdorf;94336;48.931372;12.705783;Ionity
+DE;Bernauer Straße 20;Kirchroth;94356;48.947575;12.545269;BP
+DE;Gottlieb-Daimler-Straße 4;Mitterteich;95666;49.93671;12.227068;BP
+DE;Ludwig-Erhard-Str. 4;Mitterteich;95666;49.937171;12.221622;EnBW Mobility
+DE;Traunring 2;Traunreut;83301;47.965;12.5871;EnBW Mobility
+DE;Alte Pallinger Straße 3;Trostberg;83308;48.02568;12.55887;EnBW Mobility
+DE;Breslauer Straße 9;Siegsdorf;83313;47.82855;12.63648;EnBW Mobility
+DE;Salzburger Str. 49;Waging am See;83329;47.934309;12.741446;BP
+DE;Mindelheimer Straße 1;Türkheim;86942;48.042457;10.620275;Allego
+DE;Eidlerholzstr. 22;Erkheim;87746;48.02583;10.327691;Shell
+DE;Gutenbergstr. 2;Ungerhausen;87781;48.01847;10.27311;Circle K
+DE;Augsburger Str. 67;Weißenburg i.Bay.;91781;49.020352;10.964524;Allego
+DE;Weißenbacher Str. 62;Selb;95100;50.167733;12.11855;Allego
+DE;Leibnizstraße 14;Höchberg;97204;49.76814;9.86349;EnBW Mobility
+DE;Am Wiesenweg 11;Hausen b. Würzburg;97262;49.911647;10.001194;Shell
+DE;Riedener Wald Ost 0;Hausen bei Würzburg;97262;49.943996;10.020716;Ionity
+DE;Riedener Wald West 0;Hausen bei Würzburg;97262;49.944645;10.016529;Ionity
+DE;An der Ostbahn 5;Berlin;10243;52.50886;13.441863;Allego
+DE;Buchberger Str. 30;Berlin;10365;52.50711;13.486255;Shell
+DE;Margarete-Sommer-Str. 2;Berlin;10407;52.531031;13.44157;Circle K
+DE;Landsberger Allee 119;Berlin;10407;52.529386;13.458419;EnBW Mobility
+DE;Grellstr. 75;Berlin;10409;52.54539;13.429646;Shell
+DE;Kurfürstendamm 129 A;Berlin;10711;52.49665;13.29148;EnBW Mobility
+DE;Hohenzollerndamm 41;Berlin;10713;52.48853;13.30656;Shell
+DE;Bundesallee 200;Berlin;10717;52.492737;13.331541;Shell
+DE;Dudenstr. 19;Berlin;10965;52.484439;13.381332;BP
+DE;Yorckstr 38-39;Berlin;10965;52.493109;13.370179;EnBW Mobility
+DE;Oranienstr. 138;Berlin;10969;52.50399;13.40812;Shell
+DE;Grenzallee 6;Berlin;12057;52.469803;13.462076;BP
+DE;Tempelhofer Damm 24-30;Berlin;12101;52.480742;13.385571;Shell
+DE;Schöneberger Str. 19-20;Berlin;12103;52.501144;13.375648;BP
+DE;Mariendorfer Damm 170-172;Berlin;12107;52.436908;13.388385;Shell
+DE;Malteserstr. 136;Berlin;12249;52.420926;13.3597;EnBW Mobility
+DE;Nahmitzer Damm 26;Berlin;12277;52.40814;13.37241;EnBW Mobility
+DE;Bahnhofstraße 1;Berlin;12305;52.387166;13.4078;Shell
+DE;Tempelhofer Weg 11;Berlin;12347;52.45845;13.425514;Shell
+DE;Buckower Damm 50;Berlin;12349;52.439735;13.434346;Shell
+DE;Eichenauer Weg 61;Berlin;12355;52.413496;13.492301;Shell
+DE;Köpenicker Landstr. 294;Berlin;12437;52.464801;13.496878;BP
+DE;Schnellerstraße 20;Berlin;12439;52.46009;13.50378;BP
+DE;Rummelsburger Landstraße 16;Berlin;12459;52.480594;13.502334;Shell
+DE;An der Wuhlheide 240-242;Berlin;12459;52.455371;13.556015;BP
+DE;Salvador-Allende-Straße 115;Berlin;12555;52.45221;13.59221;EnBW Mobility
+DE;Alt-Kaulsdorf 45-49;Berlin;12621;52.505561;13.588271;Shell
+DE;Hultschiner Damm 129 - 130;Berlin;12623;52.486658;13.604211;Shell
+DE;Stendaler Str. 176;Berlin;12627;52.545325;13.603627;Shell
+DE;Märkische Allee 61;Berlin;12681;52.521612;13.540396;Shell
+DE;Alt-Biesdorf 38;Berlin;12683;52.50688;13.56592;EnBW Mobility
+DE;Konrad-Wolf-Straße 24;Berlin;13055;52.543787;13.490625;Shell
+DE;Ferdinand-Schultze-Str. 106;Berlin;13055;52.543979;13.508305;EnBW Mobility
+DE;Rhinstr. 240;Berlin;13055;52.54707;13.509567;Allego
+DE;Hermann-Hesse-Str. 14;Berlin;13156;52.580729;13.400897;Shell
+DE;Wollankstrasse 16;Berlin;13187;52.56583;13.39524;Shell
+DE;Jülicher Straße 1;Berlin;13357;52.55278;13.3918;Shell
+DE;Oranienburger Str. 61;Berlin;13437;52.589884;13.334643;Shell
+DE;Hermsdorfer Damm 141-143;Berlin;13467;52.61585;13.30068;Shell
+DE;Brunsbütteler Damm 87;Berlin;13581;52.532882;13.185217;Allego
+DE;Brunsbütteler Damm 144;Berlin;13581;52.53411;13.17589;EnBW Mobility
+DE;Alte Allee 0;Berlin;14055;52.501791;13.277195;E.ON Drive
+DE;Kaiserdamm 34;Berlin;14057;52.510208;13.276921;Shell
+DE;Potsdamer Str. 55;Potsdam;14469;52.419491;13.012575;BP
+DE;Britzer Str. 43;Eberswalde;16225;52.847413;13.789172;Shell
+DE;Heegermühler Straße 1a;Eberswalde;16225;52.835075;13.794451;EnBW Mobility
+DE;toom, Eberswalder Straße 4, 16227 Eberswalde 0;Eberswalde;16227;52.840167;13.769116;E.ON Drive
+DE;McDonald's-Str. 1;Ahrensfelde;16356;52.59665;13.60041;BP
+DE;Spenglerstr. 2;Ahrensfelde;16356;52.608122;13.529102;BP
+DE;Karower Weg 1a;Ahrensfelde;16356;52.60119;13.51451;Shell
+DE;Freienwalder Chaussee 21B;Ahrensfelde;16356;52.606769;13.617354;Shell
+DE;Wassmannsdorfer Allee 1;Schönefeld;12529;52.36837;13.46758;Shell
+DE;Robert-Guthmann-Straße 1;Königs Wusterhausen;15713;52.31453;13.66267;BP
+DE;Goethestr. 37;Zeuthen;15738;52.347714;13.629675;Shell
+DE;Chausseestr. 1;Wildau;15745;52.313446;13.605182;Allego
+DE;Gewerbepark 42;Wildau;15745;52.319748;13.596419;E.ON Drive
+DE;A 13 Berstetal 0;Luckau;15926;51.91191;13.79653;BP
+DE;A 13 Rüblingheide 0;Luckau;15926;51.88879;13.83719;BP
+DE;Hamburger Str. 47;Nauen;14641;52.610801;12.856978;Allego
+DE;Berliner Str. 123;Nauen;14641;52.595267;12.887338;Circle K
+DE;Alter Spandauer Weg 5;Wustermark;14641;52.540085;12.977601;BP
+DE;Rostocker Str. 8;Wustermark;14641;52.565831;12.975381;Shell
+DE;Landhausstr. 11;Eggersdorf;15345;52.539595;13.828408;Shell
+DE;Stienitzstr. 15;Hoppegarten;15366;52.541586;13.649886;Shell
+DE;Altlandsberger Chaussee 27;Hoppegarten;15366;52.54439;13.64702;BP
+DE;Handwerkerstr 34;Hoppengarten;15366;52.503312;13.632772;EnBW Mobility
+DE;Frankfurter Chaussee 67;Fredersdorf-Vogelsdorf;15370;52.499792;13.74477;EnBW Mobility
+DE;Frankfurter Chaussee 68;Vogelsdorf;15370;52.499444;13.743632;BP
+DE;Eduardshof 5-7;Bad Freienwalde (Oder);16259;52.794244;14.041286;EnBW Mobility
+DE;An der A111 0;Hohen Neuendorf;16540;52.640926;13.244108;E.ON Drive
+DE;Kurt-Tucholsky-Str. 33;Hohen Neuendorf;16540;52.66248;13.27132;Allego
+DE;Berliner Str. 96b;Hohen Neuendorf;16540;52.66004;13.28711;Shell
+DE;Hauptstr. 211;Birkenwerder;16547;52.70411;13.269056;EnBW Mobility
+DE;Eichstädter Chaussee 4;Oberkrämer;16727;52.708257;13.107419;Circle K
+DE;Im Gewerbepark 2D;Oberkrämer;16727;52.709772;13.107945;Ionity
+DE;Oranienburger Str. 35;Gransee;16775;52.999407;13.154781;Shell
+DE;Eberswalder Straße 6;Löwenberger Land;16775;52.898284;13.157323;EnBW Mobility
+DE;Liebenwerdaer Str. 46;Lauchhammer;1979;51.469;13.7602;EnBW Mobility
+DE;Schipkauer Str. 20;Schwarzheide;1987;51.466638;13.868156;Circle K
+DE;Senftenberger Straße 29;Klettwitz;1998;51.537585;13.911333;EnBW Mobility
+DE;Am Kaufland 2;Lübbenau /Spreewald;3222;51.865542;13.939201;EnBW Mobility
+DE;Auto-Focus 4;Fürstenwalde /Spree;15517;52.337626;14.067541;E.ON Drive
+DE;August-Bebel-Str. 71;Fürstenwalde /Spree;15517;52.338155;14.074101;Shell
+DE;Friedenstraße 36;Fürstenwalde/ Spree;15517;52.33582;14.07331;BP
+DE;Rebstockstraße  2 2;Fürstenwalde/Spree-Nord;15517;52.37848;14.06463;E.ON Drive
+DE;Fretzdorfer Steinstr. 9;Wittstock /Dosse;16909;53.067996;12.53338;Shell
+DE;Hamburgerstraße 0;Wittstock/Dosse;16909;53.15744;12.45124;Fastned
+DE;Potsdamer Str. 82;Werder (Havel);14542;52.364629;12.940459;BP
+DE;An der Autobahn 1a;Michendorf;14552;52.302217;13.024325;Shell
+DE;Im Gewerbegebiet 2;Wollin;14778;52.288292;12.464917;EnBW Mobility
+DE;Rostocker Straße 2;Pritzwalk;16928;53.15852;12.17194;EnBW Mobility
+DE;Parkallee 1;Genshagen;14974;52.30926;13.31369;Shell
+DE;Rousseauallee 22;Ludwigsfelde;14974;52.316751;13.221462;EnBW Mobility
+DE;Osdorfer Ring 33;Großbeeren;14979;52.378057;13.312268;BP
+DE;Am Fichtenplan Nord 0;Mittenwalde;15749;52.317754;13.496276;Ionity
+DE;Am Fichtenplan Süd 0;Mittenwalde;15749;52.316286;13.494771;Ionity
+DE;Stubenrauchstr. 26A;Zossen;15806;52.22734;13.44468;Shell
+DE;Am Lückefeld 2;Blankenfelde-Mahlow;15831;52.35797;13.43215;BP
+DE;Am Lückefeld 90;Blankenfelde-Mahlow;15831;52.359166;13.433878;EnBW Mobility
+DE;Am Lückefeld 99;Blankenfelde-Mahlow;15831;52.357663;13.433643;EnBW Mobility
+DE;Klein Kienitzer Str. 2;Rangsdorf;15834;52.29827;13.455742;Shell
+DE;Prenzlauer Str. 32;Angermünde;16278;53.02881;13.994029;Shell
+DE;Landgrabenpark 1;Schwedt /Oder;16303;53.0655;14.2734;EnBW Mobility
+DE;Zehdenicker Str. 33;Templin;17268;53.10346;13.4773;Shell
+DE;Stapelfeldtstraße 4;Bremen;28237;53.110669;8.754338;BP
+DE;Stapelfeldstr. 4;Bremen;28237;53.11135;8.75289;BP
+DE;Oslebshauser Tor 5;Bremen;28239;53.137246;8.740831;Shell
+DE;Huchtinger Heerstr. 55;Bremen;28259;53.058213;8.735535;Shell
+DE;Alter Dorfweg 30-50;Bremen;28259;53.047125;8.742675;Allego
+DE;Hermann-Entholt-Straße 0;Bremen;28277;53.0346;8.829084;EnBW Mobility
+DE;Adam-Smith-Str. 0;Bremen;28307;53.027982;8.940329;E.ON Drive
+DE;Hans-Bredow-Straße 20;Bremen;28307;53.052143;8.960209;EnBW Mobility
+DE;Hemelinger Heerstr. 16-20;Bremen;28309;53.046475;8.892415;EnBW Mobility
+DE;Osterholzer Heerstr. 222;Bremen;28325;53.057638;8.962918;Shell
+DE;Auf den Delben 27;Bremen;28719;53.141303;8.713701;Allego
+DE;Am Rabenfeld 15;Bremen;28757;53.182072;8.622053;Shell
+DE;Barkhausenstr. 50;Bremerhaven;27568;53.551632;8.568227;BP
+DE;Rheinstr. 102;Bremerhaven;27570;53.545327;8.595089;E.ON Drive
+DE;Boschstr. 4;Bremerhaven;27574;53.5216;8.6051;EnBW Mobility
+DE;Amsickstraße 60;Hamburg;20097;53.543259;10.021737;Shell
+DE;Fruchtallee 95;Hamburg;20259;53.5707;9.95365;Shell
+DE;Eiffestr. 506;Hamburg;20537;53.551413;10.052119;BP
+DE;Großmannstraße 195-211;Hamburg;20539;53.536459;10.064925;BP
+DE;Curslacker Neuer Deich 34;Hamburg;21029;53.481881;10.207608;BP
+DE;Ladenbeker Furtweg 136;Hamburg;21033;53.49737;10.1805;Shell
+DE;Wilhelm-Iwan-Ring 1;Hamburg;21035;53.489873;10.114809;BP
+DE;Nettelnburger Landweg 2;Hamburg;21035;53.486699;10.183866;BP
+DE;Bremer Straße 112;Hamburg;21073;53.45181;9.97129;Shell
+DE;Stader Str. 294;Hamburg;21075;53.471037;9.923615;BP
+DE;Raststätte Harburger Berge West 0;Hamburg;21077;53.423998;9.962849;E.ON Drive
+DE;Raststätte Harburger Berge Ost 0;Hamburg;21077;53.42415;9.966352;E.ON Drive
+DE;Maldfeldstr. 2;Hamburg;21077;53.4296;9.93546;EnBW Mobility
+DE;Bremer Straße 300;Hamburg;21077;53.438699;9.936156;BP
+DE;Mengestr. 14;Hamburg;21107;53.500341;9.994205;BP
+DE;Otto-Brenner-Str. 6;Hamburg;21109;53.490281;10.018852;BP
+DE;Georgswerder Bogen 12;Hamburg;21109;53.518846;10.022129;Shell
+DE;Altenwerder Hauptdeich 0;Hamburg;21129;53.513012;9.916437;E.ON Drive
+DE;Aluminiumstr. 5;Hamburg;21129;53.51743;9.89043;Circle K
+DE;Neßdeich 191;Hamburg;21129;53.536778;9.844347;BP
+DE;Hardauring 34;Hamburg;21147;53.4777;9.8845;EnBW Mobility
+DE;Cuxhavener Str. 361;Hamburg;21149;53.472475;9.848004;Shell
+DE;Ahrensburger Str. 35;Hamburg;22041;53.578309;10.093591;Shell
+DE;Wandsbeker Zollstraße 95;Hamburg;22041;53.57684;10.0811;EnBW Mobility
+DE;Friedrich-Ebert-Damm 171;Hamburg;22047;53.589581;10.100335;Shell
+DE;Alter Teichweg 65;Hamburg;22049;53.58467;10.05791;EnBW Mobility
+DE;Dehnhaide 49;Hamburg;22081;53.57949;10.04501;BP
+DE;Weidestr. 122c;Hamburg;22083;53.58185;10.027591;Allego
+DE;Winterhuder Weg 25;Hamburg;22085;53.573575;10.022581;BP
+DE;Amandus-Stubbe-Straße 6;Hamburg;22113;53.505758;10.089668;BP
+DE;Bargteheider Str. 83;Hamburg;22143;53.603608;10.145898;Allego
+DE;Rahlstedter Str. 87;Hamburg;22149;53.59755;10.1531;BP
+DE;An der Walddörferbahn 1;Hamburg;22159;53.604348;10.116073;Allego
+DE;Bramfelder Chaussee 136;Hamburg;22177;53.60357;10.07064;EnBW Mobility
+DE;Steilshooper Allee 55;Hamburg;22309;53.60912;10.051687;Shell
+DE;Schwarzer Weg 2-6;Hamburg;22309;53.6072;10.0547;EnBW Mobility
+DE;Alsterkrugchaussee 341;Hamburg;22335;53.621229;10.009732;Shell
+DE;Langenhorner Chaussee 53-61;Hamburg;22335;53.638807;10.01319;BP
+DE;Lentersweg 38-40;Hamburg;22339;53.639094;10.027728;EnBW Mobility
+DE;Meiendorfer Mühlenweg 6A;Hamburg;22393;53.644477;10.122;BP
+DE;Harksheider Str. 35;Hamburg;22399;53.662815;10.07859;Shell
+DE;Poppenbütteler Weg 126;Hamburg;22399;53.649732;10.064419;BP
+DE;Holsteiner Chaussee 274;Hamburg;22457;53.634463;9.911479;EnBW Mobility
+DE;Pinneberger Str. 1-3;Hamburg;22457;53.632408;9.909839;BP
+DE;Holsteiner Chaussee 55;Hamburg;22523;53.614715;9.905988;BP
+DE;Holsteiner Chaussee 130;Hamburg;22523;53.6205;9.910861;EnBW Mobility
+DE;Kamerbalken 17;Hamburg;22525;53.5935;9.92301;EnBW Mobility
+DE;Kieler Str. 285;Hamburg;22525;53.58383;9.932856;BP
+DE;Kieler Str. 314;Hamburg;22525;53.58587;9.93324;BP
+DE;Kieler Str. 499;Hamburg;22525;53.5974;9.9211;EnBW Mobility
+DE;Julius-Vosseler-Str. 40;Hamburg;22527;53.593853;9.944519;Allego
+DE;Kollaustr. 39;Hamburg;22529;53.603066;9.961459;Shell
+DE;Alte Kollaustraße 44-46;Hamburg;22529;53.604023;9.965893;EnBW Mobility
+DE;Osdorfer Landstr. 25;Hamburg;22607;53.570474;9.871881;BP
+DE;Stresemannstraße 329;Hamburg;22761;53.563814;9.925584;BP
+DE;Van-der-Smissen-Str. 1-4;Hamburg;22767;53.543737;9.941661;BP
+DE;Rüdesheimer Str. 121-123;Darmstadt;64295;49.853181;8.644179;Shell
+DE;Hanauer Landstraße 517-543;Frankfurt am Main;60386;50.13046;8.761239;EnBW Mobility
+DE;Victor-Slotosch-Straße 11;Frankfurt am Main;60388;50.143463;8.747893;EnBW Mobility
+DE;Kurmarkstraße 3;Frankfurt am Main;60437;50.203782;8.702667;EnBW Mobility
+DE;Eugen-Hartmann-Str. 7;Frankfurt am Main;60488;50.14704;8.609;Fastned
+DE;Niederräder Ufer 51;Frankfurt am Main;60528;50.088479;8.63574;Shell
+DE;Thea-Rasche-Straße 0;Frankfurt am Main;60549;50.055256;8.587337;Allego
+DE;Flughafen Frankfurt am Main P632;Frankfurt am Main;60549;50.02635;8.58725;Allego
+DE;Teutonenweg 52;Frankfurt am Main;65929;50.893889;12.947501;BP
+DE;Brüder-Grimm-Str. 22-24;Hanau;63450;50.1281;8.91781;BP
+DE;Maintaler Straße 20;Hanau;63452;50.14755;8.901;BP
+DE;Kinzigbogen 1-16;Hanau;63452;50.146001;8.93276;EnBW Mobility
+DE;Edisonstraße 3;Hanau;63457;50.11474;8.929686;EnBW Mobility
+DE;Rodgaustr. 6;Hanau;63457;50.116756;8.929153;Circle K
+DE;Leipziger Str. 194;Kassel;34123;51.30135;9.53341;BP
+DE;Leipziger Str. 331;Kassel;34123;51.295347;9.546551;Allego
+DE;Holländische Straße 203;Kassel;34127;51.341267;9.479556;EnBW Mobility
+DE;Druseltalstraße 3;Kassel;34131;51.307123;9.447098;BP
+DE;Kronenackerstr. 2;Kassel;34132;51.2739;9.4417;EnBW Mobility
+DE;Frankfurter Str. 225;Kassel;34134;51.288987;9.475287;Allego
+DE;Strahlenbergerstr. 118;Offenbach am Main;63067;50.10642;8.731957;Shell
+DE;Bierstadter Str. 51;Wiesbaden;65189;50.083283;8.261874;BP
+DE;Mainzer Str. 103;Wiesbaden;65189;50.06217;8.252317;BP
+DE;Otto-Wallach-Str. 5;Wiesbaden;65203;50.044114;8.217868;EnBW Mobility
+DE;Äppelallee 69;Wiesbaden;65203;50.045247;8.217173;Shell
+DE;Ostring 2;Wiesbaden;65205;50.0573;8.3434;EnBW Mobility
+DE;Amperestraße 1;Bensheim;64625;49.672908;8.597124;BP
+DE;Amperestr. 2;Bensheim;64625;49.671954;8.594382;EnBW Mobility
+DE;Wormser Straße 53;Bensheim;64625;49.676285;8.611732;BP
+DE;Berliner Ring 81;Bensheim;64625;49.681921;8.603885;Fastned
+DE;Lorscher Straße 53;Heppenheim;64646;49.643989;8.625536;BP
+DE;Tankstelle BAB Süd 1;Viernheim;68519;49.526444;8.573265;Shell
+DE;Autobahnraststätte Pfungstadt Ost 0;Pfungstadt;64319;49.812055;8.579113;EnBW Mobility
+DE;Eschollbrücker Str. 47;Pfungstadt;64319;49.804354;8.583247;Circle K
+DE;Mainstr. 128;Pfungstadt;64319;49.810205;8.588212;EnBW Mobility
+DE;Nordring 19;Griesheim;64347;49.8689;8.55385;Shell
+DE;Bahnhofstr. 80;Groß-Bieberau;64401;49.80732;8.2521;BP
+DE;Bahnhofstr. 84;Groß-Bieberau;64401;49.806961;8.825304;BP
+DE;Georg-August-Zinn-Str. 81;Groß-Umstadt;64823;49.8721;8.91574;Shell
+DE;Röntgenstr. 3;Groß-Zimmern;64846;49.8817;8.813;EnBW Mobility
+DE;Großostheimer Str. 18;Schaafheim;64850;49.92442;9.01191;BP
+DE;Keltenstraße 20;Fulda;36043;50.529599;9.690484;EnBW Mobility
+DE;Königsküppel 15;Hünfeld;36088;50.659666;9.673954;Allego
+DE;Am Kalkofen 0;Tann (Rhön);36142;50.640776;10.024717;E.ON Drive
+DE;Reinhardshain Nord 0;Grünberg;35305;50.623593;8.894967;Ionity
+DE;Reinhardshain Süd 0;Grünberg;35305;50.622672;8.896404;Ionity
+DE;Marburger Straße 44;Gießen;35390;50.59419;8.68159;EnBW Mobility
+DE;Ferniestr. 4;Gießen;35394;50.57151;8.68999;Fastned
+DE;Bänningerstraße 9;Gießen;35394;50.57171;8.68589;EnBW Mobility
+DE;Schiffenberger Weg 109A;Gießen;35394;50.572349;8.690731;Shell
+DE;Alter Weg 3;Pohlheim;35415;50.53879;8.754375;EnBW Mobility
+DE;Am Lindenbaum 1;Langgöns;35428;50.49298;8.65587;EnBW Mobility
+DE;Am Augarten 1;Wettenberg;35435;50.611557;8.647531;BP
+DE;Gießener Pforte 33;Linden;35440;50.539368;8.650205;EnBW Mobility
+DE;Bänningerstr. 3;Reiskirchen;35447;50.596155;8.818108;Circle K
+DE;Ludwig-Rinn-Str. 62-64;Heuchelheim a. d. Lahn;35452;50.577521;8.63518;E.ON Drive
+DE;Industriestraße 1;Mörfelden;64546;49.97908;8.58154;BP
+DE;Farmstraße 101;Mörfelden-Walldorf;64546;50.0113;8.585;EnBW Mobility
+DE;Im Mehlsee 5;Büttelborn;64572;49.903116;8.524007;Shell
+DE;Bensheimer Str. 7;Gernsheim;64579;49.7532;8.49297;EnBW Mobility
+DE;Robert-Bunsen-Str. 57-64;Gernsheim;64579;49.76934;8.49547;Shell
+DE;Hessenring 2;Rüsselsheim;65428;49.986921;8.450552;Shell
+DE;Mainzer Straße 95;Rüsselsheim;65428;49.993163;8.38713;BP
+DE;Am Steinmarkt 1;Rüsselsheim am Main;65428;49.967965;8.390887;EnBW Mobility
+DE;Rudolf-Diesel-Str. 2;Bad Hersfeld;36251;50.852119;9.726098;BP
+DE;Heinrich-von-Stephan-Straße 4;Bad Hersfeld;36251;50.86368;9.70698;EnBW Mobility
+DE;An der Haune 1a;Bad Hersfeld;36251;50.86253;9.72253;BP
+DE;Kirchheim 0;Kirchheim;36275;50.833765;9.571157;Ionity
+DE;Hauptstr. 1;Kirchheim;36275;50.833648;9.57396;Shell
+DE;Industriestraße 4;Kirchheim;36275;50.8333;9.5723;EnBW Mobility
+DE;Im Biegen 1;Neuenstein;36286;50.91275;9.576871;Shell
+DE;An den Drei Hasen 55;Oberursel (Taunus);61440;50.208564;8.599333;Allego
+DE;Frankfurter Landstr. 200;Oberursel (Taunus);61440;50.180389;8.605111;BP
+DE;Langenbergstraße 9;Baunatal;34225;51.256424;9.412949;BP
+DE;Am Fieseler Werk 7;Lohfelden;34253;51.28689;9.52975;Circle K
+DE;Hannoversche Str. 72;Niestetal;34266;51.319984;9.546738;EnBW Mobility
+DE;Albert-Einstein-Straße 1;Fuldabrück;34277;51.27323;9.50209;EnBW Mobility
+DE;Raststätte Bühleck Nord 0;Zierenberg;34289;51.38223;9.2468;E.ON Drive
+DE;Raststätte Bühleck Süd 0;Zierenberg;34289;51.38118;9.239556;E.ON Drive
+DE;Grebensteiner Str. 6;Hofgeismar;34369;51.483354;9.387813;BP
+DE;Grebensteiner Str. 23;Hofgeismar;34369;51.481432;9.38993;BP
+DE;Görlitzer Str. 3;Calden;34379;51.412;9.3941;EnBW Mobility
+DE;Warburger Str. 45;Wolfhagen;34466;51.402879;9.183684;Shell
+DE;Warburger Str. 45;Wolfhagen;34466;51.402117;9.18424;Ionity
+DE;Wolfhager Str. 23-25;Breuna;34479;51.4121;9.1825;EnBW Mobility
+DE;Industriestr. 2;Wetzlar;35582;50.563;8.6091;EnBW Mobility
+DE;Im Dollenstück 2;Hüttenberg;35625;50.521852;8.59014;EnBW Mobility
+DE;Katzenfurt Süd 0;Ehringshausen;35630;50.620866;8.3624;Ionity
+DE;Autobahnraststätte 0;Ehringshausen;35630;50.620347;8.362918;Ionity
+DE;Frankfurter Strasse 175;Dillenburg;35683;50.73567;8.29052;Shell
+DE;Bahnhofstraße 10;Haiger;35708;50.74264;8.22121;EnBW Mobility
+DE;Storchweg 2;Dietzhölztal;35716;50.834692;8.325986;BP
+DE;Dollenberg Ost 0;Herborn;35745;50.688908;8.295883;Ionity
+DE;Im Breiten Boden 2;Herborn;35745;50.675846;8.278724;Shell
+DE;Marburgerstr 52;Herborn-Seelbach;35745;50.698856;8.34421;EnBW Mobility
+DE;Lindenstr. 42;Weilburg;35781;50.4939;8.2466;EnBW Mobility
+DE;Daimlerstr. 3;Merenberg;35799;50.499451;8.185447;Ionity
+DE;Bad Camberg West 0;Bad Camberg;65520;50.300794;8.234861;Ionity
+DE;Beuerbacher Landstraße 1;Bad Camberg;65520;50.2945;8.2539;EnBW Mobility
+DE;Mundipharmastr. 1;Limburg;65549;50.397498;8.075459;EnBW Mobility
+DE;Brüsseler Straße 14;Limburg an der Lahn;65552;50.37993;8.09248;Fastned
+DE;Mainzer Landstr. 11-14;Hadamar;65589;50.442679;8.041513;EnBW Mobility
+DE;Am Schwimmbad 1;Selters (Taunus);65618;50.33413;8.23355;EnBW Mobility
+DE;Acisbrunnen 0;Schlüchtern;36381;50.388569;9.530514;E.ON Drive
+DE;Am Distelrasen 1;Schlüchtern;36381;50.384018;9.529829;Ionity
+DE;Am Distelrasen 3;Schlüchtern;36381;50.386493;9.531223;Shell
+DE;Hanauer Str. 8;Schlüchtern;36381;50.34345;9.52588;BP
+DE;Industriestr. 6;Maintal;63477;50.129605;8.868179;EnBW Mobility
+DE;Braubachstraße 18;Maintal;63477;50.1418;8.8329;EnBW Mobility
+DE;Am Kreuzstein 75;Maintal;63477;50.145342;8.807734;Shell
+DE;Kinzigstr. 1;Langenselbold;63505;50.175101;9.044212;EnBW Mobility
+DE;Am Nesselbusch 2;Langenselbold;63505;50.17904;9.021065;Shell
+DE;Ringstraße 33-39;Langenselbold;63505;50.183163;9.033713;EnBW Mobility
+DE;Röntgenstraße 1;Erlensee;63526;50.182407;9.007563;EnBW Mobility
+DE;Röntgenstr. 1;Erlensee;63526;50.18227;9.008168;Ionity
+DE;Röntgenstr. 1;Neuberg(Erlensee);63526;50.182154;9.006916;Allego
+DE;Weißkirchenweg 0;Gelnhausen;63571;50.1889;9.178;EnBW Mobility
+DE;Freigerichter Str. 2;Gelnhausen;63571;50.20237;9.17802;Shell
+DE;Weißkirchenweg 11;Gelnhausen;63571;50.189888;9.18025;EnBW Mobility
+DE;Am Lindengraben 3;Gründau;63584;50.20527;9.13545;BP
+DE;Main-Kinzig-Str. 0;Wächtersbach;63607;50.250195;9.28945;EnBW Mobility
+DE;Am Palmusacker 9;Bad Soden-Salmünster;63628;50.270408;9.374421;EnBW Mobility
+DE;Zeilsheimer Weg 1;Eschborn;65760;50.13993;8.565336;Shell
+DE;Ginnheimer Str. 18;Eschborn;65760;50.141299;8.581477;EnBW Mobility
+DE;Wilhelm-Dichmann-Str. 1;Kelkheim (Taunus);65779;50.134529;8.456024;Shell
+DE;Lise-Meitner-Str. 2;Kelkheim (Taunus);65779;50.118609;8.468687;Allego
+DE;Heddingheimer Str. 2;Hattersheim am Main;65795;50.071665;8.473989;EnBW Mobility
+DE;Mainstr. 40;Hattersheim am Main;65795;50.05745;8.49743;Shell
+DE;Am Wehr 1;Liederbach am Taunus;65835;50.117956;8.502874;EnBW Mobility
+DE;Am Krekel 3;Marburg;35039;50.793714;8.760782;BP
+DE;An der Bleiche 1;Wetter (Hessen);35083;50.903948;8.722158;BP
+DE;Industriestr. 1;Dautphetal;35232;50.8587;8.5486;EnBW Mobility
+DE;Daimlerstr. 2;Stadtallendorf;35260;50.83506;9.03911;BP
+DE;Sonnenallee 3;Kirchhain;35274;50.822115;8.940814;BP
+DE;Im Riedeboden 10;Kirchhain;35274;50.82611;8.928975;EnBW Mobility
+DE;Industriestraße 1;Michelstadt;64720;49.67703;8.99956;EnBW Mobility
+DE;Walther-Rathenau-Allee 24;Michelstadt;64720;49.691268;9.003184;Fastned
+DE;Weiskirchen Süd 0;Rodgau;63110;50.055212;8.907371;Ionity
+DE;Feldstr. 46;Rodgau;63110;50.002422;8.88589;Fastned
+DE;Elisabeth-Selbert-Straße 4;Dietzenbach;63128;50.01343;8.79411;BP
+DE;Justus-von-Liebig-Str. 25;Dietzenbach;63128;50.00282;8.79405;Shell
+DE;Werner-von-Siemens-Straße 2;Heusenstamm;63150;50.04821;8.8007;EnBW Mobility
+DE;Im Birkengrund 1;Obertshausen;63179;50.062636;8.829752;BP
+DE;Mörfelder Landstr. 27;Langen (Hessen);63225;49.993247;8.652017;Shell
+DE;An der Winkelwiese 30;Langen (Hessen);63225;49.995816;8.676263;BP
+DE;Bundesstr. 44 0;Neu-Isenburg;63263;50.03769;8.62492;Shell
+DE;Darmstädter Str. 92;Dreieich;63303;50.008781;8.689744;Circle K
+DE;Ober-Rodener-Straße 13-17;Rödermark;63322;49.97471;8.80381;EnBW Mobility
+DE;Kurt-Schumacher-Ring 1;Egelsbach;63329;49.961826;8.670718;EnBW Mobility
+DE;Kurt-Schumacher-Ring 4;Egelsbach;63329;49.962742;8.673279;Fastned
+DE;Auf das Loh 3;Hainburg;63512;50.077;8.9316;EnBW Mobility
+DE;Nikolaus-August-Otto-Str. 27;Bad Schwalbach;65307;50.149;8.03923;EnBW Mobility
+DE;Bäderstr. 2c;Heidenrod;65321;50.161847;8.020473;EnBW Mobility
+DE;Schlangenbader Straße 8;Eltville;65344;50.05636;8.119202;BP
+DE;Untere Martinsthaler Straße 3;Walluf;65396;50.042986;8.165579;EnBW Mobility
+DE;Am Wörtzgarten 4;Idstein;65510;50.20687;8.258067;EnBW Mobility
+DE;Wiesbadener Str. 77;Idstein;65510;50.216926;8.254032;Circle K
+DE;Walsdorfer Str. 3;Idstein-Wörsdorf;65510;50.24777;8.25918;BP
+DE;Frankfurter Str. 1;Niedernhausen;65527;50.153623;8.324274;Ionity
+DE;Grifter Straße 2;Guxhagen;34302;51.20354;9.46855;Allego
+DE;Robert-Bosch-Str. 8;Guxhagen;34302;51.202805;9.468404;Ionity
+DE;Dörnhagener Str. 55;Guxhagen;34302;51.211777;9.486047;EnBW Mobility
+DE;Dr.-Reimer-Straße 1;Malsfeld;34323;51.0859;9.4858;EnBW Mobility
+DE;Gießener Straße 83;Fritzlar;34560;51.120979;9.278644;BP
+DE;Marburger Str. 13;Homberg;34576;51.006379;9.36803;Shell
+DE;Schilfwiese 1;Knüllwald;34593;51.00477;9.47931;Allego
+DE;Schilfwiese 1;Knüllwald;34593;51.005311;9.48134;Ionity
+DE;Hauptstraße 32;Knüllwald;34593;51.00676;9.472781;BP
+DE;Gottesrain 2;Mücke;35325;50.6455;8.99012;Allego
+DE;Flensunger Weg 77;Mücke;35325;50.616737;9.026243;EnBW Mobility
+DE;Disröder Feld 2;Alsfeld;36304;50.738251;9.246279;EnBW Mobility
+DE;Dirsröder Feld 2;Alsfeld;36304;50.737449;9.245285;Ionity
+DE;An der Au 10;Alsfeld;36304;50.752779;9.278101;EnBW Mobility
+DE;An der Hessenhalle 11;Alsfeld;36304;50.737331;9.247349;Allego
+DE;Wrexer Teich 1;Diemelstadt;34474;51.488993;9.007645;Circle K
+DE;Wrexer Teich 3;Diemelstadt;34474;51.4883;9.0057;EnBW Mobility
+DE;Ringstr. 1;Allendorf (Eder);35108;51.0218;8.6642;EnBW Mobility
+DE;Leipziger Straße 201;Hessisch Lichtenau;37235;51.198126;9.746002;BP
+DE;Leipziger Str. 203;Hessisch Lichtenau;37235;51.19789;9.747503;Ionity
+DE;Carl-Benz-Str. 16;Rosbach;61191;50.294462;8.699449;Ionity
+DE;Georg-Scheller-Str. 2-10;Bad Nauheim;61231;50.361276;8.754803;EnBW Mobility
+DE;An der Saline 10;Büdingen;63654;50.283806;9.108776;Shell
+DE;Timmermannsstrat 3;Rostock;18055;54.081458;12.192232;Allego
+DE;Tessiner Str. 68;Rostock;18055;54.081063;12.194096;BP
+DE;Tessiner Str. 98;Rostock;18055;54.080829;12.189414;Circle K
+DE;Handwerkstraße 1;Rostock;18069;54.12391;12.07308;EnBW Mobility
+DE;An den Griebensöllen 1;Rostock;18069;54.10702;12.05698;EnBW Mobility
+DE;Kolumbusring 58;Rostock;18106;54.13417;12.06829;EnBW Mobility
+DE;Rövershäger Chaussee 3;Rostock;18146;54.099718;12.177684;Circle K
+DE;Rövershäger Chaussee 11;Rostock;18146;54.099526;12.174535;BP
+DE;Lorenzstraße 75;Rostock;18146;54.10992;12.16818;Shell
+DE;Bremsweg 11;Schwerin;19057;53.644643;11.352462;E.ON Drive
+DE;Graf-Yorck-Straße 1;Schwerin;19061;53.59655;11.433;EnBW Mobility
+DE;Hamburger Allee 135;Schwerin;19063;53.59371;11.465894;Shell
+DE;Cambser Str. 25;Leezen;19067;53.687151;11.488397;Shell
+DE;Ahornstr. 1;Rastow;19077;53.438769;11.489594;BP
+DE;Rudolf-Diesel-Straße 2;Wittenburg;19243;53.5024;11.097943;BP
+DE;Rudolf-Diesel-Straße 3a;Wittenburg;19243;53.500512;11.097561;EnBW Mobility
+DE;Vor dem Mühlentor 0;Boizenburg;19258;53.376233;10.717293;E.ON Drive
+DE;An der Autobahn 43;Neustadt-Glewe;19306;53.38088;11.626276;Allego
+DE;Bollbrügger Weg 48;Goldberg;19399;53.594259;12.086997;E.ON Drive
+DE;Jarmener Chaussee 5a;Demmin , Hansestadt;17109;53.90451;13.0681;BP
+DE;Strelitzer Straße 128;Waren;17192;53.519123;12.716594;Shell
+DE;Karl-Bartels-Straße 9-11;Waren (Müritz);17192;53.508806;12.703139;EnBW Mobility
+DE;Röbeler Chaussee 3;Bütow;17209;53.361254;12.496832;Shell
+DE;Gebhartstr. 4;Grevesmühlen;23936;53.858382;11.186776;E.ON Drive
+DE;Lübsche Str. 161;Wismar;23966;53.894463;11.439124;BP
+DE;Am Weißen Stein 24;Wismar;23970;53.892305;11.511768;Allego
+DE;Rothentor 2A;Dorf Mecklenburg;23972;53.871156;11.447349;Allego
+DE;A20 Raststätte Glasin Fuchsberg Nord 1;Glasin;23992;53.910784;11.758571;BP
+DE;A20 Raststätte Glasin Fuchsberg Süd 1;Glasin;23992;53.908977;11.756738;BP
+DE;Mecklenburger Straße 3;Broderstorf;18184;54.081103;12.213484;Shell
+DE;Globusring 1;Roggentin;18184;54.0764;12.2038;EnBW Mobility
+DE;Manfred-Roth-Straße 1;Dummerstorf;18196;54.021701;12.231856;BP
+DE;Manfred-Roth-Straße 3;Dummerstorf;18196;54.022339;12.230538;BP
+DE;Manfred-Roth-Straße 5;Dummerstorf;18196;54.023165;12.232281;EnBW Mobility
+DE;Am Mühlenfließ 1;Bad Doberan;18209;54.114839;11.910528;Allego
+DE;An der B 105 105;Bad Doberan;18209;54.105956;11.928312;Shell
+DE;Hans-Beimler-Straße 1-3;Greifswald;17492;54.08778;13.39895;EnBW Mobility
+DE;Marktflecken 2;Neuenkirchen;17498;54.117062;13.365791;E.ON Drive
+DE;Gustower Weg 1;Stralsund;18439;54.270414;13.112198;EnBW Mobility
+DE;Brandshäger Str. 13;Stralsund;18439;54.262527;13.116693;E.ON Drive
+DE;Am Langendorfer Berg 1;Lüssow;18442;54.301495;13.022871;EnBW Mobility
+DE;Bergener Straße 13;Samtens;18573;54.362011;13.308199;Shell
+DE;Bahnhofstr. 49;Ostseebad Binz;18609;54.391245;13.61392;Allego
+DE;Berliner Str. 53;Braunschweig;38104;52.2838;10.5795;EnBW Mobility
+DE;Hans-Sommer-Str. 51 A;Braunschweig;38106;52.27738;10.54961;Shell
+DE;Lilienthalplatz 4;Braunschweig;38108;52.316007;10.558539;Ionity
+DE;Bevenroder Str. 24;Braunschweig;38108;52.28953;10.56127;BP
+DE;Hansestr. 28;Braunschweig;38112;52.311068;10.502976;Allego
+DE;Hansestr. 83;Braunschweig;38112;52.310673;10.506363;Shell
+DE;Hansestraße 47 A;Braunschweig;38112;52.322206;10.478259;BP
+DE;Hansestraße 47A;Braunschweig;38112;52.327306;10.477759;BP
+DE;Hildesheimer Straße 32;Braunschweig;38114;52.272055;10.496349;BP
+DE;Hildesheimer Straße 57;Braunschweig;38114;52.27239;10.49714;EnBW Mobility
+DE;Münchenstr. 12;Braunschweig;38118;52.255134;10.495887;Allego
+DE;Münchenstr. 20;Braunschweig;38120;52.252235;10.492302;Shell
+DE;Otto-von-Guericke-Str. 2;Braunschweig;38122;52.2441;10.513;EnBW Mobility
+DE;Thiedestr. 30B;Braunschweig;38122;52.220574;10.502119;Shell
+DE;Senefelderstraße 2;Braunschweig;38124;52.21545;10.53036;EnBW Mobility
+DE;Niedersachsendamm 2;Delmenhorst;27751;53.032159;8.654782;Ionity
+DE;Reinersweg 2;Delmenhorst;27751;53.039385;8.675802;EnBW Mobility
+DE;Fritz-Reuter-Str. 2A;Emden;26721;53.388746;7.210627;EnBW Mobility
+DE;Thüringer Str. 3;Emden;26723;53.36323;7.168789;Allego
+DE;Prinzessinweg 2;Oldenburg;26122;53.143358;8.191774;BP
+DE;Stubbenweg 25;Oldenburg;26125;53.180383;8.228434;Allego
+DE;Alter Postweg 125;Oldenburg (Oldb);26133;53.102753;8.209342;EnBW Mobility
+DE;Werrastraße 3;Oldenburg;26135;53.141297;8.258871;EnBW Mobility
+DE;Alte Poststraße 2;Osnabrück;49074;52.276969;8.055313;BP
+DE;Prof.-Porsche-Str. 1;Osnabrück;49076;52.301817;7.949349;Shell
+DE;Benzstr. 9;Osnabrück;49076;52.304918;7.956497;EnBW Mobility
+DE;Sutthauser Str. 281;Osnabrück;49080;52.249293;8.03745;Shell
+DE;Meller Str. 118;Osnabrück;49082;52.26041;8.06503;EnBW Mobility
+DE;Am Huxmühlenbach 13;Osnabrück;49084;52.25717;8.085601;Allego
+DE;Quebecallee 6;Osnabrück;49090;52.29832;7.98625;EnBW Mobility
+DE;Pagenstecher Str. 50;Osnabrück;49090;52.289386;8.028804;BP
+DE;Hansastraße 81;Osnabrück;49090;52.290199;8.037231;EnBW Mobility
+DE;Reppnersche Str. 1B;Salzgitter;38226;52.16621;10.32979;EnBW Mobility
+DE;Theodor-Heuss-Straße 57-59;Salzgitter;38228;52.13881;10.28742;EnBW Mobility
+DE;Theodor-Heuss-Str. 65-67;Salzgitter;38228;52.136902;10.286228;Allego
+DE;Vor dem Dorfe 29;Salzgitter;38229;52.140357;10.335815;Shell
+DE;Bismarckstr 261;Wilhelmshaven;26389;53.528494;8.088665;EnBW Mobility
+DE;Braunschweiger Str. 89;Wolfsburg;38440;52.411944;10.782222;Shell
+DE;Heinrich-Nordhoff-Straße 119-121;Wolfsburg;38440;52.426422;10.768352;Shell
+DE;Braunschweiger Straße 208;Wolfsburg;38444;52.400455;10.751663;Shell
+DE;Halberstädter Str. 28A;Wolfsburg;38444;52.401855;10.742672;EnBW Mobility
+DE;Bloher Landstr. 0;Bad Zwischenahn;26160;53.162024;8.132711;Fastned
+DE;Woldweg 0;Bad Zwischenahn;26160;53.167818;8.120835;Fastned
+DE;Wiefelsteder Str. 12;Bad Zwischenahn;26160;53.186246;8.034533;E.ON Drive
+DE;Langenhof 22-26a;Bad Zwischenahn;26160;53.181368;8.004845;EnBW Mobility
+DE;Raiffeisenstr. 52;Rastede;26180;53.24745;8.187386;Allego
+DE;Friedrichsfehner Straße 1 b;Edewecht;26188;53.12405;8.08459;EnBW Mobility
+DE;Tiegelstr. 1;Apen;26689;53.246935;7.770597;Ionity
+DE;Bahnhofstraße 14b;Norden;26506;53.588086;7.218831;BP
+DE;Emder Str. 19;Aurich;26603;53.470876;7.467849;BP
+DE;Esenser Str. 109-111;Aurich;26607;53.482072;7.490299;BP
+DE;Lachtehäuser Str. 1;Celle;29223;52.63671;10.107113;Shell
+DE;Heese 24;Celle;29225;52.6173;10.0542;EnBW Mobility
+DE;Baumschulenweg 2;Celle;29227;52.600672;10.105251;Shell
+DE;Braunschweiger Heerstraße 79;Celle;29227;52.595161;10.111086;BP
+DE;Braunschw. Heerstraße 79;Celle;29227;52.600793;10.1074;BP
+DE;Am Hafen 1;Friesoythe;26169;53.019035;7.85611;EnBW Mobility
+DE;Vahrener Damm 10;Cloppenburg;49661;52.827135;8.000257;Ionity
+DE;Vahrener Damm 10;Cloppenburg;49661;52.826992;8.000017;Allego
+DE;OM-Allee 5;Emstek;49685;52.813708;8.194114;EnBW Mobility
+DE;Lamstedter Str. 1;Hemmoor;21745;53.687439;9.16665;E.ON Drive
+DE;Grodener Chaussee 34;Cuxhaven;27472;53.854156;8.708911;E.ON Drive
+DE;Papenstr. 139;Cuxhaven;27472;53.851179;8.715393;Allego
+DE;Brockeswalder Chaussee 67;Cuxhaven;27474;53.85918;8.670237;EnBW Mobility
+DE;Ackerstr. 0;Loxstedt;27612;53.478037;8.617675;E.ON Drive
+DE;Feuerweg 6a;Wurster Nordseeküste;27639;53.778528;8.617111;EnBW Mobility
+DE;Bremer Str. 26;Bassum;27211;52.848515;8.726841;E.ON Drive
+DE;Vorwerker Heide 1;Sulingen;27232;52.670016;8.784097;BP
+DE;3-K-Weg 23;Stuhr;28816;53.007874;8.704481;EnBW Mobility
+DE;Nienburger Str. 8;Syke;28857;52.911707;8.828738;Shell
+DE;Deverweg 18;Papenburg;26871;53.085001;7.386803;E.ON Drive
+DE;Green Energy Park 1;Heede;26892;52.98495;7.247938;Ionity
+DE;Industriestraße 2;Rhede (Ems);26899;53.06439;7.248517;EnBW Mobility
+DE;Holsterfeld 1a;Salzbergen;48499;52.325325;7.429267;Shell
+DE;Lathener Straße 5;Meppen;49716;52.705933;7.295758;EnBW Mobility
+DE;Industriestr. 2-4;Meppen;49716;52.670423;7.299609;E.ON Drive
+DE;An der Autobahn 8;Haren;49733;52.7556;7.16403;BP
+DE;Hans-Schütte-Str. 22;Varel;26316;53.391465;8.112292;Fastned
+DE;Wiefelsteder Straße 69-73;Varel;26316;53.37647;8.104584;EnBW Mobility
+DE;Ruhmrischkamp 3;Schwülper;38179;52.338025;10.418535;Circle K
+DE;Eyßelheideweg 1;Gifhorn;38518;52.462514;10.540222;BP
+DE;Braunschweiger Str. 33;Gifhorn;38518;52.47813;10.544225;EnBW Mobility
+DE;Wilscher Weg 55;Gifhorn;38518;52.493603;10.520216;EnBW Mobility
+DE;Am Marktplatz 1;Meine;38527;52.380484;10.536596;EnBW Mobility
+DE;Reuteranger 6;Isenbüttel;38550;52.4406;10.5651;EnBW Mobility
+DE;An d. Klanze 19;Weyhausen;38554;52.463333;10.722833;EnBW Mobility
+DE;Wiedelaher Straße 10;Goslar;38690;51.954923;10.567291;EnBW Mobility
+DE;Harz Ost 0;Seesen;38723;51.927291;10.14405;Ionity
+DE;Harz West 0;Seesen;38723;51.928;10.142;Ionity
+DE;Lutterberg 0;Staufenberg;34355;51.370391;9.633405;Ionity
+DE;An der Lutter 22;Göttingen;37075;51.555916;9.940469;EnBW Mobility
+DE;Reinhäuser Landstr. 177;Göttingen;37083;51.512233;9.939886;EnBW Mobility
+DE;Gewerbepark Euzenberg 1;Duderstadt;37115;51.510611;10.240581;BP
+DE;Sachsenring 1;Duderstadt;37115;51.510252;10.250512;Shell
+DE;Göttinger Str. 46;Rosdorf;37124;51.509905;9.907764;EnBW Mobility
+DE;An der Mühlenwiese 1;Bad Grund (Harz);37539;51.785532;10.210818;EnBW Mobility
+DE;Athener Straße 1;Bad Bentheim;48455;52.320257;7.067598;BP
+DE;Heinrich-Heine-Str. 1;Bad Bentheim;48455;52.3072;7.16686;EnBW Mobility
+DE;Nordring 70;Schüttorf;48465;52.32841;7.24641;Shell
+DE;Stadtring 60;Nordhorn;48527;52.438;7.06834;EnBW Mobility
+DE;Neuenhauser Str. 124;Nordhorn;48527;52.44452;7.05918;BP
+DE;Benzstr. 5;Wietmarschen;49835;52.4822;7.21729;BP
+DE;Kerschensteinerstraße 1;Hameln;31787;52.105957;9.331426;EnBW Mobility
+DE;Fischbecker Landestraße 91;Hameln;31787;52.121489;9.334876;BP
+DE;Grießemer Str. 26;Bad Pyrmont;31812;51.9902;9.23471;EnBW Mobility
+DE;Bahnhofstraße 44;Bad Pyrmont;31812;51.9797;9.26042;EnBW Mobility
+DE;Glüsinger Str. 44;Seevetal;21217;53.417957;10.019943;Shell
+DE;Winsener Landstr. 46A;Seevetal;21217;53.408978;9.992467;EnBW Mobility
+DE;Jesteburger Straße 12;Seevetal;21218;53.382537;9.979041;BP
+DE;Bahnhofstr. 17;Seevetal;21218;53.390797;9.983349;EnBW Mobility
+DE;Winsener Str. 25;Seevetal;21220;53.390761;10.045372;BP
+DE;Dibberser Str. 30;Buchholz in der Nordheide;21244;53.36271;9.87312;BP
+DE;Thaneberg 1;Egestorf;21272;53.1621;10.062689;Circle K
+DE;Hainholzweg 0;Garlstorf;21376;53.232094;10.078502;Fastned
+DE;Max-Planck-Straße 18;Winsen;21423;53.33911;10.21962;BP
+DE;Elbuferstraße 123;Marschacht;21436;53.417935;10.362803;EnBW Mobility
+DE;Bahnhofstr. 12;Brackel;21438;53.301921;10.048537;Ionity
+DE;Am Westerfeld 7;Soltau;29614;52.97;9.81529;EnBW Mobility
+DE;Gottlieb-Daimler-Straße 2a;Soltau;29614;52.997106;9.921211;BP
+DE;Am Sandkrug 12;Munster;29633;52.9891;10.0801;EnBW Mobility
+DE;Zum Schützenwald 22;Munster;29633;52.9827;10.0882;EnBW Mobility
+DE;Am Vogelsang 12;Schneverdingen;29640;53.107962;9.789043;E.ON Drive
+DE;Gaußscher Bogen 0;Bispingen;29646;53.09911;9.98412;EnBW Mobility
+DE;Lüneburger Heide West 0;Bispingen;29646;53.109317;9.981663;Ionity
+DE;Am Hanfberg 1;Wietzendorf;29649;52.9455;9.881022;EnBW Mobility
+DE;Parkplatz Wolfsgrund West, A7 0;Walsrode;29664;52.81005;9.679159;E.ON Drive
+DE;Parkplatz Wolfsgrund Ost, A7 0;Walsrode;29664;52.810282;9.680829;E.ON Drive
+DE;Große Schneede 9;Walsrode;29664;52.848768;9.556684;EnBW Mobility
+DE;Von-Stolzenberg-Strasse 10;Walsrode;29664;52.8593;9.5835;EnBW Mobility
+DE;Verdener Str. 60;Walsrode;29664;52.857731;9.575813;E.ON Drive
+DE;Klaus-Seckel-Str. 4;Bad Fallingbostel;29683;52.894863;9.768716;EnBW Mobility
+DE;Gustaf-de-Laval-Str. 14;Bad Fallingbostel;29683;52.8531;9.692;Fastned
+DE;Soltauer Str. 35a;Bad Fallingbostel;29683;52.87326;9.70064;BP
+DE;An der Autobahn 1;Buchholz;29690;52.671925;9.690691;BP
+DE;Am Mühlenhop 1;Königslutter;38154;52.311557;10.823885;BP
+DE;Am Mühlenhop 0;Königslutter am Elm;38154;52.306715;10.84365;Fastned
+DE;Uhraustr. 0;Königslutter am Elm;38154;52.304924;10.841717;Fastned
+DE;In den Lohbalken 1;Lehre;38165;52.313102;10.634657;Shell
+DE;In den Lohbalken 1;Lehre;38165;52.310613;10.634705;BP
+DE;In den Lohbalken 1;Lehre;38165;52.313;10.6355;EnBW Mobility
+DE;in den Lohbalken 1;Lehre-Wendhausen;38165;52.313372;10.635132;Allego
+DE;Memelstr. 1;Helmstedt;38350;52.237375;11.001523;Allego
+DE;Elzweg 61;Helmstedt;38350;52.2219;10.9942;EnBW Mobility
+DE;Weideweg 15;Velpke;38458;52.40706;10.929946;E.ON Drive
+DE;Schmiedetorstr. 52;Elze;31008;52.12177;9.72615;BP
+DE;Albert-Einstein-Straße 0;Hildesheim;31135;52.16083;9.99676;Fastned
+DE;Albert-Einstein-Straße 4;Hildesheim;31135;52.160441;9.997425;BP
+DE;Kennedydamm 200;Hildesheim;31135;52.17952;9.964843;BP
+DE;Mastbergstr. 3;Hildesheim;31137;52.170523;9.933996;BP
+DE;In der Schratwanne 36;Hildesheim;31141;52.1206;9.98966;EnBW Mobility
+DE;Voss-Str. 11-13;Sarstedt;31157;52.2296;9.8454;EnBW Mobility
+DE;Ahnepaule 2;Bad Salzdetfurth;31162;52.04796;10.007078;EnBW Mobility
+DE;Bodenburger Str. 60;Bad Salzdetfurth;31162;52.054721;10.003617;EnBW Mobility
+DE;Oppelner Straße 1;Bockenem;31167;52.001921;10.135188;BP
+DE;Vor dem Kampe 1;Giesen;31180;52.2031;9.9152;EnBW Mobility
+DE;Mühlenbergstr. 17;Eschershausen;37632;51.9292;9.643008;E.ON Drive
+DE;Rudolf-Diesel-Straße 2;Uplengen;26670;53.262841;7.756089;BP
+DE;Rudolf-Diesel-Str. 4;Uplengen;26670;53.26503;7.755766;BP
+DE;Heisfelder Straße 212;Leer;26789;53.247809;7.45914;BP
+DE;Neue Feldstraße 2;Weener;26826;53.168648;7.350724;EnBW Mobility
+DE;Alte Schmiede 0;Brinkum;26835;53.258801;7.579261;E.ON Drive
+DE;Alte Schmiede 1;Brinkum;26835;53.259013;7.58563;E.ON Drive
+DE;Auf den Blöcken 1;Lüneburg;21337;53.23886;10.4631;EnBW Mobility
+DE;Erbstorfer Landstraße 2B;Lüneburg;21337;53.26222;10.425404;Shell
+DE;Hamburger Straße 35;Lüneburg;21339;53.272484;10.40236;BP
+DE;Auf der Höhe 67;Lüneburg;21339;53.238011;10.384482;EnBW Mobility
+DE;Hamburger Landstr. 20;Bardowick;21357;53.29199;10.38887;Shell
+DE;Schwarzer Weg 44;Bardowick;21357;53.2864;10.395;EnBW Mobility
+DE;Westerlange 2;Northeim;37154;51.731024;9.972958;BP
+DE;Westerlange 4;Northeim;37154;51.732317;9.972111;EnBW Mobility
+DE;Hillerser Str. 11;Northeim;37154;51.6909;9.98378;EnBW Mobility
+DE;Unter dem Pferdestiege 3;Nörten-Hardenberg;37176;51.628898;9.922462;Ionity
+DE;Am Plan 6;Einbeck;37574;51.85675;9.96305;BP
+DE;Hauptstr. 1;Echte;37589;51.78798;10.06451;BP
+DE;Hauptstr. 6;Kalefeld;37589;51.787309;10.062672;Allego
+DE;Brüsseler Straße 1B;Georgsmarienhütte;49124;52.22266;8.084771;EnBW Mobility
+DE;Borsigstr. 1;Wallenhorst;49134;52.357376;8.003914;Allego
+DE;Zum Eistruper Feld 2;Bissendorf;49143;52.237196;8.163372;Allego
+DE;Industriestr. 1;Melle;49324;52.1936;8.35072;EnBW Mobility
+DE;Grönegau Nord 0;Melle;49328;52.197243;8.386626;EnBW Mobility
+DE;Autobahnraststätte Grönegau Süd 0;Melle;49328;52.196209;8.386379;EnBW Mobility
+DE;Varusstrasse 1;Bramsche;49565;52.3987;8.0211;EnBW Mobility
+DE;An der Ihle 7;Ritterhude;27721;53.181411;8.71037;Allego
+DE;Riesstr. 41-49;Ritterhude;27721;53.17967;8.75629;BP
+DE;Habichthorster Weg 0;Schwanewede;28790;53.210842;8.659283;Fastned
+DE;Stundenweg 0;Schwanewede;28790;53.210792;8.65686;Fastned
+DE;Schwarzer Weg 39;Peine;31224;52.330087;10.234825;BP
+DE;Celler Str. 51-55;Peine;31224;52.3301;10.2329;EnBW Mobility
+DE;Wilhelm-Rausch-Str. 12;Peine;31228;52.34005;10.247852;EnBW Mobility
+DE;Herrenfeldstr. 41;Peine;31228;52.335206;10.183862;EnBW Mobility
+DE;Hans-Böckler-Allee 33;Hannover;30173;52.37134;9.77421;BP
+DE;Carl-Hornemann-Str. 16;Hannover;30177;52.399515;9.763896;Allego
+DE;Am Leineufer 52;Hannover;30419;52.418532;9.635381;BP
+DE;Göttinger Chaussee 80;Hannover;30459;52.345955;9.716691;BP
+DE;Ricklinger Stadtweg 123;Hannover;30459;52.354202;9.720805;E.ON Drive
+DE;Messeschnellweg West 0;Hannover;30521;52.32913;9.8124;BP
+DE;Wülferoder Straße 51;Hannover;30539;52.338827;9.832514;EnBW Mobility
+DE;Wülfeler Str. 80;Hannover;30539;52.33805;9.81249;Shell
+DE;Groß-Buchholzer Str. 43;Hannover;30655;52.397447;9.793568;Shell
+DE;Langenforther Straße 105;Hannover;30657;52.424367;9.781866;Shell
+DE;Rendsburger Straße 1;Hannover;30659;52.419431;9.832339;Allego
+DE;Kirchhorster Straße 24;Hannover;30659;52.414548;9.826338;BP
+DE;Planetenring 25-27;Garbsen;30823;52.418504;9.595091;EnBW Mobility
+DE;Westfalenstraße 48;Langenhagen;30853;52.442712;9.722782;BP
+DE;Münchner Str. 14;Langenhagen;30855;52.45666;9.71991;Shell
+DE;Erich-Panitz-Straße 1;Laatzen;30880;52.30906;9.80455;EnBW Mobility
+DE;Pettenkoferstraße 2;Laatzen;30880;52.306427;9.813045;EnBW Mobility
+DE;Scherenbosteler Str. 65;Wedemark;30900;52.522757;9.740475;EnBW Mobility
+DE;Opelstraße 8;Isernhagen;30916;52.424286;9.837596;Shell
+DE;Kokenhorststraße 17;Burgwedel;30938;52.486314;9.845092;EnBW Mobility
+DE;Kokenhorststr. 21;Burgwedel;30938;52.485631;9.845782;Ionity
+DE;Chemnitzer Str. 2;Ronnenberg;30952;52.344464;9.669274;EnBW Mobility
+DE;Berliner Straße 23;Ronnenberg;30952;52.3406;9.66869;EnBW Mobility
+DE;Göttinger Str. 2;Hemmingen;30966;52.309418;9.733847;Shell
+DE;Göttinger Straße 3;Hemmingen;30966;52.3092;9.73519;EnBW Mobility
+DE;Nordstr. 2;Gehrden;30989;52.31584;9.59807;BP
+DE;Lehrter See Nord 0;Lehrte;31275;52.388673;9.996842;Ionity
+DE;Lehrter See Süd 0;Lehrte;31275;52.387221;9.999382;Ionity
+DE;Fortunastr. 1;Lehrte;31275;52.358696;10.118961;EnBW Mobility
+DE;Stackmannstr. 21;Lehrte;31275;52.3829;9.9733;EnBW Mobility
+DE;Hannoversche Straße 41;Lehrte;31275;52.359183;9.912921;EnBW Mobility
+DE;Niedersachsenstr. 3A;Lehrte;31275;52.360856;10.120511;Shell
+DE;An der Bundesstraße 3;Burgdorf;31303;52.496964;10.002234;Shell
+DE;Alte Bundesstr. 5;Burgdorf;31303;52.523018;10.031159;EnBW Mobility
+DE;Mönkeburgstraße 98;Burgdorf;31303;52.4476;9.98855;EnBW Mobility
+DE;Peiner Str. 37;Sehnde;31319;52.316;9.97076;EnBW Mobility
+DE;Hannoversche Str. 18;Wunstorf;31515;52.426123;9.454989;Shell
+DE;Kolenfelder Str. 67b;Wunstorf;31515;52.41697;9.44835;BP
+DE;Rudolf-Diesel-Ring 30;Neustadt am Rübenberge;31535;52.510952;9.477356;E.ON Drive
+DE;Carl-von-Linde-Straße 6;Sottrum;27367;53.116671;9.20542;EnBW Mobility
+DE;Carl-von-Linde-Str. 6;Sottrum;27367;53.116973;9.204941;Ionity
+DE;Bremer Straße 32;Sottrum;27367;53.113979;9.231439;BP
+DE;An der Autobahn 1;Gyhum;27404;53.193423;9.288879;BP
+DE;An der Autobahn 8;Gyhum;27404;53.191998;9.289091;Shell
+DE;Bremer Str. 20;Heeslingen;27404;53.31131;9.329068;E.ON Drive
+DE;Hansestr. 3;Sittensen;27419;53.29317;9.50477;Shell
+DE;Stader Straße 28;Sittensen;27419;53.288137;9.507635;EnBW Mobility
+DE;Stader Straße 30;Sittensen;27419;53.288667;9.507868;BP
+DE;Hindenburgstr. 4;Gnarrenburg;27442;53.3754;9.00869;EnBW Mobility
+DE;Bückethaler Straße 2;Bad Nenndorf;31542;52.33473;9.40125;EnBW Mobility
+DE;Dülwaldstraße 4;Stadthagen;31655;52.330074;9.231677;EnBW Mobility
+DE;Auetal Nord 0;Auetal;31749;52.223649;9.222077;Ionity
+DE;Auetal Süd 0;Auetal;31749;52.226613;9.232202;Ionity
+DE;Konrad-Adenauer-Allee 3;Buxtehude;21614;53.470092;9.714917;EnBW Mobility
+DE;Westmoor 2D;Buxtehude;21614;53.480943;9.696181;EnBW Mobility
+DE;Am Bahnhof-Süd 7;Harsefeld;21698;53.450468;9.496546;EnBW Mobility
+DE;Am Buschteich 26;Dollern;21739;53.5412;9.5552;EnBW Mobility
+DE;Bahnhofstraße 2-4;Uelzen;29525;52.9668;10.5522;EnBW Mobility
+DE;Osloer Straße 1;Vechta;49377;52.731221;8.26478;BP
+DE;Von Siemens Straße 1;Lohne;49393;52.65796;8.170002;Shell
+DE;Hörster Heide 2;Neuenkirchen-Vörden;49434;52.491549;8.078563;BP
+DE;Dammer Berge Ost 0;Holdorf;49451;52.539679;8.114714;Ionity
+DE;Dammer Berge West 0;Holdorf;49451;52.542307;8.113107;Ionity
+DE;Zum Hansa-Center 4;Holdorf;49451;52.597931;8.118272;EnBW Mobility
+DE;Harmer Str. 45;Bakum;49456;52.72581;8.17815;Shell
+DE;Nienburger Str. 1;Verden (Aller);27283;52.91839;9.22013;BP
+DE;Achimer Straße 4-4b;Verden a.d. Aller;27283;52.95015;9.23433;BP
+DE;Goldbach Süd 0;Langenwedel;27299;52.998706;9.18083;EnBW Mobility
+DE;Goldbach Süd 0;Langwedel;27299;52.998531;9.181213;Ionity
+DE;Margarete-Steiff Allee 2;Achim;28832;53.019034;9.068053;Shell
+DE;Posthausen 1;Ottersberg;28870;53.059419;9.165139;EnBW Mobility
+DE;Hauptstraße 90-92;Oyten;28876;53.059276;9.017026;EnBW Mobility
+DE;Am Stadion 2a;Brake;26919;53.330904;8.45875;BP
+DE;Deichgräfenstr. 15;Nordenham;26954;53.485606;8.487311;EnBW Mobility
+DE;Im Moorbusche 2;Cremlingen;38162;52.25163;10.643125;EnBW Mobility
+DE;Schwarzer Weg 1;Schöppenstedt;38170;52.15127;10.768785;BP
+DE;Scharzer Weg 1;Schöppenstedt;38170;52.151831;10.768843;BP
+DE;Schweigerstr 13;Wolfenbüttel;38302;52.167046;10.572286;EnBW Mobility
+DE;Leipziger Str. 8c;Wolfenbüttel;38302;52.16321;10.55324;BP
+DE;Thieder Weg 12b;Wolfenbüttel;38304;52.166172;10.485664;E.ON Drive
+DE;Schwietering 1;Raesfeld;46348;51.766894;6.850819;EnBW Mobility
+DE;Krechtinger Str. 81;Rhede;46414;51.82821;6.69904;EnBW Mobility
+DE;Dekkers Waide 1;Isselburg;46419;51.818341;6.442688;BP
+DE;Ochtruper Str. 163;Gronau (Westf.);48599;52.20322;7.06456;BP
+DE;Auf der Sunhaar 30-32;Gronau (Westf.);48599;52.1794;7.04563;EnBW Mobility
+DE;Büren 997;Gescher;48712;52.004848;7.050807;Fastned
+DE;Büren 998;Gescher;48712;52.003084;7.051538;Fastned
+DE;Wellstr. 30;Nottuln;48301;51.9096;7.39836;EnBW Mobility
+DE;Konrad-Adenauer-Str. 6;Lüdinghausen;59348;51.7742;7.4482;EnBW Mobility
+DE;Seppenrader Str. 32;Lüdinghausen;59348;51.766083;7.425211;Shell
+DE;Aachener Str. 44;Düren;52349;50.797392;6.476371;EnBW Mobility
+DE;Nideggener Str. 90;Düren;52349;50.7916;6.48883;EnBW Mobility
+DE;Fehlender Feld 4;Düren;52353;50.830137;6.472645;Ionity
+DE;Rurbenden 46;Düren;52353;50.84048;6.45609;Fastned
+DE;Nordstraße 176;Düren;52353;50.832151;6.458888;BP
+DE;Dürener Str. 176;Kreuzau;52372;50.754915;6.488485;EnBW Mobility
+DE;Eifelstr. 22;Langerwehe;52379;50.7987;6.4051;EnBW Mobility
+DE;Rurbenden 2;Niederzier;52382;50.84882;6.44828;EnBW Mobility
+DE;Römerstraße 30;Niederzier;52382;50.866599;6.434686;BP
+DE;Am Eisernen Kreuz 1;Nideggen;52385;50.69595;6.487339;EnBW Mobility
+DE;Kreuzstraße 55;Hürtgenwald;52393;50.72001;6.39327;EnBW Mobility
+DE;Autobahn 0;Jülich;52428;50.929183;6.338501;EnBW Mobility
+DE;Neusser Str. 45;Jülich;52428;50.928046;6.365275;BP
+DE;Nierenhofer Str. 37;Hattingen;45525;51.38956;7.174302;Shell
+DE;Heinrich-Puth-Straße 6-8;Hattingen;45527;51.4058;7.22513;EnBW Mobility
+DE;Kaiserstraße 71;Schwelm;58332;51.289566;7.300379;EnBW Mobility
+DE;Annenstraße 170;Witten;58453;51.446827;7.374091;EnBW Mobility
+DE;Narzissenweg 25;Euskirchen;53881;50.6462;6.80318;EnBW Mobility
+DE;Marienau 3;Mechernich;53894;50.59277;6.64322;BP
+DE;Monzenbend 3;Mechernich;53895;50.61815;6.64965;EnBW Mobility
+DE;Parkallee 3;Weilerswist;53919;50.747468;6.85143;Shell
+DE;Bonner Straße 45;Weilerswist;53919;50.751686;6.84701;EnBW Mobility
+DE;Hermann-Kattwinkel-Platz 8;Schleiden;53937;50.571354;6.503997;EnBW Mobility
+DE;Vennstraße 40;Gütersloh;33330;51.9133;8.3805;EnBW Mobility
+DE;Wiedenbrücker Str. 12;Gütersloh;33332;51.895355;8.368045;Allego
+DE;Raststätte Gütersloh Nord 0;Gütersloh;33334;51.866323;8.368908;E.ON Drive
+DE;Raststätte Gütersloh Süd 0;Gütersloh;33334;51.864878;8.369658;E.ON Drive
+DE;Bielefelder Str. 141a;Rheda-Wiedenbrück;33378;51.849211;8.322004;Shell
+DE;Detmolder Straße 10;Rietberg;33397;51.8308;8.4459;EnBW Mobility
+DE;Sender Str. 8;Schloß Holte-Stukenbrock;33758;51.910178;8.608419;EnBW Mobility
+DE;Oerlinghauser Str. 33;Schloß Holte-Stukenbrock;33758;51.9135;8.6097;EnBW Mobility
+DE;Westheider Weg 38;Versmold;33775;52.043527;8.147574;E.ON Drive
+DE;Kurt-Nagel-Str. 2;Borgholzhausen;33829;52.078822;8.249021;Shell
+DE;Am Anger 43a;Gütersloh;36433;51.900849;8.403486;EnBW Mobility
+DE;Krefelder Str. 14;Erkelenz;41812;51.083111;6.312259;Shell
+DE;Paul-Ruettchenstr. 54;Erkelenz;41812;51.070052;6.302188;EnBW Mobility
+DE;Paul-Rüttchen-Straße 17-19;Erkelenz;41812;51.075638;6.305057;EnBW Mobility
+DE;Am Landabsatz 10;Hückelhoven;41836;51.0547;6.218;EnBW Mobility
+DE;Jülicher Str. 20;Hückelhoven;41836;51.047799;6.22868;Shell
+DE;Lohmühle 35;Hückelhoven;41836;51.060752;6.196475;Allego
+DE;Schibsler Weg 1-5;Hückelhoven;41836;51.062683;6.192625;EnBW Mobility
+DE;Fußbachstr. 36;Wegberg;41844;51.14036;6.270598;EnBW Mobility
+DE;Drosselweg 9;Geilenkirchen;52511;50.970444;6.120242;EnBW Mobility
+DE;Roermonder Str. 77;Heinsberg;52525;51.097553;6.077887;EnBW Mobility
+DE;Rörmonderstr. 35-37;Übach-Palenberg;52531;50.912861;6.137814;Shell
+DE;Bahnhofstr. 138A;Gangelt;52538;51.0113;6.061;EnBW Mobility
+DE;Zum Forst 4;Herford;32049;52.124754;8.720465;Allego
+DE;Röntgenstraße 1;Herford;32052;52.061093;8.644098;BP
+DE;Wasserbreite 31;Bünde;32257;52.202412;8.577665;Allego
+DE;Herforderstr 180;Bünde;32257;52.181558;8.606402;EnBW Mobility
+DE;Osnabrücker Str. 72-76;Bünde;32257;52.19286;8.55683;Shell
+DE;Elsestr. 71;Kirchlengern;32278;52.1931;8.6317;EnBW Mobility
+DE;Wehrscheid 24;Schmallenberg;57392;51.183925;8.319255;EnBW Mobility
+DE;Stembergstr. 80;Arnsberg;59755;51.442417;7.968167;Shell
+DE;Hauptstr. 162;Sundern (Sauerland);59846;51.332737;8.002002;Shell
+DE;Lipper Tor 6;Steinheim;32839;51.877317;9.088495;EnBW Mobility
+DE;Am Siedlerplatz 11;Bad Driburg;33014;51.72076;9.01187;Fastned
+DE;Dringenbergerstr. 54;Bad Driburg;33014;51.72251;9.01609;Shell
+DE;Warburger Straße 38;Brakel;33034;51.7069;9.17761;EnBW Mobility
+DE;Paderborner Tor 164;Warburg;34414;51.492595;9.130605;Circle K
+DE;Albaxer Straße 65;Höxter;37671;51.786717;9.387676;BP
+DE;Marie-Curie-Str. 2;Emmerich am Rhein;46446;51.842421;6.275239;BP
+DE;Neufelder Str. 205;Rheurdt;47509;51.423343;6.501892;Fastned
+DE;Bahnhofstr. 26;Kalkar;47546;51.736;6.2873;EnBW Mobility
+DE;Klever Straße 85;Kranenburg;47559;51.783612;6.022897;BP
+DE;Lindenstr. 64;Kevelaer;47623;51.588898;6.247306;Shell
+DE;Heronger Feld 9;Straelen;47638;51.382623;6.24444;BP
+DE;Wankumer Straße 11;Straelen;47638;51.432161;6.274792;Shell
+DE;Umgehungsstraße 1;Kerken;47647;51.442711;6.414278;BP
+DE;Lange Str. 58;Lage;32791;51.9908;8.7908;EnBW Mobility
+DE;Paulmannshöher Str. 2;Lüdenscheid;58515;51.20786;7.65582;Shell
+DE;Darmcher Weg 2;Meinerzhagen;58540;51.101409;7.679749;EnBW Mobility
+DE;Zum Eickenhahn 2B;Meinerzhagen;58540;51.106145;7.659806;EnBW Mobility
+DE;Baarstr 114;Iserlohn;58636;51.23407;7.41361;EnBW Mobility
+DE;Baarstraße 162;Iserlohn;58636;51.400465;7.697738;BP
+DE;Hennener Marktplatz 2;Iserlohn;58640;51.4418;7.65185;EnBW Mobility
+DE;Märkische Str. 59;Hemer;58675;51.39055;7.755153;EnBW Mobility
+DE;Hauptstraße 72;Hemer;58675;51.378101;7.764372;BP
+DE;Mendener Str. 1;Menden (Sauerland);58710;51.41719;7.828307;Shell
+DE;Neuer Weg 11;Herscheid;58849;51.17769;7.74564;EnBW Mobility
+DE;Max-Planck-Str. 81;Erkrath;40699;51.200457;6.939233;Shell
+DE;Zum Jägerhof 0;Hilden;40724;51.191729;6.936548;Fastned
+DE;Giesenheide 1;Hilden;40724;51.189587;6.937733;BP
+DE;Walder Str. 425;Hilden;40724;51.16815;6.98379;Shell
+DE;Hardt 76;Langenfeld;40764;51.119474;6.97357;BP
+DE;Felix-Wankel-Str. 1;Langenfeld (Rheinland);40764;51.116379;6.917591;Ionity
+DE;Schneiderstr. 11;Langenfeld (Rheinland);40764;51.119913;6.969837;Shell
+DE;Kronprinzstr. 50;Langenfeld (Rheinland);40764;51.120689;6.967263;Allego
+DE;Heinrich-Hertz-Strasse 2;Monheim;40789;51.11586;6.905353;Shell
+DE;Opladener Str. 195;Monheim am Rhein;40789;51.093645;6.909575;Shell
+DE;Sandstraße 81-83;Monheim am Rhein;40789;51.1109;6.89773;EnBW Mobility
+DE;Raststätte Ratingen Hohenstein 0;Ratingen;40880;51.290358;6.804531;EnBW Mobility
+DE;Hohdahlsfeld 1;Wülfrath;42489;51.30038;7.06326;Shell
+DE;Wilhelmstr. 24;Wülfrath;42489;51.285387;7.046821;BP
+DE;Schloßstraße 65;Velbert;42551;51.3462;7.04496;EnBW Mobility
+DE;Bonsfelder Str. 71;Velbert;42555;51.3684;7.13704;EnBW Mobility
+DE;Höseler Str. 61-73;Heiligenhaus;42579;51.325683;6.943142;Shell
+DE;Alleestr. 17;Haan;42781;51.199181;7.015693;EnBW Mobility
+DE;Marienstraße 108;Minden;32425;52.304343;8.916251;EnBW Mobility
+DE;Ringstr. 37;Minden;32427;52.28659;8.90037;EnBW Mobility
+DE;Ringstraße 111;Minden;32427;52.29969;8.91037;BP
+DE;Zum Autohof 4;Porta Westfalica;32457;52.209983;8.872595;Ionity
+DE;Brandskampweg 4;Porta Westfalica;32457;52.21064;8.933456;Fastned
+DE;Möllberger Heide 191;Porta Westfalica;32457;52.211456;8.931838;Fastned
+DE;Ellernstraße 18 z;Porta Westfalica;32457;52.21313;8.87912;Allego
+DE;Mindener Straße 22;Bad Oeynhausen;32547;52.213426;8.814601;Allego
+DE;Weserstraße 36;Bad Oeynhausen;32547;52.1979;8.8066;EnBW Mobility
+DE;Friedrich-Engels-Str. 2;Waldbröl;51545;50.890428;7.647238;BP
+DE;Hauptstr. 4-8;Reichshof;51580;50.9163;7.6511;EnBW Mobility
+DE;Otto-Kaufmann-Straße 13;Nümbrecht;51588;50.90326;7.53985;EnBW Mobility
+DE;Bahnhofstraße 12-14;Morsbach;51597;50.86397;7.72577;EnBW Mobility
+DE;Brückenstr. 83;Gummersbach;51643;51.023558;7.555026;BP
+DE;Am alten Bahnhof 1;Gummersbach;51645;51.003506;7.576107;BP
+DE;Victoriahöhe 1;Gummersbach;51645;50.976843;7.53927;Fastned
+DE;Am Alten Bahnhof 5;Gummersbach;51645;51.00303;7.57409;EnBW Mobility
+DE;Stadionstr. 2;Bergneustadt;51702;51.01812;7.64332;EnBW Mobility
+DE;Hüttenstr. 9;Engelskirchen;51766;50.9923;7.45914;EnBW Mobility
+DE;Overather Str. 60;Engelskirchen;51766;50.9797;7.3741;EnBW Mobility
+DE;Kölner Str. 112;Lennestadt;57368;51.142929;8.017814;BP
+DE;Bergkuhle 1;Attendorn;57439;51.14279;7.910044;EnBW Mobility
+DE;Am Breithammer 7;Olpe;57462;50.998972;7.838516;Ionity
+DE;Auf dem Ohl 2;Wenden;57482;50.989981;7.841062;Allego
+DE;Grünerweg 24;Paderborn;33098;51.706608;8.729369;EnBW Mobility
+DE;Wilfried-Finke-Allee 2;Paderborn;33104;51.7305;8.7154;EnBW Mobility
+DE;Frankfurter Weg 11;Paderborn;33106;51.707229;8.72292;Ionity
+DE;Sander Str. 66;Paderborn;33106;51.74456;8.671261;EnBW Mobility
+DE;Borchenerstraße 322;Paderborn;33106;51.68364;8.72194;Fastned
+DE;Borchener Straße 336;Paderborn;33106;51.68409;8.721498;BP
+DE;Frankfurter Weg 20B;Paderborn;33106;51.705474;8.72338;Allego
+DE;Kötterweg 10;Büren;33142;51.6086;8.62182;EnBW Mobility
+DE;Geseker Straße 40;Büren;33142;51.593918;8.51592;EnBW Mobility
+DE;Burgweg 0;Borchen;33178;51.629157;8.725147;Fastned
+DE;Am Kleeberg 0;Borchen;33178;51.627502;8.724302;Fastned
+DE;Siemensstr. 10;Castrop-Rauxel;44579;51.5812;7.3101;EnBW Mobility
+DE;Siemensstr. 11;Castrop-Rauxel;44579;51.579883;7.309048;Allego
+DE;Lange Straße 95-97;Castrop-Rauxel;44579;51.586365;7.316115;EnBW Mobility
+DE;Oerweg 75;Recklinghausen;45657;51.6237;7.20605;EnBW Mobility
+DE;Hernerstr 378;Recklinghausen;45659;51.583852;7.210518;EnBW Mobility
+DE;Bochumer Straße 173;Recklinghausen;45661;51.567824;7.212373;BP
+DE;Schmalkalder Str. 10;Recklinghausen;45665;51.595783;7.243957;EnBW Mobility
+DE;Schmalkalder Str. 13;Recklinghausen;45665;51.598051;7.245702;Circle K
+DE;Dortmunder Str. 15;Recklinghausen;45665;51.613;7.20602;EnBW Mobility
+DE;Recklinghäuser Str. 100;Haltern am See;45721;51.732568;7.186722;Shell
+DE;Am Holzplatz 2A;Haltern am See;45721;51.736157;7.187694;EnBW Mobility
+DE;Leveringhäuser Str. 134;Waltrop;45731;51.61149;7.39303;Shell
+DE;Industriestr. 1a;Oer-Erkenschwick;45739;51.633806;7.273018;Shell
+DE;Brassertstr. 124;Marl;45768;51.66361;7.080646;BP
+DE;Hornstr. 15;Gladbeck;45964;51.5587;6.94215;EnBW Mobility
+DE;Bottroper Str. 248;Gladbeck;45964;51.566103;6.965347;Circle K
+DE;Feldhauser Str. 219-223;Gladbeck;45966;51.59215;6.984956;EnBW Mobility
+DE;Horster Straße 360;Gladbeck;45968;51.547;7.01141;EnBW Mobility
+DE;Halterner Str. 45;Dorsten;46284;51.67028;6.97534;EnBW Mobility
+DE;Thüringerstr. 4;Dorsten;46286;51.721774;7.039423;Shell
+DE;Priamosstr. 1;Bergheim;50127;50.9343;6.67251;EnBW Mobility
+DE;Fortuna-Nord-Str. 2;Bergheim;50129;50.9888;6.6733;EnBW Mobility
+DE;Europaallee 1;Frechen;50226;50.915798;6.835127;Allego
+DE;Europaallee 13;Frechen;50226;50.918843;6.837232;EnBW Mobility
+DE;Sachsstr. 2;Pulheim;50259;50.95762;6.80154;BP
+DE;Sonnenallee 7;Pulheim;50259;50.99395;6.793765;EnBW Mobility
+DE;Lise-Meitner-Str. 8;Brühl;50321;50.833239;6.92134;EnBW Mobility
+DE;Kölnstr. 272;Brühl;50321;50.84521;6.91546;BP
+DE;Ingeborg-Bachmann-Str. 1;Hürth;50354;50.892303;6.886383;EnBW Mobility
+DE;Eschweilerstr. 2;Hürth;50354;50.872871;6.88903;Shell
+DE;Kölner Ring 2;Erftstadt;50374;50.802635;6.779756;EnBW Mobility
+DE;Zunftstraße 2 2;Erftstadt;50374;50.79659;6.78114;Allego
+DE;Köttinger Str. 27;Erftstadt;50374;50.81396;6.810224;EnBW Mobility
+DE;Brühler Str. 160;Wesseling;50389;50.83068;6.95666;BP
+DE;Remscheid Ost 0;Wermelskirchen;42859;51.157855;7.22812;Ionity
+DE;Hünger 12;Wermelskirchen;42929;51.138339;7.189883;Shell
+DE;Höhestr. 63;Burscheid;51399;51.084476;7.131401;Allego
+DE;Hauptstr. 120-122;Burscheid;51399;51.0862;7.10445;EnBW Mobility
+DE;Jakobstr. 57;Bergisch Gladbach;51465;50.99265;7.11857;EnBW Mobility
+DE;Wipperfürther Str. 235;Kürten;51515;51.0198;7.2456;EnBW Mobility
+DE;Hofer Aue 0;Odenthal;51519;51.02984;7.102414;EnBW Mobility
+DE;Von-Stauffenberg-Str. 44;Korschenbroich;41352;51.193005;6.549837;EnBW Mobility
+DE;Schanzenstraße 1;Neuss;41460;51.2001;6.7157;EnBW Mobility
+DE;Carl-Schurz-Str. 7;Neuss;41460;51.193875;6.714688;Allego
+DE;Engelbertstr. 6;Neuss;41462;51.20689;6.67092;BP
+DE;Ruwerstr. 9;Neuss;41464;51.183145;6.679386;Allego
+DE;Lessingplatz 4;Neuss;41469;51.151488;6.73408;BP
+DE;Bahnhofstraße 15;Neuss;41472;51.166733;6.662476;EnBW Mobility
+DE;Am Rittergut 1;Grevenbroich;41515;51.109252;6.57938;Shell
+DE;Frankenstraße 156;Grevenbroich;41517;51.04143;6.584259;EnBW Mobility
+DE;Kruppstr. 1;Dormagen;41540;51.061111;6.820522;EnBW Mobility
+DE;Hamburger Str. 2;Dormagen;41540;51.090437;6.811746;Shell
+DE;Salm-Reifferscheidt-Allee 39;Dormagen;41540;51.06094;6.818865;EnBW Mobility
+DE;Hamburger Str. 23a;Dormagen;41540;51.093072;6.807912;Ionity
+DE;Saarwerdenstr. 6;Dormagen;41541;51.123886;6.845411;EnBW Mobility
+DE;Düsseldorfer Str. 124;Dormagen;41541;51.133959;6.803164;Shell
+DE;Rathausstr. 31-37;Windeck;51570;50.7986;7.6078;EnBW Mobility
+DE;Donnerbachweg 2;Bornheim;53332;50.7666;6.94895;EnBW Mobility
+DE;Carl Benz Straße 11;Bornheim;53332;50.762035;7.029519;Ionity
+DE;Bonner Straße 22;Bornheim;53332;50.75324;7.015108;EnBW Mobility
+DE;Aarhusweg 1-5;Bornheim;53332;50.793697;6.95835;EnBW Mobility
+DE;Baumschulenweg 8;Meckenheim;53340;50.627045;7.019063;EnBW Mobility
+DE;Ziegelweg 1;Alfter;53347;50.715187;7.025733;EnBW Mobility
+DE;Gewerbegebiet Am Dachsberg 8;Bad Honnef;53604;50.647993;7.334607;BP
+DE;Bad Honnef 0;Bad Honnef/Linz;53604;50.647859;7.33437;Ionity
+DE;Raststätte Siegburg Ost 0;Siegburg;53721;50.80941;7.220012;E.ON Drive
+DE;Raststätte Siegburg West 0;Siegburg;53721;50.806686;7.219584;E.ON Drive
+DE;Barbarastr. 4;Siegburg;53721;50.8088;7.23027;EnBW Mobility
+DE;Bonner Straße 32-34;Siegburg;53721;50.791351;7.204606;BP
+DE;Marie-Curie-Str. 3;Sankt Augustin;53757;50.79295;7.176762;Shell
+DE;Marie-Curie-Str. 14;Sankt Augustin;53757;50.793821;7.174304;EnBW Mobility
+DE;Allner Weg 8;Hennef (Sieg);53773;50.77281;7.29208;EnBW Mobility
+DE;Eisenerzstr. 9;Neunkirchen-Seelscheid;53819;50.845387;7.343971;EnBW Mobility
+DE;Spicher Straße 50;Troisdorf;53844;50.810557;7.124874;EnBW Mobility
+DE;Larstr. 2a;Troisdorf;53844;50.8068;7.13036;Shell
+DE;Feldmühlestr. 24;Niederkassel;53859;50.8292;7.0269;EnBW Mobility
+DE;Eiserfelder Str. 170;Siegen;57072;50.8575;8.0099;EnBW Mobility
+DE;Breitscheidstr. 1;Siegen;57078;50.9076;8.01143;EnBW Mobility
+DE;Hagener  Straße 10;Kreuztal;57223;50.960927;7.98888;BP
+DE;Hagener Straße 199;Kreuztal;57223;50.98492;7.961843;EnBW Mobility
+DE;Siegener Str. 210;Kreuztal;57223;50.928278;8.009361;EnBW Mobility
+DE;Kronprinzenstr. 23;Netphen;57250;50.915376;8.095556;BP
+DE;Sählingstr. 1;Bad Berleburg;57319;51.0566;8.394497;EnBW Mobility
+DE;Bahnhofstr. 71-73;Bad Laasphe;57334;50.92978;8.419092;EnBW Mobility
+DE;Büdericher Bundesstr. 52;Werl;59457;51.543453;7.876726;Fastned
+DE;Overweg 33;Soest;59494;51.553549;8.158549;BP
+DE;Schützenstr. 15;Bad Sassendorf;59505;51.5838;8.16141;EnBW Mobility
+DE;Lippetal 0;Lippetal;59510;51.695777;7.96639;Ionity
+DE;Werler Str. 3;Welver;59514;51.615236;7.954609;EnBW Mobility
+DE;Raststätte Hellweg Süd 0;Geseke;59590;51.595156;8.485109;EnBW Mobility
+DE;Othmarstraße 1;Geseke;59590;51.635658;8.511836;EnBW Mobility
+DE;Rosengartenweg 4;Geseke;59590;51.593251;8.4873;Shell
+DE;Bürener Str. 153a;Geseke;59590;51.598296;8.515443;Ionity
+DE;Am Gut Wolf 2;Aachen;52070;50.791644;6.098746;Allego
+DE;Prager Ring 106;Aachen;52070;50.797538;6.108947;Shell
+DE;Forum 0;Aachen;52072;50.8303;6.019;EnBW Mobility
+DE;Roermonder Str. 577-583;Aachen;52072;50.81291;6.060882;EnBW Mobility
+DE;Debyestr. 51;Aachen;52078;50.760027;6.153909;Shell
+DE;Trierer Straße 686-690;Aachen;52078;50.752;6.1583;EnBW Mobility
+DE;Bergerstr. 2;Herzogenrath;52134;50.867964;6.098497;Fastned
+DE;Nordstern-Park 5;Herzogenrath;52134;50.8803;6.1152;EnBW Mobility
+DE;Roermonder Str. 61;Herzogenrath;52134;50.836258;6.076103;E.ON Drive
+DE;Schumanstr. 4;Würselen;52146;50.808138;6.153023;EnBW Mobility
+DE;Hauptstr. 244;Würselen;52146;50.8165;6.15489;Shell
+DE;Adenauerstraße 14-16;Würselen;52146;50.80638;6.150921;EnBW Mobility
+DE;Am Handwerkerzentrum 1;Monschau;52156;50.579089;6.262728;Allego
+DE;Stockemer Str. 17-19;Stolberg (Rhld.);52223;50.7303;6.2101;EnBW Mobility
+DE;Aachener land Nord 0;Eschweiler;52249;50.818;6.215;Ionity
+DE;Aachener land Süd 0;Eschweiler;52249;50.816865;6.215741;Ionity
+DE;Kölner Str. 1;Eschweiler;52249;50.8201;6.29881;EnBW Mobility
+DE;Kölner Str. 2;Eschweiler;52249;50.82428;6.32212;BP
+DE;Fichtenweg 2;Eschweiler;52249;50.7961;6.23231;EnBW Mobility
+DE;Indestr. 4;Eschweiler;52249;50.82019;6.260544;Allego
+DE;Am Rosenkränzchen 3;Alsdorf;52477;50.88771;6.174556;EnBW Mobility
+DE;Grenzweg 82;Alsdorf;52477;50.868676;6.165076;EnBW Mobility
+DE;Linnicher Str. 201;Alsdorf;52477;50.887965;6.171941;Shell
+DE;Staelskottenweg 69;Rheine;48431;52.267042;7.44751;Allego
+DE;Ladestr. 3;Steinfurt;48565;52.118701;7.396866;Allego
+DE;Ochtruper Str. 51;Steinfurt;48565;52.152285;7.33381;EnBW Mobility
+DE;Gutenbergstraße 0;Ibbenbüren;49479;52.2608;7.71456;EnBW Mobility
+DE;Teichweg 5;Lotte;49504;52.306056;7.948078;Allego
+DE;Wielandstraße 24;Lengerich;49525;52.1877;7.85011;EnBW Mobility
+DE;Teutopark 2B;Lengerich;49525;52.20212;7.814028;Shell
+DE;Raststätte Tecklenburger Land Ost 0;Tecklenburg;49545;52.232271;7.88075;E.ON Drive
+DE;Raststätte Tecklenburger Land West 0;Tecklenburg;49545;52.23117;7.876939;E.ON Drive
+DE;Espenhof 1;Ladbergen;49549;52.146488;7.736124;BP
+DE;Kupferstraße 15;Lünen;44532;51.60646;7.50432;EnBW Mobility
+DE;Kurt Schuhmacher Straße 85;Lünen;44532;51.606902;7.525569;Shell
+DE;Jägerstr. 12A;Lünen;44532;51.593765;7.532199;EnBW Mobility
+DE;Viktoriastraße 3A;Lünen;44532;51.608518;7.522353;EnBW Mobility
+DE;Mengeder Str. 5;Lünen;44536;51.5951;7.43751;EnBW Mobility
+DE;Lichtendorf Süd 0;Schwerte;58239;51.467206;7.594438;Ionity
+DE;Zollpost 10;Kamen;59174;51.576121;7.670396;Ionity
+DE;Hellweg 34;Bergkamen;59192;51.6513;7.66287;BP
+DE;Landwehrstraße 68;Bergkamen;59192;51.615215;7.642669;EnBW Mobility
+DE;Am Roggenkamp 3-5;Bergkamen;59192;51.6174;7.659;EnBW Mobility
+DE;Heinrich-Wieschhoff-Straße 1;Bönen;59199;51.59757;7.74127;EnBW Mobility
+DE;Nordlippestr. 52;Werne;59368;51.698646;7.671125;Ionity
+DE;Massener Str. 117;Unna;59423;51.533508;7.670789;EnBW Mobility
+DE;An der Kleinbahn 5;Nettetal;41334;51.328919;6.195754;BP
+DE;Kölnerstraße 7;Nettetal;41334;51.3172;6.20173;EnBW Mobility
+DE;Bahnhofstr. 18;Nettetal;41334;51.324554;6.201113;EnBW Mobility
+DE;Leuther Str. 38;Nettetal;41334;51.329475;6.211252;Shell
+DE;Kölner Str. 70;Nettetal;41334;51.31085;6.20526;BP
+DE;Kempener Str. 83;Nettetal;41334;51.310388;6.291012;BP
+DE;Steyler Str 179a;Nettetal;41334;51.32635;6.17798;Shell
+DE;Halskestraße 3-5;Willich;47877;51.269839;6.518971;EnBW Mobility
+DE;Otto-Schott-Str. 13;Kempen;47906;51.377419;6.415102;Shell
+DE;Maysweg 6;Tönisvorst;47918;51.3197;6.5055;EnBW Mobility
+DE;Lobbericher Str. 61;Grefrath;47929;51.3316;6.33744;EnBW Mobility
+DE;Orkotten 40;Telgte;48291;51.9808;7.77769;EnBW Mobility
+DE;Münstertor 50;Telgte;48291;51.981944;7.775122;Shell
+DE;Freckenhorster Str. 30;Everswinkel;48351;51.9263;7.856;EnBW Mobility
+DE;Grevenbrede 12;Beckum;59269;51.774444;8.039583;EnBW Mobility
+DE;Müllerstr. 31;Beckum;59269;51.790705;8.072179;EnBW Mobility
+DE;Neubeckumer Straße 72;Beckum;59269;51.767925;8.040848;BP
+DE;Werftstraße 1-3;Wesel;46483;51.65332;6.60665;EnBW Mobility
+DE;Weseler Str. 101;Wesel-Büderich;46487;51.638374;6.587316;BP
+DE;Loikumer Rott 2;Hamminkeln;46499;51.741027;6.593083;Shell
+DE;Daßhorst 4-6;Hamminkeln;46499;51.741;6.59149;EnBW Mobility
+DE;Hagdornstr. 2;Xanten;46509;51.6569;6.4413;EnBW Mobility
+DE;Freudenbergstr. 383;Schermbeck;46514;51.420794;6.554774;Shell
+DE;Thyssenstraße 70;Dinslaken;46535;51.5598;6.74473;EnBW Mobility
+DE;Energiering 11;Dinslaken;46537;51.580982;6.764273;Fastned
+DE;Krengelstr. 111;Dinslaken;46539;51.562622;6.751822;Shell
+DE;Friedrichsfelder Str. 24;Voerde (Niederrhein);46562;51.5991;6.68415;EnBW Mobility
+DE;Schermbecker Landstr. 34;Hünxe;46569;51.668171;6.741856;BP
+DE;Opschlagweg 40;Hünxe;46569;51.635293;6.744913;EnBW Mobility
+DE;Gansenbergweg 60;Hünxe;46569;51.636509;6.747577;EnBW Mobility
+DE;Heinrich-Hertz-Straße 7;Moers;47445;51.473804;6.593709;EnBW Mobility
+DE;Kruppstraße 4;Kamp-Lintfort;47475;51.51031;6.546675;EnBW Mobility
+DE;Prinzenstr. 11;Kamp-Lintfort;47475;51.51282;6.54138;Shell
+DE;Oststr. 30;Kamp-Lintfort;47475;51.507796;6.54671;Allego
+DE;Friedrich-Heinrich-Allee 182;Kamp-Lintfort;47475;51.484163;6.548078;Ionity
+DE;Bahnhofstr. 0;Rheinberg;47495;51.53245;6.58089;Fastned
+DE;An der Neuweide 34;Rheinberg;47495;51.535417;6.605917;Shell
+DE;Xantener Str. 150;Rheinberg;47495;51.556207;6.588886;Shell
+DE;Inneboltstr. 101;Neukirchen-Vluyn;47506;51.433988;6.545326;Shell
+DE;Hochstr. 132;Sonsbeck;47665;51.603;6.3759;EnBW Mobility
+DE;Teutoburger Str. 98;Bielefeld;33607;52.0191;8.5446;EnBW Mobility
+DE;Eckendorfer Str. 28;Bielefeld;33609;52.033108;8.55645;Shell
+DE;Artur-Ladebeck-Str. 59;Bielefeld;33617;52.010739;8.519232;Shell
+DE;Paderborner Straße 324;Bielefeld;33689;51.932192;8.607066;BP
+DE;Hansestraße 1f;Bielefeld;33689;51.951122;8.572704;EnBW Mobility
+DE;Castroper Str. 270;Bochum;44791;51.4932;7.25052;EnBW Mobility
+DE;Kohlenstraße 140;Bochum;44793;51.4703;7.192217;Fastned
+DE;Hattinger Str. 223a;Bochum;44795;51.462;7.20364;EnBW Mobility
+DE;Berneckerstr. 12;Bochum;44799;51.452061;7.224705;Shell
+DE;Castroper Hellweg 20;Bochum;44805;51.496796;7.257004;EnBW Mobility
+DE;Harpener Hellweg 107;Bochum;44805;51.5002;7.28019;EnBW Mobility
+DE;Meesmannstr. 16;Bochum;44807;51.51501;7.209955;Allego
+DE;Herner Str. 463;Bochum;44807;51.518452;7.212754;Shell
+DE;Riemker Str. 4;Bochum;44809;51.508292;7.191818;EnBW Mobility
+DE;Herner Str. 256;Bochum;44809;51.50197;7.21258;BP
+DE;Bochum 0;Bochum;44867;51.474737;7.151212;Ionity
+DE;Ottostr. 40-43;Bochum;44867;51.471637;7.1179;EnBW Mobility
+DE;Lütgendortmunder Hellweg 200;Bochum;44892;51.494024;7.339435;BP
+DE;Otto-Hahn-Str. 18;Bonn;53117;50.761422;7.056988;EnBW Mobility
+DE;Hermann-Wandersleb-Ring;Bonn;53121;50.725967;7.067194;Shell
+DE;Rochusstr. 46;Bonn;53123;50.719426;7.05642;BP
+DE;Clemensstr. 96;Bonn;53225;50.747083;7.124639;Allego
+DE;Gartenstr. 125;Bonn;53225;50.7492;7.12873;EnBW Mobility
+DE;Ruhrölstr. 2;Bottrop;46240;51.535362;6.982912;E.ON Drive
+DE;Horster Str. 367;Bottrop;46240;51.535701;6.966814;EnBW Mobility
+DE;Raststätte Bottrop Süd 0;Bottrop;46242;51.539812;6.887373;E.ON Drive
+DE;Am Hauptbahnhof 1;Bottrop;46242;51.509168;6.935704;E.ON Drive
+DE;Essener Str. 155;Bottrop;46242;51.508687;6.934716;E.ON Drive
+DE;Rheinlanddamm 103;Dortmund;44139;51.499605;7.471361;BP
+DE;Schäferstraße 51;Dortmund;44147;51.531412;7.440737;BP
+DE;Schützenstr. 153;Dortmund;44147;51.526956;7.452416;Shell
+DE;Wulfshofstraße 1;Dortmund;44149;51.4943;7.37523;EnBW Mobility
+DE;Borussiastr. 88;Dortmund;44149;51.490255;7.374443;EnBW Mobility
+DE;Schäferstraße 51;Dortmund;44174;51.531554;7.441435;BP
+DE;Hagener Str. 156;Dortmund;44225;51.467413;7.459965;BP
+DE;Zillestr. 71;Dortmund;44265;51.47314;7.4864;EnBW Mobility
+DE;Schüruferstraße 195;Dortmund;44269;51.491307;7.540811;EnBW Mobility
+DE;Schleefstr. 15;Dortmund;44287;51.506455;7.570075;Shell
+DE;Schürbankstr. 40;Dortmund;44287;51.498892;7.559832;EnBW Mobility
+DE;Rodenbergstraße 61;Dortmund;44287;51.493225;7.550444;EnBW Mobility
+DE;Schleefstr. 20-22;Dortmund;44287;51.5049;7.57278;EnBW Mobility
+DE;Lichtendorf Nord 0;Dortmund;44289;51.468811;7.595449;Ionity
+DE;Bayrische Str. 155;Dortmund;44339;51.5532;7.48372;EnBW Mobility
+DE;Bodelschwingher Straße 147;Dortmund;44357;51.5514;7.37594;EnBW Mobility
+DE;Westerfilder Str. 38-40;Dortmund;44357;51.546253;7.375629;EnBW Mobility
+DE;Schaphusstr. 9;Dortmund;44359;51.573926;7.38693;BP
+DE;Am Hohen Teich 27;Dortmund;44359;51.5704;7.3852;EnBW Mobility
+DE;Bärenbruch 135;Dortmund;44379;51.51989;7.37275;BP
+DE;Kardinal-Galen-Str. 106;Duisburg;47058;51.43745;6.77624;BP
+DE;Westenderstr 47;Duisburg;47138;51.466342;6.78825;EnBW Mobility
+DE;Westender Str. 47;Duisburg;47138;51.466695;6.788873;EnBW Mobility
+DE;Helene-Kropp-Straße  4 4;Duisburg;47166;51.488681;6.784388;E.ON Drive
+DE;Beecker Str. 51;Duisburg;47166;51.48415;6.763808;E.ON Drive
+DE;Am Inzerfeld 2;Duisburg;47167;51.4863;6.79427;EnBW Mobility
+DE;Moerser Str. 121;Duisburg;47198;51.449417;6.701621;Shell
+DE;Römerstraße 244;Duisburg;47228;51.42575;6.66857;EnBW Mobility
+DE;Rathausallee 11;Duisburg;47239;51.397457;6.661064;EnBW Mobility
+DE;Mündelheimer Straße 130-132;Duisburg;47259;51.3698;6.7371;EnBW Mobility
+DE;Keniastr. 31;Duisburg;47269;51.3747;6.77329;EnBW Mobility
+DE;Südring 115;Düsseldorf;40221;51.200972;6.762792;BP
+DE;Auf'm Hennekamp 5;Düsseldorf;40225;51.202367;6.780942;Shell
+DE;Karlsruher Str. 45;Düsseldorf;40229;51.197589;6.841585;Shell
+DE;Münsterstraße 328;Düsseldorf;40470;51.252735;6.801748;Shell
+DE;Am Hülserhof 0;Düsseldorf;40472;51.27687;6.806598;EnBW Mobility
+DE;Oberrather Straße 8;Düsseldorf;40472;51.2643;6.82208;EnBW Mobility
+DE;Lütticher Str. 100;Düsseldorf;40547;51.239656;6.744204;BP
+DE;Lütticher Str. 108;Düsseldorf;40547;51.24194;6.74325;BP
+DE;Münchener Straße 300;Düsseldorf;40589;51.169613;6.822675;BP
+DE;Kölner Landstr. 73;Düsseldorf;40591;51.19402;6.813227;Shell
+DE;Frankfurter Strasse 197;Düsseldorf;40595;51.15004;6.893592;Shell
+DE;Hauptstraße 6-8;Düsseldorf;40597;51.162343;6.875497;EnBW Mobility
+DE;In den Kötten 9;Düsseldorf;40627;51.21241;6.85782;BP
+DE;Bergische Landstr. 605;Düsseldorf;40629;51.260564;6.908462;BP
+DE;Rellinghauser Str. 245;Essen;45136;51.438606;7.02994;EnBW Mobility
+DE;Rellinghauser Straße 312;Essen;45136;51.434888;7.033929;BP
+DE;Frillendorfer Str. 130;Essen;45139;51.458926;7.038219;EnBW Mobility
+DE;Gladbecker Str. 399;Essen;45139;51.4869;6.9965;EnBW Mobility
+DE;Berthold-Beitz-Boulevard 500;Essen;45141;51.4735;7.00006;EnBW Mobility
+DE;Haedenkampstr. 6;Essen;45143;51.458878;6.982148;EnBW Mobility
+DE;Haedenkampstraße 21;Essen;45143;51.4568;6.9852;EnBW Mobility
+DE;Kupferdreher Str. 2;Essen;45257;51.401042;7.085051;E.ON Drive
+DE;Brembergstr. 4;Essen;45307;51.4591;7.08129;EnBW Mobility
+DE;Donnerstr. 218-220;Essen;45357;51.48827;6.93238;EnBW Mobility
+DE;Aktienstr. 42;Essen;45359;51.458875;6.926419;Shell
+DE;Gewerkenstraße 63;Gelsenkirchen;45881;51.519901;7.081583;BP
+DE;Wiehagen 135;Gelsenkirchen;45884;51.4993;7.0898;EnBW Mobility
+DE;Am Dördelmannshof 6;Gelsenkirchen;45886;51.4926;7.12589;EnBW Mobility
+DE;Brüsseler Str. 2;Gelsenkirchen;45888;51.514;7.12193;EnBW Mobility
+DE;Wanner Str. 47-53;Gelsenkirchen;45888;51.5137;7.1064;EnBW Mobility
+DE;Consolstr. 2-6;Gelsenkirchen;45889;51.5276;7.10888;EnBW Mobility
+DE;Willy-Brandt-Allee 52a;Gelsenkirchen;45891;51.548725;7.074277;Shell
+DE;Sperberstr. 33;Gelsenkirchen;45894;51.585339;7.035934;Fastned
+DE;Weststr. 10;Hagen;58089;51.386102;7.437919;Circle K
+DE;Schwerter Str. 3;Hagen;58099;51.385069;7.451649;EnBW Mobility
+DE;schwerterstr 180;Hagen;58099;51.398965;7.475347;EnBW Mobility
+DE;Schwerter Straße 223-227;Hagen;58099;51.402651;7.479339;EnBW Mobility
+DE;Auf dem Lölfert 50;Hagen;58119;51.3643;7.5858;EnBW Mobility
+DE;Am Paulshof 32-34;Hagen;58119;51.3714;7.54865;EnBW Mobility
+DE;Enneper Str. 43;Hagen;58135;51.341236;7.405118;Shell
+DE;Wehringhauser Str. 112;Hagen;58135;51.353591;7.447352;Shell
+DE;Bockumer Weg 53-55;Hamm;59065;51.688882;7.801243;EnBW Mobility
+DE;Lange Str. 134-136;Hamm;59067;51.669999;7.785307;EnBW Mobility
+DE;Werler Str. 381;Hamm;59069;51.642757;7.844318;Shell
+DE;Werler Straße 390;Hamm;59069;51.616849;7.848906;BP
+DE;Quellenstr. 4;Hamm;59077;51.661976;7.741339;EnBW Mobility
+DE;Holsterhauser Str. 186;Herne;44625;51.52851;7.199688;Ionity
+DE;Deutz-Kalker-Str. 103;Köln Deutz;50679;50.937223;6.991939;EnBW Mobility
+DE;Longericher Straße 150;Köln;50739;50.97383;6.932692;EnBW Mobility
+DE;Athener Ring 1;Köln;50765;51.01953;6.8964;BP
+DE;Im Gewerbegebiet Pesch 4 A;Köln;50767;51.0048;6.8744;EnBW Mobility
+DE;Donatusstraße 20;Köln;50767;51.003403;6.875087;BP
+DE;Venloer Str. 166;Köln;50823;50.564499;6.553922;Shell
+DE;Widdersdorfer Str. 219;Köln;50825;50.945777;6.899744;BP
+DE;Butzweilerstraße 49-49d;Köln;50829;50.983753;6.899267;EnBW Mobility
+DE;Emmy-Noether-Str. 12;Köln;50858;50.9173;6.84821;EnBW Mobility
+DE;Aachener Str. 1153;Köln;50858;50.937461;6.843048;EnBW Mobility
+DE;Widdersdorfer Straße 427;Köln;50933;50.946877;6.8805;BP
+DE;Am Verteilerkreis 0;Köln;50968;50.892044;6.966358;BP
+DE;Kölnstraße 1;Köln;50999;50.869786;7.00525;BP
+DE;Im Weidenbruch 151;Köln;51061;50.98204;7.03494;EnBW Mobility
+DE;Mülheimer Zubringer 140;Köln;51063;50.976733;7.006948;BP
+DE;Bergisch Gladbacher Straße 417;Köln;51067;50.967794;7.033921;BP
+DE;Istanbulstraße 20;Köln;51103;50.94323;6.99582;EnBW Mobility
+DE;Frankfurter Str. 50;Köln;51147;50.847799;7.094287;Allego
+DE;Kölner Straße 255;Köln;51149;50.903603;7.020733;BP
+DE;Hansestr. 51-53;Köln;51149;50.909241;7.070138;Allego
+DE;Oranierring 65;Krefeld;47798;51.340095;6.552742;Allego
+DE;Magdeburger Str. 9;Krefeld;47800;51.356464;6.624951;EnBW Mobility
+DE;Mevissenstraße 75;Krefeld;47803;51.34968;6.53096;EnBW Mobility
+DE;Diessemer Bruch 75;Krefeld;47805;51.327372;6.590652;Shell
+DE;Untergath 89;Krefeld;47805;51.31853;6.58274;EnBW Mobility
+DE;Bruchfeld 94;Krefeld;47809;51.344314;6.62812;Circle K
+DE;Glockenspitz 238;Krefeld;47809;51.33676;6.60436;Shell
+DE;Syltstraße 14;Leverkusen;51377;51.034107;7.012231;EnBW Mobility
+DE;Stixchesstr. 137z;Leverkusen;51377;51.024535;7.015311;Allego
+DE;Maurus-Ahn-Straße 15;Mönchengladbach;41065;51.19623;6.45703;EnBW Mobility
+DE;Rheydter Straße 220;Mönchengladbach;41065;51.181794;6.439719;EnBW Mobility
+DE;Schleswiger Str. 34;Mönchengladbach;41068;51.195527;6.41269;Ionity
+DE;Waldnieler Str. 251;Mönchengladbach;41068;51.19619;6.40625;BP
+DE;Belgrader Str. 55;Mönchengladbach;41069;51.18003;6.394;BP
+DE;Adolf-Kempken-Weg 141;Mönchengladbach;41189;51.139661;6.420447;Shell
+DE;Karlstr. 75;Mönchengladbach;41199;51.134883;6.442727;E.ON Drive
+DE;Otto-Saffran-Str. 137;Mönchengladbach;41238;51.173124;6.454644;E.ON Drive
+DE;Ottostraße 3-5;Mönchengladbach;41238;51.164265;6.458342;EnBW Mobility
+DE;Essener Str. 225;Mülheim an der Ruhr;45472;51.430663;6.923341;BP
+DE;Heifeskamp 6;Mülheim an der Ruhr;45475;51.457573;6.884461;Shell
+DE;Heidestraße 27;Mülheim an der Ruhr;45476;51.4518;6.84926;EnBW Mobility
+DE;Duisburger Str. 365-371;Mülheim an der Ruhr;45478;51.4311;6.83299;EnBW Mobility
+DE;Steinfurter Straße 1-3;Münster;48149;51.96862;7.61363;BP
+DE;Trauttmansdorffstr. 63;Münster;48153;51.924988;7.637379;Ionity
+DE;Robert-Bosch-Str. 2-4;Münster;48153;51.933563;7.631023;Shell
+DE;Westhoffstr. 1;Münster;48159;51.988753;7.610236;EnBW Mobility
+DE;Haus Uhlenkotten 28;Münster;48159;51.9923;7.5703;EnBW Mobility
+DE;Am Roggenkamp 188-192;Münster;48165;51.9042;7.6741;EnBW Mobility
+DE;Brammenring 115;Oberhausen;46047;51.489778;6.887922;Ionity
+DE;Centroallee 262;Oberhausen;46047;51.489022;6.883733;EnBW Mobility
+DE;Centroallee 278;Oberhausen;46047;51.48712;6.8761;Shell
+DE;Teutoburger Straße 1;Oberhausen;46145;51.516632;6.856886;BP
+DE;Kirchhellener Str. 140;Oberhausen;46145;51.537938;6.864012;Shell
+DE;Bahnhofstr. 80-84;Oberhausen;46145;51.5154;6.8536;EnBW Mobility
+DE;Luchsstr. 1;Oberhausen;46149;51.5312;6.84202;EnBW Mobility
+DE;Lindnerstr. 137;Oberhausen;46149;51.492863;6.83739;EnBW Mobility
+DE;Adolfstr. 0;Remscheid;42853;51.15812;7.226725;E.ON Drive
+DE;Neuenkamper Str. 21;Remscheid;42855;51.177996;7.207592;E.ON Drive
+DE;Vieringhausen 124;Remscheid;42857;51.1724;7.16014;EnBW Mobility
+DE;Willy-Brandt-Platz 1;Remscheid;42859;51.177706;7.201227;Shell
+DE;Trecknase 7-9;Remscheid;42897;51.179941;7.251068;EnBW Mobility
+DE;Stockkamp 4;Solingen;42651;51.1619;7.1063;EnBW Mobility
+DE;Kölner Str. 24;Solingen;42651;51.166903;7.080944;Allego
+DE;Lüneschloßstraße 105;Solingen;42657;51.160503;7.081072;EnBW Mobility
+DE;Ohligser Heide Ost 0;Solingen;42697;51.157162;6.963942;Ionity
+DE;Ohligser Heide West 0;Solingen;42697;51.157481;6.962202;Ionity
+DE;Mittelstr. 2;Solingen;42697;51.16163;7.009826;EnBW Mobility
+DE;Landwehr 7;Solingen;42697;51.1316;6.997522;Shell
+DE;Kamper Str. 10;Solingen;42699;51.159332;7.006148;E.ON Drive
+DE;Friedenstr. 96;Solingen;42699;51.1516;7.0218;EnBW Mobility
+DE;Löhdorfer Str. 250;Solingen;42699;51.147507;7.018309;EnBW Mobility
+DE;Uellendahler Str. 212;Wuppertal;42109;51.275373;7.15326;EnBW Mobility
+DE;Schmiedestr. 91;Wuppertal;42279;51.308141;7.252618;Shell
+DE;Oberbergische Straße 200;Wuppertal;42285;51.2445;7.18876;EnBW Mobility
+DE;Friedrich-Engels-Allee 237;Wuppertal;42285;51.2635;7.17721;BP
+DE;Obere Lichtenplatzer Str. 300;Wuppertal;42287;51.248608;7.192147;Shell
+DE;Widukindstr. 97;Wuppertal;42289;51.27264;7.22128;EnBW Mobility
+DE;Am Stationsgarten 2;Wuppertal;42327;51.231944;7.069611;EnBW Mobility
+DE;In der Krim 4;Wuppertal;42369;51.2279;7.20392;EnBW Mobility
+DE;Wormser Str. 121;Frankenthal (Pfalz);67227;49.55054;8.35284;Shell
+DE;Mainzer Str. 119;Kaiserslautern;67657;49.456353;7.797315;Ionity
+DE;Merkurstraße 20;Kaiserslautern;67663;49.44355;7.727013;Shell
+DE;Merkurstr. 57;Kaiserslautern;67663;49.4398;7.7081;EnBW Mobility
+DE;Jakob-Caspers-Str. 2;Koblenz;56070;50.38591;7.553936;EnBW Mobility
+DE;Andernacher Straße 207;Koblenz;56070;50.378368;7.584987;BP
+DE;Andernacher Str. 236;Koblenz;56070;50.381065;7.577143;Shell
+DE;An der Römervilla 3-11;Koblenz;56070;50.3814;7.56522;EnBW Mobility
+DE;Beatusstr. 54;Koblenz;56073;50.35284;7.581082;EnBW Mobility
+DE;Arenberger Str. 28;Koblenz;56077;50.3661;7.62104;EnBW Mobility
+DE;Oderstr. 6;Ludwigshafen am Rhein;67071;49.487616;8.350508;EnBW Mobility
+DE;Obere Kreuzstraße 10;Mainz;55120;50.014359;8.218133;Shell
+DE;Rheinallee 207;Mainz;55120;50.027154;8.222996;BP
+DE;Barcelona-Allee 10;Mainz;55129;49.947684;8.256697;Allego
+DE;Dekan-Laist-Str. 56;Mainz;55129;49.96358;8.253982;Circle K
+DE;Max-Hufschmidt-Straße 9;Mainz;55130;49.97382;8.28664;EnBW Mobility
+DE;Pariser Straße 2;Mainz;55131;49.987643;8.267092;BP
+DE;Mußbacher Landstr. 16;Neustadt an der Weinstraße;67433;49.359249;8.151119;Shell
+DE;Adolf-Kolping-Straße 173;Neustadt an der Weinstraße;67433;49.3397;8.15989;EnBW Mobility
+DE;Louis-Escande-Str. 30a;Neustadt an der Weinstraße;67433;49.339552;8.169209;Ionity
+DE;Industriestr. 5;Speyer;67346;49.309638;8.444918;BP
+DE;Iggelheimer Straße 30;Speyer;67346;49.336016;8.411136;EnBW Mobility
+DE;Bahnhofstr. 116;Speyer;67346;49.32735;8.43007;BP
+DE;St.-Barbara-Ufer 42;Trier;54290;49.7459;6.6284;Shell
+DE;Wasserweg 2;Trier;54292;49.76523;6.65459;BP
+DE;Schönbornstr. 12;Trier;54295;49.759468;6.655855;EnBW Mobility
+DE;Schoenauer Str. 6;Worms;67547;49.626694;8.360775;Shell
+DE;Mainzer Straße 140;Worms;67547;49.654737;8.359395;BP
+DE;Gottlieb-Daimler-Str. 34;Zweibrücken;66482;49.248134;7.351535;EnBW Mobility
+DE;Etzelweg 243;Zweibrücken;66482;49.227152;7.355285;Shell
+DE;Zeppelinstr. 1-5;Remagen;53424;50.568458;7.247109;EnBW Mobility
+DE;Rathausstraße 34;Bad Neuenahr-Ahrweiler;53474;50.54647;7.13503;EnBW Mobility
+DE;Harbachstr. 19-27;Sinzig;53489;50.540775;7.247948;EnBW Mobility
+DE;Brohltalblick 170;Burgbrohl;56659;50.458584;7.260178;EnBW Mobility
+DE;Auf der Burg 0;Krunkel;56593;50.581904;7.478944;E.ON Drive
+DE;Schloßstr. 1;Wissen;57537;50.781359;7.742696;BP
+DE;Bahnhofstr. 11;Wissen;57537;50.783126;7.736145;E.ON Drive
+DE;Koblenzer Str. 192;Wissen;57537;50.775981;7.725941;E.ON Drive
+DE;Siegstraße 14;Kirchen (Sieg);57548;50.80106;7.88189;EnBW Mobility
+DE;Konrad-Adenauer-Straße 20A;Niederfischbach;57572;50.854366;7.862987;EnBW Mobility
+DE;Marktzentrum 1-4;Hamm;57577;50.76726;7.67655;EnBW Mobility
+DE;Bahnhofstr. 30;Altenkirchen (Westerwald);57610;50.685665;7.638153;EnBW Mobility
+DE;Kölner Str. 35;Altenkirchen (Westerwald);57610;50.686863;7.634095;BP
+DE;Schafhäuser Str. 2-6;Alzey;55232;49.750577;8.119185;BP
+DE;Sophie-Opel-Straße 4;Wörrstadt;55286;49.840067;8.143493;Allego
+DE;Sophie-Opel-Str. 4;Wörrstadt;55286;49.840117;8.14172;Ionity
+DE;Sophie-Opel-Straße 4;Wörrstadt;55286;49.84004;8.14174;EnBW Mobility
+DE;Rheinhessenblick 8;Gau-Bickelheim;55599;49.835418;7.996018;EnBW Mobility
+DE;Daimlerstr. 23;Grünstadt;67269;49.557025;8.184667;EnBW Mobility
+DE;Kirchheimer Str. 62;Grünstadt;67269;49.557888;8.171581;Allego
+DE;Kirchheimer Str. 51-53;Grünstadt;67269;49.55899;8.1707;BP
+DE;Richard-Sang-Str. 1;Hassloch;67454;49.378511;8.251262;Shell
+DE;Auf dem Stein 1;Waldlaubersheim;55444;49.923692;7.825704;Allego
+DE;Bosenheimer Str. 286;Bad Kreuznach;55543;49.849195;7.897201;Shell
+DE;Am Grenzgraben 6;Bad Kreuznach;55545;49.85437;7.897608;EnBW Mobility
+DE;Mainzer Straße 2A;Bad Kreuznach;55545;49.85614;7.89467;EnBW Mobility
+DE;Kapellenstraße 2;Bad Sobernheim;55566;49.784233;7.65415;EnBW Mobility
+DE;Im Briel 1;Meisenheim;55590;49.715073;7.664068;EnBW Mobility
+DE;Am Wiesenberg 1;Rüdesheim;55593;49.846;7.82223;EnBW Mobility
+DE;Hunsrückhöhenstr. 3;Morbach;54497;49.807831;7.11513;E.ON Drive
+DE;Justus-von-Liebig-Str. 0;Wittlich;54516;49.9808;6.9096;EnBW Mobility
+DE;Hof Breit 0;Wittlich;54516;49.970101;6.862349;E.ON Drive
+DE;Rudolf-Diesel-Str. 15;Wittlich;54516;49.987398;6.908393;Allego
+DE;Friedrichstr. 58;Wittlich;54516;49.988604;6.903126;Circle K
+DE;Friedrichstraße 59;Wittlich;54516;49.99066;6.90636;EnBW Mobility
+DE;Autobahnraststätte Eifel Ost 0;Niederöffingen;54533;50.070167;6.881029;EnBW Mobility
+DE;Eifel Ost 0;Niederöfflingen;54533;50.070186;6.880905;Ionity
+DE;Eifel West 0;Niederöfflingen;54533;50.068492;6.880212;Ionity
+DE;Fischbacher Str. 1;Idar-Oberstein;55743;49.739236;7.407634;BP
+DE;John-F.-Kennedy-Straße 3;Idar-Oberstein;55743;49.7107;7.35723;EnBW Mobility
+DE;Zwischen Wasser 13;Idar-Oberstein;55743;49.7297;7.3922;EnBW Mobility
+DE;Vollmersbachstr. 65;Idar-Oberstein;55743;49.72373;7.31765;EnBW Mobility
+DE;John-F.-Kennedy-Str. 5b;Idar-Oberstein;55743;49.709564;7.355765;Allego
+DE;Fliehburgstr. 4;Zell (Mosel);56856;50.0256;7.1584;EnBW Mobility
+DE;Bischheimer Str. 9;Kirchheimbolanden;67292;49.66858;8.02008;BP
+DE;Saarstraße 46;Bitburg;54634;49.9601;6.52316;EnBW Mobility
+DE;Saarstraße 58;Bitburg;54634;49.955921;6.525196;BP
+DE;Speyerer Straße 24;Schwegenheim;67365;49.275699;8.342685;Shell
+DE;Hafenstr. 2a;Germersheim;76726;49.228019;8.371406;Circle K
+DE;Maximilianstr. 1;Wörth am Rhein;76744;49.0405;8.29287;EnBW Mobility
+DE;Torfstraße 8;Landstuhl;66849;49.41318;7.552759;EnBW Mobility
+DE;Bruchwiesenstraße 20;Landstuhl;66849;49.418394;7.565524;EnBW Mobility
+DE;Bahnstr. 1a;Landstuhl;66849;49.416107;7.564947;E.ON Drive
+DE;In dem Wat L363;Ramstein-Miesenbach;66877;49.423761;7.559219;Shell
+DE;Meisenweg 5;Otterbach;67731;49.490485;7.723378;EnBW Mobility
+DE;Konrad-Adenauer-Straße 15;Ingelheim;55218;49.979056;8.054004;BP
+DE;Nahering 20;Ingelheim am Rhein;55218;49.9807;8.02659;EnBW Mobility
+DE;Autobahnraststätte Heidenfahrt Nord 0;Heidesheim;55262;50.001708;8.107959;EnBW Mobility
+DE;Im Schäfersborn 1;Ingelheim am Rhein;55262;50.00133;8.131618;Ionity
+DE;Bovoloner Allee 1;Stadecken-Elsheim;55271;49.9101;8.1296;EnBW Mobility
+DE;Lange Ruthe 5;Bodenheim;55294;49.9258;8.32551;EnBW Mobility
+DE;Hitchinstraße 44;Bingen;55411;49.926162;7.903118;BP
+DE;Nahetal 0;Bingen am Rhein;55411;49.925755;7.936734;Ionity
+DE;Gustav-Stresemann-Straße 4;Bingen am Rhein;55411;49.925648;7.935013;EnBW Mobility
+DE;Rheinstraße 53;Gau-Algesheim;55435;49.971659;8.02314;Shell
+DE;Binger Straße 1;Gensingen;55457;49.90095;7.925973;EnBW Mobility
+DE;Hellenstr. 54;Vallendar;56179;50.398834;7.613143;EnBW Mobility
+DE;In der Pützgewann 2;Mülheim-Kärlich;56218;50.39613;7.512085;EnBW Mobility
+DE;Am Bornpfad 17a;Rhens;56321;50.276822;7.623236;Ionity
+DE;Hauptstr. 221;Weißenthurm;56575;50.422465;7.445209;BP
+DE;Rasselsteinstr. 2;Andernach;56626;50.43314;7.42682;Shell
+DE;Breite Str. 31-41;Andernach;56626;50.435769;7.400029;EnBW Mobility
+DE;Rathausstr. 1-3;Plaidt;56637;50.39352;7.38491;BP
+DE;Am Wasserturm 19;Mayen;56727;50.3292;7.25064;EnBW Mobility
+DE;Koblenzer Strasse 152-154;Mayen;56727;50.32757;7.24182;Shell
+DE;Autobahn 0;Kehrig;56729;50.266921;7.224541;EnBW Mobility
+DE;Vor Geisenach 3;Polch;56751;50.30424;7.328246;EnBW Mobility
+DE;Im Roten Tal 1b;Polch;56751;50.3077;7.305;EnBW Mobility
+DE;Im Mannenberg 1;Bad Hönningen;53557;50.514927;7.31137;EnBW Mobility
+DE;Am Rennenberg 1;St. Katharinen;53562;50.60441;7.33127;EnBW Mobility
+DE;Berggärtenstr. 46;Neuwied;56564;50.4434;7.46784;Shell
+DE;Langendorfer Straße 192;Neuwied;56564;50.424564;7.46377;EnBW Mobility
+DE;Breslauer Str. 88;Neuwied;56566;50.440181;7.493076;Allego
+DE;Neuwieder Str. 54B;Neuwied;56566;50.42553;7.536757;EnBW Mobility
+DE;Westerwaldstr. 95;Rengsdorf;56579;50.510094;7.484045;EnBW Mobility
+DE;Steinstr. 2;Oberhonnefeld-Gierend;56587;50.562653;7.527566;Ionity
+DE;Westerwaldstr. 8;Oberhonnefeld-Gierend;56587;50.561184;7.527711;BP
+DE;Kirschbüchel 2;Straßenhaus;56587;50.542206;7.520072;EnBW Mobility
+DE;Neuwieder Straße 107;Waldbreitbach;56588;50.553635;7.420875;EnBW Mobility
+DE;Industriestr. 2;Rheinbrohl;56598;50.502852;7.321234;EnBW Mobility
+DE;Argenthaler Str. 3;Simmern;55469;49.982627;7.547163;EnBW Mobility
+DE;An der Kreisstr. 2;Lautzenhausen;55483;49.93069;7.277369;Shell
+DE;Bahnhofstraße 53;Rheinböllen;55494;49.996164;7.68382;BP
+DE;Casinostraße 60;Boppard;56154;50.2148;7.54228;EnBW Mobility
+DE;Hunsrückhöhenstr. 2C;Boppard;56154;50.213805;7.548093;Fastned
+DE;Trinkbornstr. 11;Dörth;56281;50.1594;7.5875;EnBW Mobility
+DE;Trinkbornstrasse 10;Emmelshausen;56281;50.15952;7.58926;Shell
+DE;Perlengasse 3;Kastellaun;56288;50.07247;7.441131;EnBW Mobility
+DE;Am Rasenplatz 9;Lahnstein;56112;50.323031;7.606889;EnBW Mobility
+DE;Brückenstr. 17;Lahnstein;56112;50.305801;7.603956;EnBW Mobility
+DE;Brühlstr. 11-17;Nastätten;56355;50.199557;7.855249;EnBW Mobility
+DE;Am Backsteinbrand 6;Diez;65582;50.371223;8.032122;EnBW Mobility
+DE;Jahnstraße 37;Hahnstätten;65623;50.299995;8.062674;EnBW Mobility
+DE;An der Fohlenweide 21;Mutterstadt;67112;49.42448;8.362475;EnBW Mobility
+DE;Südring 2;Bobenheim-Roxheim;67240;49.5827;8.353;EnBW Mobility
+DE;Am Schwarzweiher 9-11;Böhl-Iggelheim;67459;49.3739;8.30606;EnBW Mobility
+DE;Fachmarktzentrum, Gewerbegebiet O 5, 66987 Thaleischweiler 0;Thaleischweiler-Fröschen;66987;49.266592;7.593163;E.ON Drive
+DE;Auf den Ritten 0;Welschbillig;54298;49.855717;6.556734;EnBW Mobility
+DE;Wilde Acht 16;Konz;54329;49.695076;6.563355;EnBW Mobility
+DE;Am Leukbach 2;Saarburg;54439;49.60343;6.543178;EnBW Mobility
+DE;Bahnhofstr. 29a;Daun;54550;50.197734;6.835602;E.ON Drive
+DE;Kölner Str. 57;Hillesheim;54576;50.299866;6.672165;EnBW Mobility
+DE;Im Hahnborn 5;Stadtkyll;54589;50.351284;6.544698;EnBW Mobility
+DE;Westerwaldstrasse 12-14;Höhr-Grenzhausen;56203;50.442068;7.665504;EnBW Mobility
+DE;Rheinstr. 78;Ransbach-Baumbach;56235;50.4658;7.72598;EnBW Mobility
+DE;Autobahn 0;Montabaur;56410;50.447712;7.850348;EnBW Mobility
+DE;Alleestraße 18;Montabaur;56410;50.440217;7.830415;BP
+DE;Industriestr. 2;Heiligenroth;56412;50.451664;7.848661;Circle K
+DE;Autobahnraststätte Nentershausen Ost 0;Nentershausen;56412;50.423135;7.928153;EnBW Mobility
+DE;Samoborstr. 5;Wirges;56422;50.47264;7.788874;EnBW Mobility
+DE;Christian-Heibel-Straße 53;Wirges;56422;50.475796;7.789582;BP
+DE;Jahnstr. 1;Bad Marienberg (Westerwald);56470;50.655655;7.955418;E.ON Drive
+DE;An der Lehmkaute 2;Bad Marienberg (Westerwald);56470;50.65799;7.966548;EnBW Mobility
+DE;Koblenzer Str. 3;Hachenburg;57627;50.662;7.8189;EnBW Mobility
+DE;Koblenzer Str. 38;Hachenburg;57627;50.659718;7.810185;EnBW Mobility
+DE;Brauerstraße 8;Merzig;66663;49.442066;6.637411;EnBW Mobility
+DE;In der Dörrwiese 1-3;Perl;66706;49.474518;6.373224;EnBW Mobility
+DE;Fernstr. 200;Neunkirchen;66538;49.19545;7.11255;Shell
+DE;Saarbrücker Str. 175;Illingen-Uchtelfangen;66557;49.38323;7.0114;BP
+DE;Bliesstr. 50;Ottweiler;66564;49.408008;7.167342;Shell
+DE;Rathausstr. 114;Eppelborn;66571;49.40635;6.95429;Shell
+DE;Lindenstr. 14;Spiesen-Elversberg;66583;49.317434;7.122847;BP
+DE;Martin-Luther-Str. 21;Saarbrücken;66111;49.238016;7.005075;Circle K
+DE;Lebacherstr. 136;Saarbrücken;66113;49.24843;6.96611;Shell
+DE;Dr.-Tietz-Str. 2-4;Saarbrücken;66115;49.238195;6.959815;Allego
+DE;Wolfseck 4;Saarbrücken;66130;49.209816;7.026773;EnBW Mobility
+DE;Glashüttenstr. 4;Quierschied;66287;49.329484;7.057114;BP
+DE;Im Betzen 2;Völklingen;66333;49.24816;6.861953;EnBW Mobility
+DE;Karolingerstr. 7;Völklingen;66333;49.246861;6.86025;Shell
+DE;Rathausstr. 53;Völklingen;66333;49.2488;6.8503;EnBW Mobility
+DE;Bahnhofstraße 9;Großrosseln;66352;49.207306;6.842962;EnBW Mobility
+DE;Uferstraße 9;Dillingen/Saar;66763;49.34851;6.730579;EnBW Mobility
+DE;Gustav-Stresemann-Straße 7;Ensdorf;66806;49.29184;6.781296;EnBW Mobility
+DE;Heeresstraße 10;Lebach;66822;49.41021;6.894571;EnBW Mobility
+DE;Südstr. 64;St. Ingbert;66386;49.26917;7.13689;Shell
+DE;Neunmorgenstr. 8;Homburg;66424;49.2633;7.3354;EnBW Mobility
+DE;Richard-Wagner-Str. 40;Homburg;66424;49.323795;7.333623;Shell
+DE;Berliner Str. 122;Homburg;66424;49.33946;7.338103;EnBW Mobility
+DE;Am Wirthembösch 5;St. Wendel;66606;49.466052;7.162395;EnBW Mobility
+DE;Linxweilerstr. 25;St. Wendel;66606;49.461341;7.156536;Shell
+DE;Baumholderstraße 47-51;Freisen;66629;49.554613;7.256146;BP
+DE;Leipziger Straße 206;Chemnitz;9114;50.856937;12.874925;BP
+DE;Leipziger Str. 257;Chemnitz;9114;50.858174;12.869172;BP
+DE;Neefestr. 145;Chemnitz;9116;50.81644;12.88371;BP
+DE;Jagdschänkenstr. 17;Chemnitz;9117;50.812677;12.842068;Shell
+DE;Zschopauer Straße 234;Chemnitz;9126;50.814229;12.954846;BP
+DE;Carl-von-Ossietzky-Str. 153;Chemnitz;9127;50.8224;12.9599;EnBW Mobility
+DE;Planitzwiese 2-8;Chemnitz;9130;50.8406;12.9512;EnBW Mobility
+DE;Ringstraße 17;Chemnitz;9247;50.864217;12.867827;EnBW Mobility
+DE;Flughafenstr. 0;Dresden;1109;51.1211;13.7619;EnBW Mobility
+DE;Leipziger Str. 125;Dresden;1127;51.078445;13.714445;Shell
+DE;Radeburger Straße/Hellerhof 0;Dresden;1129;51.094532;13.736135;BP
+DE;Werftstraße 13;Dresden;1139;51.068993;13.689975;BP
+DE;Peschelstraße 33;Dresden;1139;51.0835;13.6962;EnBW Mobility
+DE;Gompitzer Höhe 5;Dresden;1156;51.0384;13.6303;EnBW Mobility
+DE;Hamburger Straße 88;Dresden;1157;51.06266;13.68004;BP
+DE;Bergstraße 121;Dresden;1217;51.01982;13.73029;BP
+DE;Tschirnhausstr. 2;Dresden;1239;50.99719;13.79751;EnBW Mobility
+DE;Str. des 17.Juni 9;Dresden;1257;51.006508;13.81926;BP
+DE;Tarostr. 2;Leipzig;4103;51.326037;12.387084;Allego
+DE;Marschnerstraße 50;Leipzig;4109;51.34064;12.35474;BP
+DE;Merseburger Str. 158;Leipzig;4179;51.34255;12.3073;Shell
+DE;An der Tabaksmühle 13;Leipzig;4277;51.313577;12.404612;BP
+DE;Rackwitzer Str. 26;Leipzig;4347;51.354423;12.394686;Circle K
+DE;An der Passage 1;Leipzig;4356;51.401115;12.396328;EnBW Mobility
+DE;Essener Str. 31;Leipzig;4357;51.376773;12.398894;BP
+DE;Kreckwitzer Straße 2;Bautzen;2625;51.190149;14.45183;BP
+DE;Dresdener Str. 49C;Bautzen;2625;51.179224;14.40871;BP
+DE;Kamenzer Bogen 1;Hoyerswerda;2977;51.4287;14.2387;EnBW Mobility
+DE;Neue Schichtstraße 16;Niederdorf;9366;50.72487;12.7787;BP
+DE;Chemnitzer Str. 1;Lugau;9385;50.74318;12.748;EnBW Mobility
+DE;Bahnhofsplatz 5;Annaberg-Buchholz;9456;50.5769;12.9987;EnBW Mobility
+DE;Christoph-Lüders-Straße 21;Görlitz;2826;51.155083;14.968374;EnBW Mobility
+DE;SIEDLERWEG 1;Kodersdorf;2923;51.225818;14.902274;BP
+DE;Sachsendamm 32;Weißwasser/O.L.;2943;51.498207;14.623208;EnBW Mobility
+DE;Hengstbergstraße 11;Grimma;3437;51.25595;12.72626;BP
+DE;Nordstr. 1;Markkleeberg;4416;51.284676;12.427202;EnBW Mobility
+DE;Koburger Str. 52;Markkleeberg;4416;51.286064;12.365863;BP
+DE;Leipziger Vorstadt 22;Pegau;4523;51.164832;12.264077;Shell
+DE;Gerichtswiesen 39;Grimma;4668;51.233067;12.70591;EnBW Mobility
+DE;Marienstraße 3;Wurzen;4808;51.37078;12.7471;EnBW Mobility
+DE;Radeberger Str. 18;Radeburg;1471;51.213876;13.730708;BP
+DE;Königsbrücker Straße 25;Schönfeld;1561;51.295423;13.730065;BP
+DE;Am Fiebig 0;Thiendorf;1561;51.2961;13.7356;EnBW Mobility
+DE;Dresdner Str. 93;Coswig;1640;51.12635;13.57194;Shell
+DE;Am Bahndamm 2;Klipphausen;1665;51.0622;13.5207;EnBW Mobility
+DE;Augustusberg 72;Nossen;1683;51.3727;13.29686;Shell
+DE;Mastener Str. 1;Döbeln;4720;51.122543;13.101225;Shell
+DE;Chemnitzer Landstr. 30A;Lichtenau;9244;50.893469;12.94599;BP
+DE;Sachsenstraße 9A;Lichtenau;9244;50.907996;12.976107;EnBW Mobility
+DE;Abraham-von-Schönberg-Str. 3;Freiberg;9599;50.921764;13.321191;EnBW Mobility
+DE;Leipziger Str. 43;Freiberg;9599;50.92884;13.32797;BP
+DE;Dresdnerstr 52;Freiberg;9599;50.914105;13.362584;EnBW Mobility
+DE;Leipziger Str. 5 B;Großschirma;9603;50.987297;13.274759;Shell
+DE;Leipziger Str. 129;Taucha;4425;51.372131;12.474987;BP
+DE;Leipziger Straße 131;Taucha;4425;51.22147;12.28267;EnBW Mobility
+DE;Am Flughafenbahnhof 0;Flughafen Leipzig/Halle;4435;51.42266;12.22494;EnBW Mobility
+DE;An der Autobahn 1;Schkeuditz;4435;51.401625;12.181591;Allego
+DE;Bierweg 6;Schkeuditz;4435;51.399168;12.191227;BP
+DE;Leipziger Str. 33;Delitzsch;4509;51.51218;12.33745;Shell
+DE;Dresdner Str. 164;Freital;1705;51.001954;13.651572;BP
+DE;Morgenbergstraße 0;Plauen;8525;50.51371;12.127878;EnBW Mobility
+DE;Taltitzer Straße 80;Weischlitz;8538;50.439274;12.08928;EnBW Mobility
+DE;Äußere Schneeberger Str. 100;Zwickau;8056;50.706988;12.497789;Allego
+DE;Äußere Schneeberger Str. 100;Zwickau;8056;50.705105;12.497151;EnBW Mobility
+DE;Leipziger Straße 208;Zwickau;8058;50.74267;12.48865;BP
+DE;Marienthaler Str. 2;Zwickau;8060;50.7207;12.472604;BP
+DE;Hohe Straße 16;Meerane;8393;50.841568;12.444859;EnBW Mobility
+DE;Hohe Straße 21;Meerane;8393;50.840764;12.445016;Ionity
+DE;Stiftstr. 6-8;Werdau;8412;50.71095;12.41507;EnBW Mobility
+DE;Platanenstr. 2;St. Egidien;9356;50.7723;12.6231;Shell
+DE;Am Eichengarten 2;Dessau-Roßlau;6842;51.8197;12.3027;EnBW Mobility
+DE;Frau-v.-Selmnitz-Str. 4;Halle (Saale);6110;51.457005;11.979915;Shell
+DE;Leipziger Chaussee 147;Halle (Saale);6112;51.45434;12.01652;EnBW Mobility
+DE;Magdeburger Chaussee 2;Halle (Saale);6118;51.521878;11.953743;BP
+DE;Eislebener Chaussee 200;Halle;6126;51.471557;11.904981;BP
+DE;Dieselstr. 47;Halle (Saale);6130;51.45578;11.99077;EnBW Mobility
+DE;Merseburger Str. 345;Halle (Saale);6132;51.441509;11.9845;EnBW Mobility
+DE;Schönebecker Str. 74;Magdeburg;39104;52.098832;11.647872;BP
+DE;Albert-Vater-Str. 30;Magdeburg;39108;52.141152;11.623422;Circle K
+DE;Jerichower Straße 24;Magdeburg;39114;52.132016;11.665995;BP
+DE;Werner-von-Siemens-Ring 15;Magdeburg;39116;52.080503;11.582874;Shell
+DE;Salbker Chaussee 67;Magdeburg;39118;52.08243;11.60275;BP
+DE;Brenneckestraße 42-46;Magdeburg;39118;52.103366;11.601945;EnBW Mobility
+DE;Siedlerweg 9;Magdeburg;39124;52.15278;11.62919;EnBW Mobility
+DE;Grabower Str. 2;Magdeburg;39126;52.204477;11.671954;BP
+DE;Ziolkowskistraße 14;Magdeburg;39126;52.175453;11.629103;BP
+DE;Anhaltstraße 70;Bitterfeld-Wolfen;6749;51.63704;12.31149;EnBW Mobility
+DE;Am Sonnenfeld 2;Bitterfeld-Wolfen;6766;51.6363;12.1991;EnBW Mobility
+DE;Sonnenfeld 2;Bitterfeld-Wolfen;6766;51.636481;12.20036;Ionity
+DE;Friedensstr. 75;Bitterfeld-Wolfen;6766;51.694875;12.261738;Allego
+DE;An der B 100 32;Brehna;6796;51.55357;12.19651;BP
+DE;Amselweg 0;Hohenwarsleben;39326;52.1754;11.4919;EnBW Mobility
+DE;Zum Raukler 0;Hohenwarsleben;39326;52.17461;11.49423;Shell
+DE;Zum Raukler 1;Hohenwarsleben;39326;52.174085;11.49526;Allego
+DE;Anderslebener Str. 42;Oschersleben (Bode);39387;52.028951;11.248241;EnBW Mobility
+DE;Nikolaus-Otto-Str. 1;Weißenfels;6667;51.18772;11.99051;BP
+DE;Hallesche Straße 41;Lützen;6686;51.17718;12.00878;BP
+DE;Zeitzer Straße 39;Zeitz;6711;51.081589;12.108296;EnBW Mobility
+DE;Hainichener Dorfstraße 1;Zeitz;6712;51.03736;12.16439;EnBW Mobility
+DE;Halberstädter Str. 87;Quedlinburg;6484;51.808773;11.129031;Circle K
+DE;Am Anger 1;Wernigerode;38855;51.837856;10.795217;Circle K
+DE;Halberstädter Str. 10;Wernigerode;38855;51.847499;10.811494;Allego
+DE;Ilsenburger Str. 70;Wernigerode;38855;51.837965;10.769288;Shell
+DE;Lerchenbreite 1-5a;Blankenburg (Harz);38889;51.806716;10.942843;EnBW Mobility
+DE;Magdeburger Chaussee 92;Burg;39288;52.2594;11.841944;Shell
+DE;Am Helfter Anger 5;Lutherstadt-Eisleben;6295;51.510642;11.577219;BP
+DE;Am Mittelfeld 5;Sangerhausen;6526;51.450794;11.305114;Allego
+DE;An der Lauchstädter Str. 1;Teutschenthal;6179;51.463784;11.910354;Shell
+DE;Geltestraße 1;Kabelsketal;6184;51.476333;12.086264;BP
+DE;Am Autohof 1;Landsberg;6188;51.545259;12.013998;Ionity
+DE;Rudolf-Walther-Str. 2;Landsberg;6188;51.5123;12.0578;EnBW Mobility
+DE;Amtshäuser Strasse 31;Merseburg;6217;51.358831;12.0176;Shell
+DE;Roßmarkt 1 und 3;Merseburg;6217;51.353811;12.001507;EnBW Mobility
+DE;Nordpark 3;Leuna;6237;51.34761;12.17508;BP
+DE;Merseburger Landstraße 59;Goethestadt Bad Lauchstädt;6246;51.385626;11.879458;EnBW Mobility
+DE;Merseburger Str. 67A;Querfurt;6268;51.381736;11.608228;Shell
+DE;Hallesche Landstr. 107;Bernburg (Saale);6406;51.778699;11.745324;BP
+DE;Nordstr. 1 1;Könnern;6420;51.689915;11.767221;BP
+DE;Am Heidfuchsberg 1;Staßfurt;39240;51.89635;11.69181;BP
+DE;Hecklinger Straße 1;Staßfurt;39418;51.8506;11.56864;EnBW Mobility
+DE;Arneburger Straße 32;Stendal;39576;52.617206;11.868205;BP
+DE;Heerener Str. 79;Stendal;39576;52.582902;11.87481;Allego
+DE;Rosslauer Str. 42;Coswig;6869;51.884795;12.433157;Shell
+DE;Teucheler Weg 2;Lutherstadt Wittenberg;6886;51.881502;12.651867;Allego
+DE;Lange Stücken 2;Escheburg;21039;53.4718;10.3105;EnBW Mobility
+DE;Hamburger Str. 102;Schwarzenbek;21493;53.499647;10.457503;EnBW Mobility
+DE;Norderstr. 16;Geesthacht;21502;53.435801;10.372715;Allego
+DE;Geesthachter Str. 24-28;Geesthacht;21502;53.43988;10.36584;BP
+DE;Grambeker Weg 91-93;Mölln;23879;53.6154;10.6784;EnBW Mobility
+DE;Robert-Koch-Str. 15;Husum;25813;54.494096;9.083418;EnBW Mobility
+DE;Robert-Koch-Straße 28;Husum;25813;54.49327;9.085143;Shell
+DE;Bredstedter Straße 41;Husum;25813;54.4893;9.045069;EnBW Mobility
+DE;Flensburger Chaussee 44;Husum;25813;54.487395;9.077089;BP
+DE;Hauptstr. 64;Süderlügum;25923;54.883826;8.909015;E.ON Drive
+DE;Dänischburger Landstr. 13;Sereetz;23611;53.917799;10.736746;Shell
+DE;Sierksdorfer Str. 8;Neustadt in Holstein;23730;54.097284;10.791536;Allego
+DE;Schashagener Str. 4;Schashagen;23730;54.132744;10.906805;E.ON Drive
+DE;Am Jachthafen 0;Heiligenhafen;23774;54.3742;10.9829;EnBW Mobility
+DE;Höhenweg 4;Heiligenhafen;23774;54.363444;10.965839;EnBW Mobility
+DE;Werner-von-Siemens-Str. 3;Elmshorn;25337;53.745524;9.705794;BP
+DE;Rellinger Str. 47;Pinneberg;25421;53.648139;9.821057;Shell
+DE;Lise-Meitner-Allee 3;Tornesch;25436;53.718555;9.759037;EnBW Mobility
+DE;Lise-Meitner-Allee 3;Tornesch;25436;53.71812;9.759808;BP
+DE;Auf dem Halenberg 6;Quickborn;25451;53.742827;9.943171;Ionity
+DE;Friedrichsgaber Straße 19;Quickborn;25451;53.750106;9.934549;Shell
+DE;Rönner Weg 2;Schwentinental;24223;54.282674;10.238397;EnBW Mobility
+DE;Brodersdorfer Weg 29;Laboe;24235;54.40059;10.23011;Shell
+DE;Schönberger Straße 3;Lütjenburg;24321;54.288622;10.582973;EnBW Mobility
+DE;Posthofstr. 4;Lütjenburg;24321;54.293267;10.586613;E.ON Drive
+DE;Hamburger Landstr. 103;Molfsee;24113;54.27259;10.07492;BP
+DE;Grotwisch 2;Dätgen;24589;54.180057;9.94417;BP
+DE;Ziegeleiweg 2;Kappeln;24376;54.665953;9.932525;EnBW Mobility
+DE;Georg-Pfingsten-Weg 3;Schleswig;24837;54.503583;9.543694;EnBW Mobility
+DE;Wittgenstein 2;Busdorf;24866;54.476673;9.544472;Allego
+DE;Angelboweg 20;Sieverstedt;24885;54.636553;9.440018;Fastned
+DE;Industrieweg 27;Harrislee;24955;54.794121;9.379708;E.ON Drive
+DE;Lecker Chaussee 0;Handewitt;24983;54.777991;9.325299;Shell
+DE;Ahnebylund 0;Handewitt;24983;54.803376;9.328767;E.ON Drive
+DE;Ulzburger Straße 501-505;Norderstedt;22844;53.712666;9.999782;EnBW Mobility
+DE;Ziegelstraße 100;Bad Segeberg;23795;53.947052;10.304183;Shell
+DE;An der A 21 21;Schackendorf;23795;53.959639;10.260777;BP
+DE;Alte Hofstelle 1;Henstedt-Ulzburg;24558;53.783351;9.975531;EnBW Mobility
+DE;Rudolf-Diesel-Straße 2;Henstedt-Ulzburg;24558;53.80383;9.938614;BP
+DE;Gutenbergstraße 9;Henstedt-Ulzburg;24558;53.803814;9.978713;EnBW Mobility
+DE;Kieler Straße 40;Kaltenkirchen;24568;53.840795;9.949064;Shell
+DE;Kieler Str. 57;Kaltenkirchen;24568;53.841181;9.947183;EnBW Mobility
+DE;Kieler Straße 51-53;Kaltenkirchen;24568;53.840726;9.947619;BP
+DE;Brokenlande Ost 0;Großenaspe;24623;54.014218;9.933268;Ionity
+DE;Elmshorner Straße 36;Itzehoe;25524;53.905965;9.507898;BP
+DE;Lindenstr. 253;Itzehoe;25524;53.933068;9.482825;Shell
+DE;Alte Landstr. 0;Kaaks;25582;54.00632;9.476769;E.ON Drive
+DE;Rahlstedter Straße 1;Barsbüttel;22885;53.5791;10.1959;EnBW Mobility
+DE;Rahlstedter Str. 2;Barsbüttel;22885;53.576686;10.194656;EnBW Mobility
+DE;Sieker Landstraße 235;Großhansdorf;22927;53.644259;10.278794;BP
+DE;Buddikate West 0;Todendorf;22965;53.692558;10.320428;Ionity
+DE;Möllner Landstraße 13;Witzhave;22969;53.56668;10.33174;Shell
+DE;An der Autobahn 7;Reinfeld (Holstein);23858;53.82365;10.50203;EnBW Mobility
+DE;Am Katharinenhof 30;Flensburg;24939;54.803096;9.411574;EnBW Mobility
+DE;Schleswiger Str. 130;Flensburg;24941;54.761308;9.433856;Shell
+DE;Schleswiger Straße 107-109;Flensburg;24941;54.764336;9.436193;EnBW Mobility
+DE;Kappelner Straße 71;Flensburg;24943;54.782958;9.44949;EnBW Mobility
+DE;Stockholmstr. 2;Kiel;24109;54.32618;10.057905;BP
+DE;Hamburger Chaussee 161;Kiel;24113;54.300867;10.108326;Shell
+DE;Rendsburger Landstr. 205;Kiel;24113;54.300226;10.09243;BP
+DE;Konrad-Adenauer Damm 2;Kiel;24143;54.300857;10.14406;Shell
+DE;Schwedendamm 21;Kiel;24143;54.307419;10.136759;BP
+DE;Segeberger Landstraße 50;Kiel;24145;54.291714;10.158858;EnBW Mobility
+DE;Bei der Lohmühle 11A;Lübeck;23554;53.879036;10.66951;Allego
+DE;Lohgerberstraße 3;Lübeck;23556;53.8615;10.62874;EnBW Mobility
+DE;Padelügger Weg 41;Lübeck;23556;53.85627;10.63595;Shell
+DE;Ziegelstr. 7-13;Lübeck;23556;53.869715;10.666744;Allego
+DE;Polarisweg 1;Lübeck;23562;53.824193;10.720698;BP
+DE;Kantstr. 15-17;Lübeck;23566;53.866713;10.72135;Allego
+DE;Dänischburger Landstraße 81;Lübeck;23569;53.913308;10.731527;EnBW Mobility
+DE;Rendsburger Str. 16;Neumünster;24534;54.079126;9.979981;Allego
+DE;Wasbeker Str. 40;Neumünster;24534;54.0719;9.97663;EnBW Mobility
+DE;Rendsburger Str. 38-44;Neumünster;24534;54.0815;9.9811;EnBW Mobility
+DE;Ilsahl 56;Neumünster;24536;54.08562;9.99311;Shell
+DE;Aalbek West 0;Neumünster;24537;54.092897;9.93064;Ionity
+DE;Dubliner Str. 14;Erfurt;99091;51.012291;10.988088;Ionity
+DE;Erfurter Str. 72;Erfurt;99095;51.0354;11.0035;EnBW Mobility
+DE;Weimarische Str. 117;Erfurt;99098;50.977129;11.106065;EnBW Mobility
+DE;Am Urbicher Kreuz 34;Erfurt;99099;50.94957;11.093359;Circle K
+DE;Ronneburger Str. 59;Gera;7546;50.881323;12.119942;Shell
+DE;Elsterdamm 5;Gera;7548;50.86848;12.07813;EnBW Mobility
+DE;Siemensstr. 58;Gera;7548;50.9121;12.06497;BP
+DE;Thüringer Straße 26;Gera;7552;50.90257;12.11399;EnBW Mobility
+DE;An der Beerweinschänke 2;Gera;7554;50.88603;12.138359;EnBW Mobility
+DE;Stadtrodaer Straße 103;Jena;7747;50.878;11.6248;EnBW Mobility
+DE;Weimarische Str. 3;Jena;7751;50.9583;11.5098;EnBW Mobility
+DE;Schützenstr. 1a;Suhl;98527;50.58874;10.719431;Circle K
+DE;Berkaer Straße 71;Weimar;99425;50.960526;11.316824;BP
+DE;Rießnerstr. 25;Weimar;99427;50.993348;11.325566;Allego
+DE;Ernst-Busse-Straße 33;Weimar;99427;51.008045;11.334023;EnBW Mobility
+DE;An der B 247 1;Schwabhausen;99869;50.89721;10.72605;Shell
+DE;Am Rüdersdorfer  Wege 1;Kraftsdorf;7586;50.89591;11.979662;Shell
+DE;Suhler Str. 56;Schleusingen;98553;50.519677;10.75428;Shell
+DE;Lindenplatz 1;Arnstadt;99310;50.860557;10.960269;BP
+DE;Thöreyer Straße 5;Amt Wachsenburg;99334;50.88759;10.93518;EnBW Mobility
+DE;Reichsstraße 16;Nordhausen;99734;51.49654;10.78727;EnBW Mobility
+DE;Am Helmeberg 3;Werther;99735;51.486986;10.74461;Circle K
+DE;Jenaer Str. 52;Eisenberg;7607;50.97159;11.87558;Shell
+DE;Rodaer Str. 72;Hermsdorf;7629;50.88614;11.84998;EnBW Mobility
+DE;Eisenberger Straße 87;Hermsdorf;7629;50.903477;11.855354;EnBW Mobility
+DE;Weidenäckerstr. 2;Pößneck;7381;50.702612;11.622298;E.ON Drive
+DE;Gottfried-Piegler-Str. 2;Schleiz;7907;50.546848;11.803665;Ionity
+DE;Gewerbegebiet B88;Königsee;7426;50.667095;11.11918;Shell
+DE;An der Quelle 5;Zella-Mehlis;98544;50.644224;10.685195;Ionity
+DE;Zellaer Höhe 6;Zella-Mehlis;98544;50.64214;10.68073;EnBW Mobility
+DE;Industriestraße 14;Zella-Mehlis;98544;50.642506;10.693424;Allego
+DE;Vor dem Dorfe 1;Elxleben;99189;51.045211;10.940436;Allego
+DE;Raststätte Leubinger Fürstenhügel 0;Sömmerda;99610;51.188317;11.162712;EnBW Mobility
+DE;Gebr.-Franke-Straße 1;Mühlhausen;99974;51.19888;10.4804;BP
+DE;Rudolf-Breitscheid-Straße 24;Mühlhausen;99974;51.205468;10.468803;EnBW Mobility
+DE;Ammersche Landstr. 22;Mühlhausen /Thüringen;99974;51.221095;10.453681;Allego
+DE;Frankfurter Str. 4;Vacha;36404;50.8226;10.01557;BP
+DE;An der Karlskuppe 1;Eisenach;99817;50.994068;10.292624;BP
+DE;Aralallee 1;Mellingen;99441;50.93467;11.389635;BP
+DE;Hainholzstr. 3;Mellingen;99441;50.937513;11.389953;EnBW Mobility
+DE;Robert-Koch-Straße 10;Apolda;99510;51.02894;11.51713;EnBW Mobility
+DE;Buttstädter Str. 50;Apolda;99510;51.03955;11.5117;BP
 FR;30 Avenue des PyrÃ©nÃ©es;Le Passage;47520;44.170887;0.60878;200__TE47
 FR;85 Route de la Gare;Saint-Jouvent;87510;45.959328;1.171203;203__SEHV
 FR;82, rue Saint Stenay;Drancy;93700;48.918716;2.419791;Allego
@@ -8743,3 +10929,374 @@ NL;Floresstraat 60;Zwolle;8022AD;52.522669;6.116432;Vattenfall NL
 NL;2A Blaloweg;Zwolle;8041 AH;52.517395;6.078726;Shell
 NL;A28;Zwolle;8035 QQ;52.545909;6.167771;Shell
 NL;Stadionplein 21;Zwolle;8025CP;52.515848;6.120255;E-Flux (unknown)
+NL;Rijksweg 15 4;Ridderkerk;2989 AT;4.62782;51.855598;Fastned
+NL;Rijksweg 20;Bad Nieuweschans;9693 CK;7.2169;53.178387;Fastned
+NL;Hoofdweg 11;Capelle aan den IJssel;2908 LB;4.570818;51.954597;Shell
+NL;Backer en Ruebweg 2;Breda;4825 AA;4.769469;51.602322;Shell
+NL;Loosdrechtseweg 200;Hilversum;1215 KD;5.148491;52.212963;BP
+NL;Zandvoortselaan 13;Den Haag;2554 AM;4.223912;52.069267;Shell
+NL;Agriport 57;Middenmeer;1775 TB;5.040346;52.756458;Ionity
+NL;Spoorweg 3;Hulst;4561 XZ;4.042471;51.276833;E.ON Drive
+NL;A28;Hulshorst;8077 PZ;5.767897;52.360863;Allego
+NL;Hespelaar, A59;Den Hout;4911 BV;4.821412;51.673344;Fastned
+NL;Noordzuidroute 2;Uithoorn;1424 RT;4.775625;52.237953;BP
+NL;Doetinchemseweg 53;Zelhem;7021 BR;6.344876;52.001133;BP
+NL;32 Molenpolder;Utrecht;3453 NZ;5.012142;52.084278;Circle K
+NL;Overschiestraat 172;Amsterdam;1062 XK;4.83883;52.346119;Circle K
+NL;Marathonweg 18;Vlaardingen;3132 LA;4.330188;51.916454;BP
+NL;Westpark 1;Boskoop;2771 RV;4.632214;52.075871;Shell
+NL;Pasteurlaan 7;Oosterhout;4901 DJ;4.869559;51.6497;Shell
+NL;2e Loswal 4;Hilversum;1216 BC;5.146475;52.223;Shell
+NL;Rondweg 2;Abbenbroek;3216 LM;4.246834;51.849041;BP
+NL;Voorschoterweg 20;Voorschoten;2251 LS;4.466766;52.135086;BP
+NL;Laan der Continenten 15;Purmerend;1448 TA;4.93679;52.503696;Shell
+NL;800 Bennebroekerweg;Hoofddorp;2134 LZ;4.632557;52.30093;Circle K
+NL;Brouwerstraat 1;Sliedrecht;3364 BE;4.749821;51.831585;BP
+NL;11 Pieterman;Volendam;1131 PW;5.064607;52.491455;Circle K
+NL;Industrieweg 50;Gemert;5422 VV;5.710341;51.567142;Shell
+NL;Dalsteindreef 328;Amsterdam;1102 WZ;4.946813;52.326378;Allego
+NL;Escudostraat 3;Barendrecht;2991 XV;4.54833;51.871677;BP
+NL;Maaswijkweg 23;Spijkenisse;3207 JZ;4.35212;51.841427;E.ON Drive
+NL;A1, Bolder;Holten;7451 NX;6.43035;52.252251;Fastned
+NL;Bonnetstraat 43;Ede;6718 XN;5.612065;52.033562;E.ON Drive
+NL;Aanwas 43;Roosendaal;4704 SC;4.456161;51.559273;E.ON Drive
+NL;De Bleekvelden 30;Geldrop;5666 RZ;5.56505;51.424881;Shell
+NL;Hendriksbos A28;Hulshorst;8077 PZ;5.767833;52.363094;Fastned
+NL;Schuttersveld 5;Enschede;7514 AC;6.880672;52.224281;Shell
+NL;Rijksweg A1 5;Holten;7451 NX;6.430489;52.252728;BP
+NL;Antwerpseweg 50;Heerlen;6411 RR;5.945401;50.897217;Shell
+NL;Ruimteweg 8;Utrecht;3542 DW;5.039852;52.123543;Shell
+NL;BRIELSEWEG 115;Oostvoorne;3233 LC;4.114913;51.914371;Shell
+NL;4 Ambachtstraat;Edam;1135 GG;5.04318;52.51207;Circle K
+NL;Voltastraat 1;Numansdorp;3281 ND;4.451224;51.747967;Shell
+NL;45 Leidsestraatweg;Den Haag;2594 BA;4.346523;52.098793;Circle K
+NL;40 Dr. Molewaterplein;Rotterdam;3015 GD;4.467992;51.911469;Circle K
+NL;Rhijnspoor Near 277;Capelle aan den IJssel;2901 LC;4.566049;51.9249;Ionity
+NL;20 Kaap de Goede Hooplaan;Utrecht;3526 AR;5.101109;52.062107;Circle K
+NL;Berkelse Poort 1;Berkel en Rodenrijs;2651 JX;4.47436;51.989681;Shell
+NL;Drebbelstraat 42;Bergen op Zoom;4622 RC;4.306955;51.498936;Shell
+NL;Heideweg 26;Stroe;3776 PP;5.675147;52.185829;Allego
+NL;Molenhoekpassage 1;Rosmalen;5242 CZ;5.36612;51.710304;Allego
+NL;Buizerdlaan 147;Hoogeveen;7905 GD;6.50604;52.720158;BP
+NL;Westeresch 11;Roden;9301 ZW;6.429874;53.147995;Shell
+NL;Boulevard 70;Zeist;3707 BN;5.260631;52.103897;Shell
+NL;25 Boogstraat;Almere;1353 BH;5.215403;52.335121;Circle K
+NL;De Noord 70;Dronten;8251 GL;5.723298;52.535671;BP
+NL;38 Fien de la Marpad;Almere;1311 LE;5.179966;52.371269;Circle K
+NL;Lloydsweg 11;Veendam;9641 KJ;6.889149;53.110298;Shell
+NL;Hogeweg 65;Zaltbommel;5302 TZ;5.25522;51.796577;Allego
+NL;Meierijstraat 3;Rotterdam;3083 BA;4.491342;51.887173;Shell
+NL;Rijksweg A4 OZ 1;Den Hoorn;2635 BW;4.311337;52.009289;Shell
+NL;58 Couwenburg;Rotterdam;3032 AG;4.479233;51.925495;Circle K
+NL;Ottostraat 19;Venlo;5922 VZ;6.14777;51.375252;Shell
+NL;Hoge Kwel A7;Wieringerwerf;1771 MN;5.021508;52.857185;Fastned
+NL;Europaweg 25;Arnhem;6816 SN;5.929303;52.016357;Allego
+NL;Europark 2;Winterswijk;7102 AM;6.70548;51.972878;Shell
+NL;Hopperzuigerstraat 2;Almere;1333 HB;5.262376;52.400288;Shell
+NL;Transformatorweg 28;Amsterdam;1014 AP;4.853714;52.392563;Circle K
+NL;Rijksweg A29 WZ;Numansdorp;3281 LT;4.410367;51.73645;Shell
+NL;De Ruijterkade 46;Amsterdam;1012 AB;4.89748;52.380669;Circle K
+NL;Buttervliet A29;Numansdorp;3281 LZ;4.410114;51.737247;Fastned
+NL;Hobbemakade 121;Amsterdam;1071 XW;4.885828;52.349712;Circle K
+NL;Olof Palmestraat 2;Delft;2616 LM;4.380283;52.011574;Ionity
+NL;Hartmansstraat 35;Rotterdam;3012 VA;4.477952;51.916412;BP
+NL;Deltaweg 82;Vlaardingen;3133 EE;4.332668;51.900383;Shell
+NL;Peulwijk-West;Den Hoorn;2635 GA;4.31101;52.01255;Fastned
+NL;1 Schieveensedijk;Rotterdam;3043 NB;4.420342;51.952038;Circle K
+NL;Vissersdijk Beneden 60;Dordrecht;3319 GW;4.709843;51.800499;Shell
+NL;Rijksweg N33;Nijlande;9452 VC;6.6166;52.970058;Fastned
+NL;Zwolscheweg 1;Elburg;8081 CG;5.837283;52.44733;E.ON Drive
+NL;IJsseldijk 361;Krimpen aan den IJssel;2922 BA;4.586557;51.92025;Shell
+NL;Udenseweg 3;Veghel;5464 VA;5.5638;51.619263;BP
+NL;100 Euterpedreef;Utrecht;3562 AA;5.12729;52.116447;Circle K
+NL;Purmerendstraat 91;Den Haag;2547 JD;4.267619;52.06144;Shell
+NL;A27;Groenekan;3737 MM;5.150966;52.129379;BP
+NL;Textielstraat 24;Haaksbergen;7483 PD;6.748213;52.172729;Shell
+NL;Laan der Verenigde Naties 113;Dordrecht;3316 AK;4.646174;51.804115;BP
+NL;Geesterweg 1;Castricum;1921 NV;4.722702;52.547691;Allego
+NL;Patiel A2;Eijsden;6245 LZ;5.729714;50.776886;Fastned
+NL;Veldhuizerweg 2;Woerden;3481 ZZ;5.003407;52.08189;Shell
+NL;Peuldreef 3;Den Hoorn;2635 BX;4.31637;52.013454;Allego
+NL;Zeddamseweg 46;Etten;7075 DC;6.347964;51.916283;Shell
+NL;A1 E231 NZ;Muiden;1398 PW;5.083473;52.321487;Shell
+NL;A7 OZ;Wieringerwerf;1771 MN;5.021177;52.856533;Shell
+NL;Verzorgingsplaats Zeijerveen 2;Assen;9406 ZZ;6.54372;53.016022;Fastned
+NL;Burgemeester Omtaweg 4;Zuidbroek;9636 EM;6.853592;53.169094;Allego
+NL;voorstraat 4;Egmond aan Zee;1931 AL;4.633967;52.618946;Shell
+NL;Leidse Schouw 10;Alphen aan den Rijn;2408 AE;4.626891;52.125256;BP
+NL;Ketelweg 91;Papendrecht;3356 LD;4.733264;51.827831;BP
+NL;Peulwijk-Oost A4;Den Hoorn;2635 BW;4.312189;52.009186;Fastned
+NL;Vlaardingweg 64;Rotterdam;3044 CK;4.414851;51.931351;BP
+NL;Amsterdamse Veerkade 30;Den Haag;2512 DJ;4.31574;52.075474;Shell
+NL;De Kronkels;Bunschoten-Spakenburg;3752 PN;5.365265;52.233585;Shell
+NL;Venlose Heide A67;Venlo;5916 NK;6.214778;51.385204;Fastned
+NL;7A Haastrechtstraat;Rotterdam;3079 DC;4.536552;51.880917;Circle K
+NL;Bergweg Zuid 70;Bergschenhoek;2661 CV;4.497482;51.979622;BP
+NL;Lucebertstraat 48;Spijkenisse;3202 SW;4.306206;51.854286;Shell
+NL;141 Seinedreef;Utrecht;3562 KT;5.111818;52.112595;Circle K
+NL;35 Educalaan;Dronten;8251 GC;5.705309;52.524746;Circle K
+NL;2 De Heldinnenlaan;Utrecht;3543 MB;5.030447;52.1171;Circle K
+NL;Peelerveld;Assen;9407 ZZ;6.55575;53.022179;Fastned
+NL;Deventerweg 121;Deventer;7418 DA;6.176518;52.236443;Allego
+NL;Tjalklaan 12;Rotterdam;3044 AZ;4.421209;51.922253;BP
+NL;Albert Schweitzerdreef 12;Utrecht;3562 MA;5.121748;52.120712;BP
+NL;Jachtwerfstraat 3;Wolvega;8471 XW;5.986212;52.882252;Shell
+NL;12 RDM-plein;Rotterdam;3089 JT;4.418145;51.898369;Circle K
+NL;Boerderijenboulevard 101;Amersfoort;3829 MD;5.434277;52.182262;Shell
+NL;Provincialeweg 11;Dordrecht;3319 LH;4.700083;51.801693;BP
+NL;De Slenk A50;Arnhem;6816 VX;5.812322;52.00745;Fastned
+NL;29A Ebbehout;Zaandam;1507 EA;4.812122;52.43869;Circle K
+NL;Baanderherenweg 7;Boxtel;5282 RC;5.316246;51.594887;BP
+NL;Europaweg 2;Bodegraven;2411 NE;4.742116;52.070732;BP
+NL;IJdoornlaan 11;Landsmeer;1121 DS;4.911945;52.419983;BP
+NL;Oeienbosch;Veldhoven;5504 RS;5.380471;51.395885;Fastned
+NL;De Stede;Den Haag;2543 BB;4.260362;52.043015;Shell
+NL;Grasweg 31;Amsterdam;1031 HW;4.900267;52.389053;Shell
+NL;Ketelmeerstraat 220;Lelystad;8226 JX;5.49193;52.488438;BP
+NL;4501 AW Oostburg, Nederland;Oostburg;4501 AG;3.48465;51.325817;Shell
+NL;De Poppe;de Lutte;7587 GB;7.04671;52.31493;Fastned
+NL;Molengang;Anna Paulowna;1761 BW;4.830776;52.861992;Shell
+NL;A59;Papendijk;5386 JX;5.493311;51.734581;BP
+NL;Ringbaan-Zuid 370;Tilburg;5021 MK;5.086382;51.542843;Shell
+NL;Monierweg 2A;Coevorden;7741 KS;6.726461;52.657898;Shell
+NL;240 Smaragdplein;Utrecht;3523 EJ;5.123527;52.072407;Circle K
+NL;Vliete A58;Krabbendijke;4413 RX;4.095623;51.423386;Fastned
+NL;Moezel 6;Den Haag;2491 CV;4.387292;52.06472;Shell
+NL;Rijksweg-Noord 28;Zegge;4735 SM;4.506302;51.545296;E.ON Drive
+NL;Coosenhoek;Vierpolders;3237 MC;4.181741;51.871117;BP
+NL;Beverburcht 2;Hoogezand;9603 TK;6.765156;53.150436;Shell
+NL;Nijmeegseweg 90;Venlo;5916 PJ;6.174254;51.395401;Allego
+NL;Laan van Avant-Garde 1;Nieuwerkerk aan den IJssel;2913 LA;4.593716;51.965984;Allego
+NL;Lavendelplantsoen 60;Almere;1313 GA;5.198143;52.382034;Shell
+NL;Frank Sinatraplein;Beverwijk;1945 WM;4.663981;52.496315;Shell
+NL;Laan van Hoornwijck 70;Rijswijk;2289 DG;4.347063;52.048634;BP
+NL;61 Stadstuinen;Amstelveen;1181 VT;4.865444;52.302731;Circle K
+NL;New Yorkweg 211;Almere;1334 KD;5.27353;52.395546;Shell
+NL;De Hak 15;Dongen;5107 RG;4.930959;51.61488;Shell
+NL;Spoordijk 70;Workum;8711 JG;5.452554;52.973736;Shell
+NL;Kempenbaan 35;Tilburg;5022 KC;5.110429;51.548836;BP
+NL;Raaigras 99;Houten;3994 MB;5.181727;52.014481;Shell
+NL;Baan van Fectio 1;Bunnik;3981 HZ;5.206006;52.061024;Allego
+NL;A27;Nieuwegein;3433 NW;5.121408;52.0158;Shell
+NL;A73 49;Roermond;6042 WZ;6.030958;51.190399;BP
+NL;Kruisboog;Houten;3994 AE;5.181075;52.029655;Shell
+NL;Rijksstraatweg 124;Dordrecht;3316 LV;4.639476;51.751064;E.ON Drive
+NL;Trekbeemd 1;Oosterhout;4907 DZ;4.85735;51.662647;Shell
+NL;Varsseveldseweg 113;Doetinchem;7002 MB;6.30926;51.967419;Shell
+NL;Tuindersweg 36;Barendrecht;2991 LR;4.562275;51.855137;E.ON Drive
+NL;Gestelseweg 1;s-Hertogenbosch;5216 CJ;5.326932;51.678669;Shell
+NL;Oelenboom 8;Gieten;9461 VA;6.756642;52.999554;Shell
+NL;Zuidtangent 1;Heerhugowaard;1703 SH;4.82842;52.664246;BP
+NL;Borgweg 161a;Farmsum;9936 EP;6.920241;53.320431;Shell
+NL;Pauwenpad 1;Amsterdam;1097 DX;4.916855;52.3494;Allego
+NL;Van Aalstlaan 380;Zoetermeer;2722 RX;4.511041;52.056019;BP
+NL;Oude Middenweg 185;Den Haag;2491 AA;4.399728;52.073677;Shell
+NL;Daleboutsweg 9;Burgh-Haamstede;4328 PN;3.733205;51.687061;Ionity
+NL;3 Sportpark Rijnvliet;Utrecht;3545 EA;5.06513;52.076042;Circle K
+NL;Rijksweg A2/E35 Oz;Breukelen;3621 ZZ;4.987755;52.18325;Shell
+NL;Katwolderweg 6;Zwolle;8041 AH;6.076683;52.518093;Allego
+NL;Willem Beukelszstraat 2;Oud-Beijerland;3261 LV;4.438381;51.82552;Shell
+NL;Graafsebaan 59;Rosmalen;5248 JT;5.358413;51.702778;Fastned
+NL;Brakman 77;Tilburg;5047 SV;5.028649;51.587605;Shell
+NL;21 Sint-Jobsweg;Rotterdam;3024 EL;4.45955;51.904713;Circle K
+NL;Schaapweg 1;Rijswijk;2285 SP;4.293975;52.042564;Shell
+NL;Lakenblekerstraat 49A;Aalsmeer;1431 GE;4.778782;52.256531;Shell
+NL;Voetpomp 1;Krabbendijke;4413 RZ;4.08804;51.42495;Fastned
+NL;Woldmeentherand ong. 17-21;Steenwijk;8332 JE;6.119645;52.799377;Ionity
+NL;Rigakade 20;Amsterdam;1013 BC;4.873892;52.395996;Shell
+NL;Burg. Letschertweg 600;Tilburg;5035 JW;4.972714;51.579441;Shell
+NL;Rijksweg A13;Delfgauw;2645 BS;4.39625;51.983418;Fastned
+NL;Van Diggelenstraat 2;Emmeloord;8302 GJ;5.759743;52.712334;Shell
+NL;Ruwiel A2;Breukelen;3621 ZZ;4.988006;52.18499;Fastned
+NL;Leyweg 1;Den Haag;2545 CB;4.260357;52.061394;BP
+NL;Europaboulevard 10;Amsterdam;1083 HB;4.889486;52.334267;Allego
+NL;A16 Rijksweg;Dordrecht;3316 EJ;4.632638;51.734512;Shell
+NL;Scheilijn 10;Hoogblokland;4221 MZ;4.962679;51.87133;Fastned
+NL;Hazeldonk 5002;Breda;4836 LZ;4.741793;51.499939;Shell
+NL;Hestiastraat 1;Tilburg;5047 VA;5.033132;51.588383;Allego
+NL;Rijksweg A50 OZ;Klarenbeek;7381 AZ;6.02509;52.166;Shell
+NL;Het Schakelplein 6;Eindhoven;5651 GR;5.417499;51.465199;Shell
+NL;Vuurijzer 2;Boxtel;5283 PL;5.323493;51.602203;Shell
+NL;6 Andesdreef;Utrecht;3563 EW;5.099996;52.119629;Circle K
+NL;Emerparklaan 5;Breda;4824 EG;4.753481;51.61087;BP
+NL;Snelliusweg 50;Arnhem;6827 DG;5.931308;51.973331;Shell
+NL;IJsselallee 1;Zwolle;8017 ZA;6.104627;52.499603;BP
+NL;Tienbaan A76;Heerlen;6422 PW;6.018165;50.82336;Fastned
+NL;Zeiving 21;Vuren;4214 KT;5.090715;51.838661;Allego
+NL;Hazepad N36;Vriezenveen;7671 SR;6.630503;52.434254;Fastned
+NL;Escudostraat 3;Barendrecht;2991 XV;4.54833;51.871677;BP
+NL;Noorderhelling 60;Rotterdam;3078 ZB;4.533909;51.895203;Shell
+NL;Middenpeelweg 6;Maasbree;5993 RK;5.985265;51.37645;Fastned
+NL;De Valkenberg 16;Valkenburg;6301 PM;5.816513;50.873077;Shell
+NL;14 Stationsweg;Mijdrecht;3641 RG;4.86761;52.207321;Circle K
+NL;K.R. Poststraat 131;Heerenveen;8441 GX;5.930401;52.965122;Allego
+NL;Goudesepoort OZ 2;Gouda;2803 PW;4.683894;52.023537;Shell
+NL;598 Verlengde Houtrakgracht;Utrecht;3544 EA;5.05333;52.087448;Circle K
+NL;Persant Snoepweg 2;Leiderdorp;2353 KA;4.549439;52.160862;Allego
+NL;1 Centrumlaan;Utrecht;3454 CX;5.037596;52.078999;Circle K
+NL;Rijksstraatweg 30;Dordrecht;3316 EL;4.646204;51.77536;Allego
+NL;Middenweg;Driewegen;4521 AV;3.681568;51.326;Fastned
+NL;199 De Heldinnenlaan;Maarssen;3543 MD;5.028535;52.119316;Circle K
+NL;Storkstraat 2;Leusden;3833 GW;5.42213;52.119572;Shell
+NL;Panjerd A28;Veeningen;7924 PV;6.369053;52.682735;Fastned
+NL;Anthony Fokkerweg 2;Amsterdam;1059 CM;4.844929;52.345352;Allego
+NL;A15 Rijksweg NZ NR 1;Alblasserdam;2952 BN;4.680395;51.850094;Shell
+NL;16 Sportparklaan;Heemstede;2103 VT;4.625853;52.338261;Circle K
+NL;Van Zuijlen van Nieveltlaan 45;Barneveld;3771 AA;5.595386;52.138664;Shell
+NL;3 Engelenburg;Haarlem;2036 RC;4.652348;52.352715;Circle K
+NL;51 Stationsweg;Alkmaar;1815 CD;4.741759;52.637928;Circle K
+NL;4 Schans;Dronten;8251 KC;5.715615;52.525059;Circle K
+NL;Stille Wald;Nieuw-Dijk;6942 PW;6.186259;51.939163;Fastned
+NL;De Schaars;Arnhem;6816 RX;5.879764;52.024895;Fastned
+NL;Zwaagmergouw 1;Hoorn;1625 PA;5.060492;52.655228;BP
+NL;Rijksweg A6 Oz, 8218 PX, Lelystad, NL;Lelystad;8218 PX;5.422429;52.432987;Shell
+NL;Rijksweg A1;Amersfoort;3824 PW;5.384802;52.205894;Fastned
+NL;Rijksweg 1;Heumen;6582 AB;5.867769;51.765602;Allego
+NL;50A Europaweg;Utrecht;3452 RL;5.022576;52.088219;Circle K
+NL;Kuilenhurk 7;Eersel;5521 EN;5.323951;51.364292;Shell
+NL;680 Burgemeester Norbruislaan;Utrecht;3555 HV;5.064742;52.123119;Circle K
+NL;Loevesteinse Randweg 200;;1118 EJ;4.793153;52.321259;Allego
+NL;Meedenertol A7;Scheemda;9679 TN;6.933594;53.18092;Fastned
+NL;Molendijk;Waarder;3466 NN;4.821356;52.064533;Fastned
+NL;A1 - Tolnegen-Zuid;Stroe;3776 MS;5.677543;52.185478;Ionity
+NL;A15;Ridderkerk;2989 AT;4.628916;51.856197;BP
+NL;Rijksweg A20;Nieuwerkerk aan den IJssel;2913 LW;4.58905;51.966644;BP
+NL;Nerhoven 40;Gilze;5126 TB;4.952543;51.554199;Fastned
+NL;27 Drielenborchdreef;Utrecht;3562 AC;5.11918;52.121159;Circle K
+NL;Zwinderscheveld;Coevorden;7917 TA;6.64344;52.716648;Fastned
+NL;Rijksweg A2/E35 WZ nr. 2;Breukelen;3621 MZ;5.001135;52.143482;Shell
+NL;Franse Kampweg 12;Bussum;1406 NX;5.143186;52.260002;Shell
+NL;Nijlanderveld;Nijlande;9452 VC;6.61372;52.97105;Fastned
+NL;Dorpshellen;Oldeholtwolde;8477 BZ;5.972002;52.918091;Fastned
+NL;Molenkamp A15;Hellouw;4156 JJ;5.19098;51.84758;Fastned
+NL;Aurora A4;Leiderdorp;2353 ZW;4.553345;52.159431;Fastned
+NL;Dijnselburgerlaan 10;Zeist;3705 LP;5.25318;52.10416;Shell
+NL;Rijksweg A15 E1 NZ;Opheusden;4043 HA;5.607555;51.923466;Shell
+NL;200 Zevenwouden;Utrecht;3524 CN;5.137465;52.065525;Circle K
+NL;Larserplein 1;Lelystad;8226 PB;5.504609;52.482857;Allego
+NL;Rostock 3;Barendrecht;2993 LL;4.508886;51.849045;Shell
+NL;1 De Woerd;Driebergen-Rijsenburg;3972 KD;5.26405;52.058903;Circle K
+NL;Houtdraaier 3;Heerenveen;8447 GG;5.904044;52.965412;Shell
+NL;Houtdraaier 1;Heerenveen;8447 GG;5.905235;52.965858;Shell
+NL;Capelseweg 355;Rotterdam;3068 AX;4.562176;51.958038;BP
+NL;Coosenhoek N57;Vierpolders;3237 NA;4.180453;51.870621;Fastned
+NL;Prinses Marijkelaan 9200;Zeist;3708 DA;5.26393;52.076267;E.ON Drive
+NL;Rijksweg 2;Gilze;5126 RX;4.911994;51.555065;Allego
+NL;Verlengde Zuiderloswal 30;Hilversum;1216 CD;5.150527;52.222698;Shell
+NL;Sint Wirosingel 178;Roermond;6042 KZ;6.026717;51.20179;Shell
+NL;CCMF+W46;Lelystad;8218 PX;5.422562;52.434437;Shell
+NL;Rijksweg A4 Oz 1, 2132 MA;Hoofddorp;2132 MA;4.685032;52.258606;Shell
+NL;s-Gravendijkwal 175;Rotterdam;3015 GH;4.463888;51.9105;Shell
+NL;Lange Spruit 7;Hardenberg;7773 NE;6.595804;52.577343;Shell
+NL;Fokkerweg 185;;1438 AM;4.78261;52.28706;Shell
+NL;Lorentzweg 4;Barendrecht;2991 XM;4.546138;51.868294;Shell
+NL;Rijksweg A27;Nieuwegein;3433 NW;5.122174;52.014599;Ionity
+NL;De Forten A12;Bunnik;3981 HK;5.178533;52.06115;Fastned
+NL;Avelingen-Oost 2A;Gorinchem;4202 MN;4.950333;51.831966;Ionity
+NL;Rijksweg A2/E25 OZ nr. 236;Geleen;6167 RE;5.799226;51.010548;Shell
+NL;Industrieweg Oost 2C;Elst;6662 ND;5.860164;51.916145;Shell
+NL;Rijksweg A28/E232 OZ;Staphorst;7951 SZ;6.207471;52.624043;Shell
+NL;Leygraaf 9;Oss;5345 SM;5.508663;51.766499;BP
+NL;Vianen Uithoflaan;Vianen;4133 NH;5.082349;51.9874;Shell
+NL;De paal;Posterenk;7384 DZ;6.09776;52.209019;Fastned
+NL;Roode Til A7;Scheemda;9679 TN;6.931436;53.182602;Fastned
+NL;Kleefsedijk 29;Sevenum;5993 RP;5.9848;51.379822;Allego
+NL;Westerweg 2;Heerhugowaard;1704 PC;4.792972;52.644623;BP
+NL;Slauerhoffweg 2;Leeuwarden;8912 AH;5.766202;53.196083;Shell
+NL;Oude Haarlemmerstraatweg 5;Halfweg;1165 MT;4.74042;52.386616;BP
+NL;Kennedylaan 9;Eindhoven;5628 RB;5.488353;51.476974;Shell
+NL;Loopkantstraat 25A;Uden;5405 AC;5.640181;51.657269;Shell
+NL;Cor Kieboomplein 515;Rotterdam;3077 MG;4.526716;51.896172;Ionity
+NL;Eldenseweg 2;Arnhem;6841 HP;5.890417;51.968719;BP
+NL;De Horne;Haskerhorne;8506 AA;5.84727;52.958271;Fastned
+NL;Rijksweg A7 1;Scharmer;9616 TA;6.71569;53.187931;Fastned
+NL;Edisonstraat 20a;Zevenaar;6902 PK;6.085246;51.937771;Shell
+NL;Zonnelaan 389;Groningen;9742 BK;6.539383;53.235451;Shell
+NL;Haerst;Zwolle;8035 PS;6.167694;52.546452;Fastned
+NL;Bleijenhoek 79;Bladel;5531 BL;5.20552;51.362862;BP
+NL;Tussenhoek N57;Vierpolders;3237 LS;4.182208;51.870121;Fastned
+NL;Roevenpeel A2;Weert;6004 RW;5.764081;51.255135;Fastned
+NL;Schiedamsedijk 18;Vlaardingen;3134 KN;4.365196;51.908817;E.ON Drive
+NL;Beverwijkstraat 3;Amsterdam;1024 WE;4.955412;52.393864;Allego
+NL;Boogschutterstraat 10;Apeldoorn;7324 BG;5.981732;52.239517;Shell
+NL;s-Gravelandseweg 363;Schiedam;3125 BL;4.39838;51.93652;Shell
+NL;2 Jan Pietersz. Coenstraat;Den Haag;2595 WP;4.334263;52.079597;Circle K
+NL;31 Maarschalkerswaard;Rotterdam;3078 AT;4.547363;51.886284;Circle K
+NL;Selnisse A58;s-Heer Arendskerke;4458 SH;3.77227;51.498749;Fastned
+NL;Brouwerstraat 1;Sliedrecht;3364 BE;4.749821;51.831585;BP
+NL;Rijksweg A4 nr. 2;Leiderdorp;2353 ZW;4.555325;52.162491;Shell
+NL;Rijksweg A2 2B;Bruchem;5314 LJ;5.257654;51.776882;Shell
+NL;Tasveld 38;Rhenen;3911 TX;5.529929;51.972485;Shell
+NL;De Driehoek 5;Aalten;7122 TL;6.564934;51.92841;Shell
+NL;Wormerhoek 4;Capelle aan den IJssel;2905 TX;4.6032;51.942402;Shell
+NL;Van Doorneweg 1;Kampen;8263 CE;5.884281;52.555813;Ionity
+NL;Burgemeester Keijzerweg 24;Papendrecht;3352 AR;4.68286;51.84473;Shell
+NL;Rijksweg A12 E30/E25;Gouda;2804 VW;4.705321;52.039646;Shell
+NL;Oeijenbraak;Lierop;5715 PS;5.66679;51.424198;Fastned
+NL;Floraplein 15;Eindhoven;5644 DS;5.49742;51.415524;Shell
+NL;7 Kapteynlaan;Utrecht;3571 KR;5.135149;52.107437;Circle K
+NL;Tinbergenlaan 11;IJsselstein;3401 MT;5.058534;52.013916;Shell
+NL;Kelvinring 60;Alblasserdam;2952 BC;4.669868;51.85622;Allego
+NL;Dekkershoek 171;Den Haag;2552 DD;4.242844;52.044701;Shell
+NL;Vundelaar A1;Wilp-Achterhoek;7384 DZ;6.094683;52.209732;Fastned
+NL;Beversestraat 22;Cuijk;5431 SL;5.868174;51.724304;Shell
+NL;40 Zalmhaven;Rotterdam;3011 BM;4.480103;51.911579;Circle K
+NL;A20 E25 NZ;Nieuwerkerk aan den IJssel;2913 LW;4.589445;51.967602;Shell
+NL;Rijksweg A1 nr. 779;Ugchelen;7339 ET;5.891091;52.18536;BP
+NL;Beneluxweg 1;Oosterhout;4904 CJ;4.868314;51.627026;Allego
+NL;Aalsterweg 322;Eindhoven;5644 RL;5.479328;51.406929;Allego
+NL;Burgemeester Mollaan 1a;Aalst;5582 CJ;5.462683;51.404465;BP
+NL;2 Voorstraat;Nederhorst den Berg;1394 CS;5.04485;52.263588;Circle K
+NL;Kleidijk 94;Rhoon;3161 GK;4.432985;51.861507;Shell
+NL;236 Zwanenvechtlaan;Utrecht;3554 HE;5.089824;52.114384;Circle K
+NL;Berchvliet 14;Amsterdam;1046 CA;4.796864;52.392277;Allego
+NL;Rijksweg 59 1;Oude-Tonge;3255 LH;4.229353;51.697071;Fastned
+NL;Laan van Spitsbergen 102;Apeldoorn;7336 AX;5.934434;52.194798;Shell
+NL;Importweg 2;Delfgauw;2645 EC;4.395698;51.997147;Shell
+NL;Akkrum;Akkrum;8468 ML;5.84841;53.03878;Fastned
+NL;1781 Laan van Meerdervoort;Den Haag;2555 BW;4.227617;52.061234;Circle K
+NL;Rijksweg West 11a;Westerbroek;9608 PA;6.655016;53.18478;Allego
+NL;Ravensewetering 1;Nieuwegein;3439 LL;5.122223;52.049873;Fastned
+NL;Han Stijkel A6;Nagele;8308 TA;5.68918;52.660851;Fastned
+NL;Weerbroek;Heteren;6666 LZ;5.76743;51.932961;Fastned
+NL;25 Bijlstraat;Rotterdam;3087 AA;4.459629;51.895935;Circle K
+NL;Sportlaan;Diemen;1111 PX;4.978959;52.337711;Shell
+NL;N36;Vriezenveen;7671 SR;6.628609;52.433655;Fastned
+NL;Steenhouwer 31;Stadskanaal;9502 EV;6.970017;52.980209;Shell
+NL;Amsterdamseweg 33;Amersfoort;3812 RP;5.370639;52.163651;Shell
+NL;Pelikaanweg 18;De Koog;1796 NN;4.761459;53.081753;Allego
+NL;Windturbine 2;Amersfoort;3815 KP;5.423454;52.163971;Allego
+NL;Rijksweg 2A;Laren;3755 MT;5.230287;52.235809;Allego
+NL;8 Blijdorplaan;Rotterdam;3041 JC;4.440674;51.927372;Circle K
+NL;Rijksweg A58 1;Oirschot;5688 PZ;5.349854;51.492065;Shell
+NL;Zaventembaan 3;Rotterdam;3045 AR;4.427398;51.948727;Allego
+NL;Slufter 151;Amsterdam;1025 XH;4.941251;52.398678;Allego
+NL;Editiestraat 20;Almere;1321 NG;5.176221;52.352444;Shell
+NL;Argonstraat 11;Zoetermeer;2718 SM;4.503483;52.036228;Shell
+NL;1 Diemerplein;Diemen;1111 JD;4.962149;52.34174;Circle K
+NL;15 Arnolduspark;Hoofddorp;2132 CR;4.705888;52.30912;Circle K
+NL;Meiberg A2;Weert;6004 RW;5.768743;51.254715;Fastned
+NL;Rijksweg A1;Holten;7451 NX;6.436983;52.255566;Fastned
+NL;Groote Veldblokken 111;Coevorden;7864 PL;6.64454;52.714859;Fastned
+NL;A13;Delft;2629 HA;4.39509;51.984409;Shell
+NL;Westervoortsedijk 73;Arnhem;6827 AV;5.939045;51.967026;Allego
+NL;OZ, A325, 6662 MZ Elst, Netherlands;Elst;6662 MZ;5.8779;51.933071;Shell
+NL;Zuiderpark;Den Haag;2533 SP;4.289263;52.053101;Shell
+NL;2 Moreelsepark;Utrecht;3511 ER;5.11411;52.087761;Circle K
+NL;Het Veen A50;Heerde;8181 MH;6.013295;52.396004;Fastned
+NL;Tijnmuiden 53;Amsterdam;1046 AK;4.778992;52.391815;Allego
+NL;1 IJsselmeerstraat;Huizen;1271 XZ;5.237413;52.306679;Circle K
+NL;Abraham van Stolkweg 3;Rotterdam;3041 JD;4.440568;51.928669;Shell
+NL;Parnassusweg 850;Amsterdam;1081 LC;4.86844;52.335911;BP
+NL;Wegtersweg 5-21;Hengelo;7556 BP;6.77784;52.275101;Shell
+NL;Rijksweg 75;Geverik;6191 XZ;5.78364;50.93689;Fastned
+NL;50 Waalhaven Zuidzijde;Rotterdam;3088 HJ;4.438543;51.878914;Circle K
+NL;50 Hormuzstraat;;3199 KW;4.021303;51.928719;Circle K
+NL;Nikkelstraat 46-53;Rotterdam;3067 GR;4.541474;51.949905;Shell
+NL;Steelhoven A59;Den Hout;4911 BV;4.827192;51.67654;Fastned
+NL;Veldwade 3;Nieuwegein;3439 LE;5.11705;52.047619;Allego
+NL;De Beerze A67;Bladel;5531 NZ;5.222761;51.324074;Fastned
+NL;264 Washingtonstraat;Almere;1334 LX;5.272157;52.395149;Circle K
+NL;Van der Kunstraat 130;Den Haag;2521 CM;4.315204;52.062881;Shell
+NL;Wildinghe A7;Wons;8747 NK;5.427645;53.09277;Fastned
+NL;Krommeweg 1;Ridderkerk;2988 CB;4.557909;51.86805;Allego
