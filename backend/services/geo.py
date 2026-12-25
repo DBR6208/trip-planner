@@ -22,7 +22,9 @@ def gmaps() -> googlemaps.Client:
 def ors() -> openrouteservice.Client:
     global _ors
     if _ors is None:
-        _ors = openrouteservice.Client(key=config.ORS_API_KEY)
+        _ors = openrouteservice.Client(
+            key=config.ORS_API_KEY, base_url=config.ORS_BASE_URL
+        )
     return _ors
 
 

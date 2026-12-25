@@ -10,6 +10,10 @@ GOOGLE_MAPS_API_KEY = os.getenv("GOOGLE_MAPS_API_KEY") or os.getenv("GOOGLE_API_
 ORS_API_KEY = os.getenv("ORS_API_KEY", "")
 TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "")
 
+# OpenRouteService endpoint (the old api.openrouteservice.org returns HTTP 410)
+ORS_BASE_URL = "https://api.heigit.org/openrouteservice"
+ORS_MATRIX_MAX_ROUTES = 3500  # sources x destinations limit per matrix request
+
 # OpenRouter endpoint (using OpenAI-compatible client)
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY") or OPENAI_API_KEY
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
@@ -25,6 +29,7 @@ HOME_ADDRESS = "Heirweg 85A, 9190 Stekene, Belgium"
 CHARGE_UP_TO_PERCENT = 90.0
 AVERAGE_SPEED_KMPH = 80.0
 CHARGING_TIME_MINUTES = 45.0
+MIN_STOP_BATTERY = 15.0  # minimum % left when arriving anywhere
 BATTERY_CAPACITY_KWH = 78.0
 CONSUMPTION_KWH_PER_100KM = 17.31
 

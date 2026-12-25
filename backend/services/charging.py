@@ -1,5 +1,6 @@
 """EV route planning with charging station selection."""
 
+import math
 from datetime import datetime, timedelta
 
 import folium
@@ -12,6 +13,8 @@ from folium.plugins import BeautifyIcon
 from . import geo
 from .. import config
 
+BRAND_PRIORITY = {"Circle K": 0, "Ionity": 1, "Fastned": 2}
+
 
 def _recommend_stations_greedy(
     route_coords: list,
@@ -20,143 +23,67 @@ def _recommend_stations_greedy(
     total_distance_km: float,
     reverse: bool = False,
 ) -> list[dict]:
-    """Recommend minimal charging stops to arrive with ~target battery.
+    """Recommend charging stops by chaining them along the route.
 
-    Strategy: if the current battery can't reach the end with at least the target
-    battery (60%), find a station that:
-      a) is reachable (arrival >= min_battery 20%)
-      b) after charging to 90%, we can reach the next checkpoint or end with min 20%
-    Among those, pick the best brand (Circle K > Ionity > Fastned > others).
-    Repeat from that station until the end is reachable. Minimizes stops by
-    only charging when needed.
+    While the end can't be reached with the target battery (60%, 5% tolerance),
+    prefer a reachable station (arrival >= 15%) from which the end is in range
+    after charging, otherwise drive to the farthest reachable station and repeat.
+    Among equally far stations, pick the best brand.
 
-    Brand preference: Circle K → Ionity → Fastned → others.
-
-    Args:
-        route_coords: list of (lat, lon) tuples
-        stations: list of station dicts
-        start_battery: starting battery %
-        total_distance_km: actual route distance in km (from OSRM, not calculated from coords)
-        reverse: if True, plan return trip (reverse direction)
-
+    ``route_coords`` are [lon, lat] points; ``reverse`` plans the return trip.
     Returns list of recommended station dicts (empty if none needed).
     """
     charge_to = config.CHARGE_UP_TO_PERCENT
-    target = config.TARGET_ARRIVAL_BATTERY
-    min_battery = 15.0  # Minimum at any charging stop (15% = safe margin)
-
-    BRAND_PRIORITY = {
-        "Circle K": 0,
-        "Ionity": 1,
-        "Fastned": 2,
-    }
+    min_final = config.TARGET_ARRIVAL_BATTERY - 5.0
 
     if not route_coords or not stations:
         return []
 
     line = shapely.geometry.LineString(route_coords)
-    
-    # Project stations onto route using simple line projection
-    # (total_distance_km from OSRM is more accurate than reconstructing from coords)
+
+    # (km from this direction's departure point, brand priority, station)
     projected = []
     for s in stations:
         pt = shapely.geometry.Point(s["longitude"], s["latitude"])
-        # Project onto the route line (normalized 0-1, then scale by total distance)
-        proj_norm = line.project(pt, normalized=True)
-        s_dist = proj_norm * total_distance_km
-        
-        priority = BRAND_PRIORITY.get(s.get("brand", ""), 99)
-        projected.append({**s, "_dist": s_dist, "_prio": priority})
-
-    total_length = total_distance_km
-
-    if reverse:
-        projected.sort(key=lambda x: total_length - x["_dist"])
-        current_pos = total_length
-        end_pos = 0
-    else:
-        projected.sort(key=lambda x: x["_dist"])
-        current_pos = 0
-        end_pos = total_length
+        km = line.project(pt, normalized=True) * total_distance_km
+        if reverse:
+            km = total_distance_km - km
+        projected.append((km, BRAND_PRIORITY.get(s.get("brand", ""), 99), s))
+    projected.sort(key=lambda p: p[:2])
 
     recommended = []
     battery = start_battery
-    max_iterations = 10  # Safety limit
-    used_stations = set()  # Track stations we've already charged at
-    
-    # Special case: if starting battery is too low to reach ANY station on route,
-    # must charge at the nearest station FIRST
-    if reverse:
-        # For reverse (returning), find closest station to current start position
-        min_dist_to_station = min(abs(s["_dist"] - current_pos) for s in projected) if projected else float('inf')
-    else:
-        # For outbound, same logic
-        min_dist_to_station = min(abs(s["_dist"] - current_pos) for s in projected) if projected else float('inf')
-    
-    if min_dist_to_station < float('inf'):
-        battery_to_nearest = geo.remaining_battery(battery, min_dist_to_station)
-        if battery_to_nearest < min_battery:
-            # Must charge immediately - find closest station and add it
-            closest_station = min(projected, key=lambda s: abs(s["_dist"] - current_pos))
-            recommended.append({k: v for k, v in closest_station.items() if not k.startswith("_")})
-            used_stations.add((closest_station["location"], closest_station["brand"]))
-            battery = charge_to
-            current_pos = closest_station["_dist"]
+    position = 0.0
 
-    for iteration in range(max_iterations):
-        # Can we reach the end with at least the target battery?
-        remaining_to_end = abs(end_pos - current_pos)
-        if geo.remaining_battery(battery, remaining_to_end) >= target:
-            break  # no charge needed
+    while geo.remaining_battery(battery, total_distance_km - position) < min_final:
+        # Only stations further along; the first stop may be at the departure point
+        ahead = [p for p in projected if not recommended or p[0] > position + 1]
+        reachable = [
+            p for p in ahead
+            if geo.remaining_battery(battery, p[0] - position) >= config.MIN_STOP_BATTERY
+        ]
+        finishing = [
+            p for p in reachable
+            if geo.remaining_battery(charge_to, total_distance_km - p[0]) >= min_final
+        ]
 
-        # Need a charge. Find viable candidates (excluding already-used stations).
-        candidates = []
-        for s in projected:
-            s_dist = s["_dist"]
-            s_leg = abs(s_dist - current_pos)
-            
-            # Skip if too close or already used
-            if s_leg < 1:
-                continue
-            s_key = (s["location"], s["brand"])
-            if s_key in used_stations:
-                continue
-            
-            s_arrival = geo.remaining_battery(battery, s_leg)
-            
-            # Special case for initial leg of return journey: if battery is critically low,
-            # accept any station we can physically reach, even if below min_battery
-            if iteration == 0 and reverse and battery < 70.0:
-                if s_arrival < 0:  # Can't reach even this far
-                    continue
-                # Don't check final_arrival for this first stop, just recommend it
-                candidates.append(s)
-            else:
-                # Normal case: require safe margins
-                if s_arrival < min_battery:
-                    continue
-                # After charging, check if we can reach destination reasonably
-                remaining_after = abs(end_pos - s_dist)
-                final_arrival = geo.remaining_battery(charge_to, remaining_after)
-                min_acceptable = config.TARGET_ARRIVAL_BATTERY - 5.0
-                if final_arrival >= min_acceptable:
-                    candidates.append(s)
-
-        if not candidates:
+        if finishing:
+            # Last stop: keep both the arrival there and at the end comfortable,
+            # rather than charging just before the end
+            chosen = min(finishing, key=lambda p: (-min(
+                geo.remaining_battery(battery, p[0] - position),
+                geo.remaining_battery(charge_to, total_distance_km - p[0]),
+            ), p[1]))
+        elif reachable:
+            chosen = min(reachable, key=lambda p: (-p[0], p[1]))
+        elif ahead and not recommended:
+            chosen = ahead[0]  # battery critically low: charge as soon as possible
+        else:
             break
 
-        # Best candidate: farthest reachable (to minimize stops).
-        # Among equal distance, prefer better brand.
-        candidates.sort(key=lambda x: (
-            -abs(x["_dist"] - current_pos),  # farthest first (minimize stops)
-            x["_prio"],  # then best brand
-        ))
-        chosen = candidates[0]
-
-        recommended.append({k: v for k, v in chosen.items() if not k.startswith("_")})
-        used_stations.add((chosen["location"], chosen["brand"]))
+        position = chosen[0]
         battery = charge_to
-        current_pos = chosen["_dist"]
+        recommended.append(dict(chosen[2]))
 
     return recommended
 
@@ -177,7 +104,7 @@ def _load_stations() -> gpd.GeoDataFrame | None:
 
 
 def _find_stations_along_route(
-    route_coords: list, gdf: gpd.GeoDataFrame, buffer_m: int = 5000
+    route_coords: list, gdf: gpd.GeoDataFrame, buffer_m: int = 2000
 ) -> list[dict]:
     """Find stations near the route, ordered from departure to destination."""
     route_line = shapely.geometry.LineString(route_coords)
@@ -207,6 +134,32 @@ def _find_stations_along_route(
 
 
 # ── NEW: BFS-based optimal charging route search ──
+
+
+def _limit_stations(
+    route_coords: list, stations: list[dict], limit: int
+) -> list[dict]:
+    """Pick at most ``limit`` stations spread evenly along the route.
+
+    The route is cut into ``limit`` equal sections. Each section contributes its
+    best-brand station first; remaining places are filled in further rounds.
+    """
+    if len(stations) <= limit:
+        return stations
+
+    line = shapely.geometry.LineString(route_coords)
+    sections: dict[int, list[int]] = {}
+    for i, s in enumerate(stations):
+        pt = shapely.geometry.Point(s["longitude"], s["latitude"])
+        section = min(int(line.project(pt, normalized=True) * limit), limit - 1)
+        sections.setdefault(section, []).append(i)
+
+    ranked = []  # (round, section, station index)
+    for section, indices in sections.items():
+        indices.sort(key=lambda i: BRAND_PRIORITY.get(stations[i]["brand"], 99))
+        ranked.extend((rank, section, i) for rank, i in enumerate(indices))
+
+    return [stations[i] for i in sorted(i for _, _, i in sorted(ranked)[:limit])]
 
 
 def _build_battery_matrix(
@@ -263,7 +216,7 @@ def _bfs_search_route(
     battery_matrix: pd.DataFrame,
     route_geometry: list,
     station_map: dict[str, dict],
-    reverse: bool = False,
+    start_battery: float,
 ) -> list[dict] | None:
     """
     Find optimal charging route via BFS over the battery-drop graph.
@@ -272,7 +225,8 @@ def _bfs_search_route(
       1. Start at START, explore depth-by-depth (fewest stops first).
       2. Intermediate hops must consume 30-60% battery.
       3. Final hop to DESTINATION must consume 30-35%.
-      4. Every stop must be forward along the route.
+      4. Every stop must be forward along the route, and no leg may leave
+         less than the minimum battery on arrival.
       5. No station visited twice.
       6. Among equal-length paths, pick lowest penalty
          (battery deviation + brand preference).
@@ -284,8 +238,6 @@ def _bfs_search_route(
 
     Returns list of recommended station dicts (same format as greedy fallback).
     """
-    BRAND_PRIORITY = {"Circle K": 0, "Ionity": 1, "Fastned": 2}
-
     start_label = "START"
     destination_label = "DESTINATION"
 
@@ -315,10 +267,6 @@ def _bfs_search_route(
         pt = station_point(label)
         if pt:
             route_positions[label] = route_line.project(pt)
-
-    def forward_check(pos_a: float, pos_b: float) -> bool:
-        """Is posB ahead of posA toward the destination?"""
-        return pos_b <= pos_a if reverse else pos_b >= pos_a
 
     def brand_penalty(label: str) -> int:
         if ":" not in label:
@@ -355,8 +303,11 @@ def _bfs_search_route(
                 if cur_pos is None:
                     continue
 
+                battery = start_battery if current == start_label else config.CHARGE_UP_TO_PERCENT
+                max_drop = battery - config.MIN_STOP_BATTERY
+
                 # Directly reachable destination?
-                if d_min <= c_to_dest <= d_max:
+                if d_min <= c_to_dest <= min(d_max, max_drop):
                     completed.append(path + [destination_label])
                     continue
 
@@ -375,21 +326,22 @@ def _bfs_search_route(
                     cand_pos = route_positions.get(candidate)
                     if cand_pos is None:
                         continue
-                    if not forward_check(cur_pos, cand_pos):
+                    if cand_pos < cur_pos:
                         continue
-                    if i_min <= hop <= i_max:
+                    if i_min <= hop <= min(i_max, max_drop):
                         next_frontier.append((path + [candidate], used | {candidate}))
 
             if completed:
                 return min(completed, key=lambda p: calc_penalty(p, d_min, d_max, i_min, i_max))
 
-            # Deduplicate frontier
-            dedup: dict[tuple, tuple[list[str], set[str]]] = {}
+            # Keep only the lowest-penalty path to each station, otherwise the
+            # number of paths grows exponentially on long routes
+            best: dict[str, tuple[float, list[str], set[str]]] = {}
             for p, u in next_frontier:
-                k = tuple(p)
-                if k not in dedup:
-                    dedup[k] = (p, u)
-            frontier = list(dedup.values())
+                score = calc_penalty(p, d_min, d_max, i_min, i_max)
+                if p[-1] not in best or score < best[p[-1]][0]:
+                    best[p[-1]] = (score, p, u)
+            frontier = [(p, u) for _, p, u in best.values()]
 
         return None
 
@@ -432,16 +384,21 @@ def _recommend_stations(
     if not route_coords or not stations:
         return []
 
-    # BFS path: needs start/end coords for the distance matrix
-    start_coords = (route_coords[0][1], route_coords[0][0])  # geo uses (lat, lon)
-    end_coords = (route_coords[-1][1], route_coords[-1][0])
+    # BFS path: needs start/end coords for the distance matrix, in driving order
+    leg_coords = route_coords[::-1] if reverse else route_coords
+    start_coords = (leg_coords[0][1], leg_coords[0][0])  # geo uses (lat, lon)
+    end_coords = (leg_coords[-1][1], leg_coords[-1][0])
+
+    # The distance matrix is (stations + start + destination) squared
+    max_stations = math.isqrt(config.ORS_MATRIX_MAX_ROUTES) - 2
 
     try:
-        matrix_data = _build_battery_matrix(stations, start_coords, end_coords)
+        candidates = _limit_stations(leg_coords, stations, max_stations)
+        matrix_data = _build_battery_matrix(candidates, start_coords, end_coords)
         if matrix_data is not None:
             battery_matrix, station_map = matrix_data
             bfs_result = _bfs_search_route(
-                battery_matrix, route_coords, station_map, reverse=reverse,
+                battery_matrix, leg_coords, station_map, start_battery,
             )
             if bfs_result is not None:
                 return bfs_result
@@ -511,6 +468,20 @@ def find_route_and_stations(
             tooltip=f"{st['brand']} - {st['location']}",
         ).add_to(m)
 
+    recommended_out = _recommend_stations(
+        route_coords, stations, start_battery, distance, reverse=False
+    )
+    # The return trip starts with what is left after the outbound charging stops
+    home_battery = arrival
+    if recommended_out:
+        last = recommended_out[-1]
+        # Road distance, so that the detour to the station is included
+        last_leg = geo.get_route_ors(
+            (last["latitude"], last["longitude"]), end_coords
+        )[2]
+        if last_leg is not None:
+            home_battery = geo.remaining_battery(config.CHARGE_UP_TO_PERCENT, last_leg)
+
     return {
         "map_html": m._repr_html_(),
         "distance_km": round(distance, 2),
@@ -521,11 +492,9 @@ def find_route_and_stations(
         "route_geojson": route,
         "route_coords": route_coords,
         "start_battery": start_battery,
-        "recommended_out": _recommend_stations(
-            route_coords, stations, start_battery, distance, reverse=False
-        ),
+        "recommended_out": recommended_out,
         "recommended_home": _recommend_stations(
-            route_coords, stations, arrival, distance, reverse=True
+            route_coords, stations, home_battery, distance, reverse=True
         ),
     }
 
